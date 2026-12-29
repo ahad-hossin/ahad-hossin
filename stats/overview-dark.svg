@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 492" width="720" height="492" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"><title>45 pull requests merged in 43 projects, 46 in review</title>
 <text x="0" y="112" font-size="128" font-weight="700" fill="#f0f6fc" text-anchor="start">45</text>
-<circle cx="179.48" cy="49" r="9" fill="#ab7df8"/>
-<text x="198.48" y="59" font-size="30" font-weight="600" fill="#f0f6fc" text-anchor="start">merged</text>
-<text x="170.48" y="101" font-size="30" font-weight="400" fill="#9198a1" text-anchor="start">in 43 projects</text>
+<circle cx="201.96" cy="49" r="9" fill="#ab7df8"/>
+<text x="220.96" y="59" font-size="30" font-weight="600" fill="#f0f6fc" text-anchor="start">merged</text>
+<text x="192.96" y="101" font-size="30" font-weight="400" fill="#9198a1" text-anchor="start">in 43 projects</text>
 <text x="706" y="59" font-size="44" font-weight="700" fill="#f0f6fc" text-anchor="end">46</text>
 <text x="706" y="101" font-size="30" font-weight="400" fill="#9198a1" text-anchor="end">in review</text>
 <circle cx="563" cy="91" r="7.5" fill="none" stroke="#3fb950" stroke-width="3.5"/>
