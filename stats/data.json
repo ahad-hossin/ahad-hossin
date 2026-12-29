@@ -332,9 +332,9 @@
   {
    "url": "https://github.com/adafruit/Adafruit_Blinka/pull/1186",
    "title": "keypad: report key events again after reset()",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T12:21:57Z",
-   "merged": null
+   "merged": "2026-12-29T21:39:54Z"
   },
   {
    "url": "https://github.com/messense/jieba-rs/pull/196",
@@ -486,9 +486,9 @@
   {
    "url": "https://github.com/kiwifs/kiwifs/pull/686",
    "title": "fix(dql): match startswith and endswith text literally",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T08:50:03Z",
-   "merged": null
+   "merged": "2026-12-29T21:47:34Z"
   },
   {
    "url": "https://github.com/jswysnemc/mark-shot/pull/272",
@@ -549,9 +549,9 @@
   {
    "url": "https://github.com/erkamyaman/sleepytoken/pull/684",
    "title": "fix(report): keep a number that belongs to the question",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T09:20:57Z",
-   "merged": null
+   "merged": "2026-12-29T21:08:38Z"
   },
   {
    "url": "https://github.com/throttled/throttled/pull/130",
@@ -577,9 +577,9 @@
   {
    "url": "https://github.com/ohler55/ojg/pull/442",
    "title": "alt: convert json.Number in Float and String",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T10:42:52Z",
-   "merged": null
+   "merged": "2026-12-29T21:53:35Z"
   },
   {
    "url": "https://github.com/brianvoe/gofakeit/pull/510",
@@ -705,6 +705,146 @@
    "title": "fix: find the card separator after inline code that contains it",
    "state": "waiting",
    "opened": "2026-12-29T14:01:02Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/react-native-community/directory/pull/3162",
+   "title": "keep RSS item guids stable when a library is added",
+   "state": "waiting",
+   "opened": "2026-12-29T20:56:33Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/MartinDelophy/ai-video-editor/pull/173",
+   "title": "fix(voice): keep number ranges and curly apostrophes for the Hojo voices",
+   "state": "waiting",
+   "opened": "2026-12-29T20:57:00Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/marselnenaj/tachyon/pull/95",
+   "title": "fix(batch): keep rows apart when an unquoted cell contains a quote",
+   "state": "waiting",
+   "opened": "2026-12-29T20:57:13Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/gookit/config/pull/274",
+   "title": "fix: apply JSONMarshalIndent to the default JSON driver",
+   "state": "waiting",
+   "opened": "2026-12-29T20:57:30Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/gookit/validate/pull/431",
+   "title": "fix: keep a trailing colon in the arguments of a string rule",
+   "state": "waiting",
+   "opened": "2026-12-29T20:57:32Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/nyakang/nyaterm/pull/1700",
+   "title": "fix(core): stop treating ssh -A and -a as options with a value",
+   "state": "waiting",
+   "opened": "2026-12-29T20:57:35Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/wormi4ok/evernote2md/pull/172",
+   "title": "Keep the extension of attachments with a query in the source URL",
+   "state": "waiting",
+   "opened": "2026-12-29T20:57:39Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/pypa/bandersnatch/pull/2496",
+   "title": "Accept a trailing slash in root_uri and download-mirror",
+   "state": "merged",
+   "opened": "2026-12-29T21:06:25Z",
+   "merged": "2026-12-29T21:53:12Z"
+  },
+  {
+   "url": "https://github.com/giuliastro/harness-remote/pull/749",
+   "title": "fix(web): keep the script name in activity rows",
+   "state": "waiting",
+   "opened": "2026-12-29T21:06:39Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/Hufe921/canvas-editor/pull/1548",
+   "title": "fix: ignore empty controls in min and max compute expressions",
+   "state": "waiting",
+   "opened": "2026-12-29T21:06:41Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/moinwiki/moin/pull/2501",
+   "title": "moinwiki_out: keep the whole query string of links",
+   "state": "waiting",
+   "opened": "2026-12-29T21:06:43Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/epicweb-dev/epic-stack/pull/1113",
+   "title": "fix: let GitHub users without a display name log in",
+   "state": "merged",
+   "opened": "2026-12-29T21:09:18Z",
+   "merged": "2026-12-29T21:12:38Z"
+  },
+  {
+   "url": "https://github.com/kovidgoyal/kitty/pull/11280",
+   "title": "show-key kitten: Fix non-ASCII characters being garbled in the UNIX column",
+   "state": "waiting",
+   "opened": "2026-12-29T21:09:22Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/0xJacky/nginx-ui/pull/2372",
+   "title": "fix(nginx-log): detect Chrome OS before the Linux fallback",
+   "state": "waiting",
+   "opened": "2026-12-29T21:09:28Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/WeftCut/WeftCut/pull/432",
+   "title": "fix(subtitles): drop WebVTT tags instead of showing them as text",
+   "state": "waiting",
+   "opened": "2026-12-29T21:10:12Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/micro/go-micro/pull/5165",
+   "title": "fix(mcp): describe slice request fields as arrays in tool schemas",
+   "state": "waiting",
+   "opened": "2026-12-29T21:19:38Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/Eyevinn/mp4ff/pull/776",
+   "title": "fix(cmd): keep the in-band SPS between fragmented samples in mp4ff-nallister",
+   "state": "waiting",
+   "opened": "2026-12-29T21:19:46Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/mathua-com/mathua/pull/1565",
+   "title": "fix(grader): diagnose rounding only when the answer is the rounded value",
+   "state": "merged",
+   "opened": "2026-12-29T21:19:56Z",
+   "merged": "2026-12-29T22:02:25Z"
+  },
+  {
+   "url": "https://github.com/inotify-tools/inotify-tools/pull/288",
+   "title": "man: fix the inverted loop condition in the inotifywait log example",
+   "state": "waiting",
+   "opened": "2026-12-29T21:20:03Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/maks-sh/scikit-uplift/pull/418",
+   "title": "Name the right function in the corrupt dataset error",
+   "state": "waiting",
+   "opened": "2026-12-29T21:20:09Z",
    "merged": null
   }
  ],
@@ -1099,5 +1239,5 @@
   }
  },
  "stars": 330000,
- "updated": "2026-12-29T20:52:01Z"
+ "updated": "2026-12-29T22:22:43Z"
 }
