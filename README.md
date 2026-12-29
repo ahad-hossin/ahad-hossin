@@ -1,35 +1,13 @@
-<!-- charts:start -->
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="stats/overview-dark.svg"><img src="stats/overview-light.svg" width="100%" alt="45 pull requests merged in 43 projects, 46 in review"></picture></p>
-<p>These are my pull requests to other people's projects. Each arc is one that was merged, drawn from when I opened it to when it went in. Half of them took 6 hours or less. Each ring is one still waiting.</p>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="stats/languages-dark.svg"><img src="stats/languages-light.svg" width="410" alt="Merged by language: Python 11, Go 10, Rust 9, TypeScript 8, JavaScript 5, Other 2"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="stats/speed-dark.svg"><img src="stats/speed-light.svg" width="410" alt="Merged by time from opening: Under 1 hour 5, 1 to 6 hours 17, 6 to 24 hours 21, 1 to 3 days 2, 3 to 7 days 0, Over a week 0"></picture></p>
-<p><sub>Updated 29 Dec 2026, 12:56 UTC. GitHub is checked every four hours, and this page changes when the numbers do.</sub></p>
-<!-- charts:end -->
-
-### My own project
-
-**[Task Control](https://ahad-hossin.github.io/task-control/)** is a light Windows 11 task manager with permanent history, written in Rust. The [code is on GitHub](https://github.com/ahad-hossin/task-control).
+<!-- card:start -->
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="46 pull requests merged in 44 open source projects, 45 in review. Languages: Go 11, Python 11, Rust 9, TypeScript 8, JavaScript 5, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), go-micro (23k stars), solidcraft (23k stars), Inquirer.js (21k stars)."></picture></p>
+<!-- card:end -->
 
 <!-- lists:start -->
-<h3>Merged in the best-known projects</h3>
-<ul>
-<li><a href="https://github.com/boykopovar/AnyPS5/pull/33489">fix(web): accept an app folder dropped on the page</a><br><sub><b>boykopovar/AnyPS5</b> (64k stars), merged 28 Dec</sub></li>
-<li><a href="https://github.com/kovidgoyal/kitty/pull/11260">kitten update-self: Fix stray %s in the download progress when the total size is unknown</a><br><sub><b>kovidgoyal/kitty</b> (36k stars), merged 28 Dec</sub></li>
-<li><a href="https://github.com/Yeachan-Heo/oh-my-codex/pull/5026">fix(session): reject partly numeric --limit and --context values</a><br><sub><b>Yeachan-Heo/oh-my-codex</b> (34k stars), merged 28 Dec</sub></li>
-<li><a href="https://github.com/tangency-labs/solidcraft/pull/42881">Insert Part: the 69 series ball bearings, 691 to 6910</a><br><sub><b>tangency-labs/solidcraft</b> (23k stars), merged 28 Dec</sub></li>
-<li><a href="https://github.com/micro/go-micro/pull/5162">fix(cache): apply the default expiration in the redis cache</a><br><sub><b>micro/go-micro</b> (23k stars), merged 28 Dec</sub></li>
-</ul>
-<h3>Merged most recently</h3>
-<ul>
-<li><a href="https://github.com/Hufe921/canvas-editor/pull/1546">fix: count dates and split words at tabs in word count</a><br><sub><b>Hufe921/canvas-editor</b> (5k stars), merged 29 Dec</sub></li>
-<li><a href="https://github.com/aixisstudio/Wiretap/pull/165">fix(nlquery): match country names as whole words</a><br><sub><b>aixisstudio/Wiretap</b> (1k stars), merged 29 Dec</sub></li>
-<li><a href="https://github.com/maks-sh/scikit-uplift/pull/408">Report non-binary labels clearly when there are three or more values</a><br><sub><b>maks-sh/scikit-uplift</b>, merged 29 Dec</sub></li>
-<li><a href="https://github.com/Xuanwo/backon/pull/277">fix: keep the method helper of #[backon] private</a><br><sub><b>Xuanwo/backon</b> (1k stars), merged 29 Dec</sub></li>
-<li><a href="https://github.com/react-native-community/directory/pull/3157">fix library API dropping names after a comma and a space</a><br><sub><b>react-native-community/directory</b> (1k stars), merged 29 Dec</sub></li>
-</ul>
 <details>
-<summary>All 45 merged</summary>
+<summary>All 46 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/wormi4ok/evernote2md/pull/170">Find export files with brackets or braces in the name</a><br><sub><b>wormi4ok/evernote2md</b> (1k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/Hufe921/canvas-editor/pull/1546">fix: count dates and split words at tabs in word count</a><br><sub><b>Hufe921/canvas-editor</b> (5k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/aixisstudio/Wiretap/pull/165">fix(nlquery): match country names as whole words</a><br><sub><b>aixisstudio/Wiretap</b> (1k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/maks-sh/scikit-uplift/pull/408">Report non-binary labels clearly when there are three or more values</a><br><sub><b>maks-sh/scikit-uplift</b>, merged 29 Dec</sub></li>
@@ -77,14 +55,8 @@
 <li><a href="https://github.com/version-fox/vfox/pull/1224">feat(http): use GITHUB_TOKEN for GitHub API requests</a><br><sub><b>version-fox/vfox</b> (4k stars), merged 27 Dec</sub></li>
 </ul>
 </details>
-<h3>Waiting for review</h3>
-<ul>
-<li><a href="https://github.com/zzet/gortex/pull/3518">fix(makefile): stop at a shell operator after a skipped make option</a><br><sub><b>zzet/gortex</b> (3k stars), approved, waiting to be merged</sub></li>
-<li><a href="https://github.com/json-schema-faker/json-schema-faker/pull/909">fix: generate different items with --count when no seed is set</a><br><sub><b>json-schema-faker/json-schema-faker</b> (3k stars), approved, waiting to be merged</sub></li>
-<li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
-</ul>
 <details>
-<summary>All 46 waiting</summary>
+<summary>All 45 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/zzet/gortex/pull/3518">fix(makefile): stop at a shell operator after a skipped make option</a><br><sub><b>zzet/gortex</b> (3k stars), approved, waiting to be merged</sub></li>
@@ -116,7 +88,6 @@
 <li><a href="https://github.com/AvroraCL/arachne/pull/54">Report errors that AI services return inside an HTTP 200 reply or stream</a><br><sub><b>AvroraCL/arachne</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/marcolivierarsenault/moonraker-home-assistant/pull/899">Carry rounded seconds into minutes in time sensors</a><br><sub><b>marcolivierarsenault/moonraker-home-assistant</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/EschatiaLabs/localdive/pull/498">fix(cli): name the broken config file in mcp and report</a><br><sub><b>EschatiaLabs/localdive</b>, opened 28 Dec</sub></li>
-<li><a href="https://github.com/wormi4ok/evernote2md/pull/170">Find export files with brackets or braces in the name</a><br><sub><b>wormi4ok/evernote2md</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/messense/jieba-rs/pull/196">Skip byte order marks in load_dict</a><br><sub><b>messense/jieba-rs</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/adafruit/Adafruit_Blinka/pull/1186">keypad: report key events again after reset()</a><br><sub><b>adafruit/Adafruit_Blinka</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/fabio-rovai/open-ontologies/pull/605">fix(ingest): reject YAML and NDJSON shapes that cannot be mapped</a><br><sub><b>fabio-rovai/open-ontologies</b> (3k stars), opened 28 Dec</sub></li>
@@ -136,3 +107,9 @@
 </ul>
 </details>
 <!-- lists:end -->
+
+**[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
+
+<!-- updated:start -->
+<p><sub>Updated 29 Dec 2026, 13:10 UTC. Refreshes by itself every four hours.</sub></p>
+<!-- updated:end -->

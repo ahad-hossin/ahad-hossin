@@ -353,9 +353,9 @@
   {
    "url": "https://github.com/wormi4ok/evernote2md/pull/170",
    "title": "Find export files with brackets or braces in the name",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T12:23:52Z",
-   "merged": null
+   "merged": "2026-12-29T13:07:37Z"
   },
   {
    "url": "https://github.com/moinwiki/moin/pull/2498",
@@ -999,5 +999,6 @@
    "language": "Go"
   }
  },
- "updated": "2026-12-29T12:56:00Z"
+ "stars": 290000,
+ "updated": "2026-12-29T13:10:46Z"
 }
