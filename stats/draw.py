@@ -1,7 +1,7 @@
 """Draws the stats card for README.md, once for wide screens and once for phones.
 
-All letters are shapes from letters.json (JetBrains Mono, see FONT-LICENSE.txt), so the card looks the
-same on every device. The title's letters are drawn here. Movement is plain CSS inside the picture:
+All letters are shapes from letters.json (see FONT-LICENSE.txt), so the card looks the same on every
+device. Sizes and positions are whole pixels, so it stays sharp on ordinary screens. Movement is plain CSS inside the picture:
 everything is readable without it, and it stops for people who ask their device for less motion.
 """
 import datetime as dt
@@ -11,45 +11,61 @@ import pathlib
 import random
 
 FONTS = json.loads((pathlib.Path(__file__).parent / "letters.json").read_text("utf-8"))
-INK, DIM, LINE = "#f4f4f2", "#8f8f8c", "#262626"
+SMALL = 13
+INK, DIM, LINE = "#f4f4f2", "#a2a29e", "#262626"
 # Largest language first, "Other" last.
 HEAT = ["#d8301f", "#ea5f2d", "#f28f3b", "#f6bc55", "#fbee8b"]
 OTHER = "#6e2a18"
 
-# Fourteen-segment letters: which strokes of the display are on.
-SEGMENTS = {"A": "abcefgn", "B": "abcdnil", "C": "adef", "D": "abcdil", "E": "adefgn", "I": "adil", "N": "bcefhm", "O": "abcdef",
-            "P": "abefgn", "R": "abefgnm", "S": "acdfgn", "T": "ail", "U": "bcdef", "V": "efjk"}
+
+def far(cell):
+    return ((cell[0] - 3) ** 2 + (cell[1] - 3) ** 2) ** .5
 
 
-def segment_letter(ch, w, h, t):
-    """One letter as a path. w and h are its size, t is the stroke width."""
-    if ch == " ":
-        return ""
-    g, m, c = t * .1, h / 2, w / 2          # g: the small gap between strokes
+def drawn(*rows):
+    return [(c, r) for r, row in enumerate(rows) for c, ch in enumerate(row) if ch == "#"]
 
-    def across(x1, x2, y):
-        x1, x2, k = x1 + g, x2 - g, t / 2
-        return f"M{x1:.2f} {y:.2f}L{x1 + k:.2f} {y - k:.2f}H{x2 - k:.2f}L{x2:.2f} {y:.2f}L{x2 - k:.2f} {y + k:.2f}H{x1 + k:.2f}Z"
 
-    def down(x, y1, y2):
-        y1, y2, k = y1 + g, y2 - g, t / 2
-        return f"M{x:.2f} {y1:.2f}L{x + k:.2f} {y1 + k:.2f}V{y2 - k:.2f}L{x:.2f} {y2:.2f}L{x - k:.2f} {y2 - k:.2f}V{y1 + k:.2f}Z"
+def together(cells, when):
+    """Groups dots that light up at the same moment: [(seconds, dots)]."""
+    out = {}
+    for cell in cells:
+        out.setdefault(round(when(cell), 2), []).append(cell)
+    return sorted(out.items())
 
-    def slant(x1, y1, x2, y2):
-        k = t * 1.6
-        return f"M{x1:.2f} {y1:.2f}V{y1 + k * (1 if y2 > y1 else -1):.2f}L{x2:.2f} {y2:.2f}V{y2 - k * (1 if y2 > y1 else -1):.2f}Z"
 
-    i = t * .72
-    strokes = {
-        "a": across(0, w, 0), "d": across(0, w, h), "g": across(0, c, m), "n": across(c, w, m),
-        "f": down(0, 0, m), "e": down(0, m, h), "b": down(w, 0, m), "c": down(w, m, h),
-        "i": down(c, t * .55, m), "l": down(c, m, h - t * .55),
-        "h": slant(i, i, c - t * .5, m - t * .2), "m": slant(c + t * .5, m + t * .2, w - i, h - i),
-        "j": slant(w - i, i, c + t * .3, m - t * .3), "k": slant(c - t * .3, m + t * .3, i, h - i),
-    }
-    if ch == "T":  # nothing under its stem, so the stem reaches the baseline
-        strokes["l"] = down(c, m, h + t * .4)
-    return "".join(strokes[s] for s in SEGMENTS[ch])
+def ring():
+    """In review: a ring that grows from the center."""
+    grid = [(c, r) for r in range(7) for c in range(7)]
+    return [], together(grid, lambda cell: far(cell) / 4.25 * 1.25)
+
+
+def walk():
+    """Synced: a point of light that wanders and leaves a trail."""
+    path = [(0, 1), (1, 1), (2, 1), (2, 2), (3, 2), (3, 3), (4, 3), (5, 3), (5, 2), (5, 1), (6, 1), (6, 2), (6, 3), (6, 4), (5, 4), (5, 5), (4, 5),
+            (4, 6), (3, 6), (3, 5), (2, 5), (2, 4), (1, 4), (1, 5), (0, 5), (0, 4), (0, 3), (0, 2)]
+    return [], [(i * 3.6 / len(path), [cell]) for i, cell in enumerate(path)]
+
+
+def merge():
+    """Merged: light runs down two branches that join into one."""
+    shape = drawn(".#...#.", ".#...#.", ".#...#.", "..#.#..", "...#...", "...#...", "...#...")
+    return shape, together(shape, lambda cell: cell[1] * .17)
+
+
+def blocks():
+    """Projects: four blocks light up in turn."""
+    shape = drawn("###.###", "###.###", "###.###", ".......", "###.###", "###.###", "###.###")
+    return shape, together(shape, lambda cell: {(0, 0): 0, (1, 0): .9, (1, 1): 1.8, (0, 1): 2.7}[cell[0] // 4, cell[1] // 4])
+
+
+def star():
+    """Stars: a glint passes over a star."""
+    shape = drawn("...#...", "...#...", "#######", ".#####.", "..#.#..", ".#...#.")
+    return shape, together(shape, lambda cell: (cell[0] + cell[1]) * .11)
+
+
+ICONS = {"ring": ring, "walk": walk, "merge": merge, "blocks": blocks, "glint": star}
 
 
 class Card:
@@ -79,14 +95,18 @@ class Card:
         return f'<g transform="translate({x:.2f} {y:g}) scale({size / 1000:g})">{"".join(uses)}</g>'
 
     def text(self, x, y, t, size=13, font="regular", fill=DIM, end=False):
-        x -= self.width(t, size) if end else 0
+        x = round(x - self.width(t, size)) if end else x
         self.add(f'<g fill="{fill}">{self.letters(x, y, t, size, font)}</g>')
         return x + self.width(t, size)
 
-    def title(self, x, y, t, h, gap):
-        w, k = h * .54, h * .145
-        d = "".join(f'<path transform="translate({x + k / 2 + i * (w + gap):.2f} {y})" d="{segment_letter(ch, w, h, k)}"/>' for i, ch in enumerate(t) if ch != " ")
-        self.add(f'<g fill="{INK}">{d}</g>')
+    def matrix(self, x, y, t, pitch, dot, fill=INK):
+        """Dot-matrix letters, 5 by 7 dots. y is the top edge. Dots are centered on the pixel grid."""
+        d, half = "", (pitch - 1) / 2
+        for ch in t:
+            wide, on = FONTS["dots"][ch]
+            d += "".join(f"M{x + c * pitch + half:g} {y + r * pitch + half:g}h0" for c, r in on)
+            x += wide * pitch
+        self.add(f'<path d="{d}" fill="none" stroke="{fill}" stroke-width="{dot}" stroke-linecap="round"/>')
 
     def brackets(self, x, y, w, h=13):
         self.add(f'<path d="M{x + 4} {y}H{x + 1}V{y + h}H{x + 4}M{x + w - 4} {y}H{x + w - 1}V{y + h}H{x + w - 4}" fill="none" stroke="{INK}" stroke-width="2"/>')
@@ -111,28 +131,30 @@ class Card:
             self.add(f'<g class="move" mask="url(#{mask})"><rect class="s{n}" x="{x:.1f}" y="{top - 6:.1f}" width="{band:.1f}" height="{high + 12:.1f}" fill="{fill}"/></g>')
         return at
 
-    def dots(self, x, y, pitch, kind):
-        """A 7 by 7 grid of dots: 'ring' grows from the center, 'walk' is a point of light with a trail."""
-        size = pitch * .72
-        cells = [(c, r) for r in range(7) for c in range(7)]
-        self.add(f'<path fill="#41200c" d="{"".join(f"M{x + c * pitch:.1f} {y + r * pitch:.1f}h{size:.1f}v{size:.1f}h-{size:.1f}z" for c, r in cells)}"/>')
-        if kind == "ring":
-            period, when = 1.8, {(c, r): ((c - 3) ** 2 + (r - 3) ** 2) ** .5 / 4.25 * 1.25 for c, r in cells}
-        else:
-            walk = [(0, 1), (1, 1), (2, 1), (2, 2), (3, 2), (3, 3), (4, 3), (5, 3), (5, 2), (5, 1), (6, 1), (6, 2), (6, 3), (6, 4), (5, 4), (5, 5), (4, 5),
-                    (4, 6), (3, 6), (3, 5), (2, 5), (2, 4), (1, 4), (1, 5), (0, 5), (0, 4), (0, 3), (0, 2)]
-            period, when = 3.6, {cell: i * 3.6 / len(walk) for i, cell in enumerate(walk)}
+    def icon(self, x, y, kind, start=0):
+        """A 7 by 7 grid of dots, 20 pixels wide, with a small moving picture in it."""
+        def squares(cells):
+            return "".join(f"M{x + c * 3} {y + r * 3}h2v2h-2z" for c, r in cells)
+
+        grid = [(c, r) for r in range(7) for c in range(7)]
+        self.add(f'<path fill="#38190a" d="{squares(grid)}"/>')
+        shape, steps = ICONS[kind]()
+        if shape:
+            self.add(f'<path fill="#bd5a18" d="{squares(shape)}"/>')
         self.add('<g class="move">' + "".join(
-            f'<rect class="{kind}" style="animation-delay:{t - period:.2f}s" x="{x + c * pitch:.1f}" y="{y + r * pitch:.1f}" width="{size:.1f}" height="{size:.1f}" opacity="0"/>'
-            for (c, r), t in when.items()) + "</g>")
-        # What people see who asked for less motion: a still ring.
-        self.add(f'<path class="still" fill="#f2932f" d="{"".join(f"M{x + c * pitch:.1f} {y + r * pitch:.1f}h{size:.1f}v{size:.1f}h-{size:.1f}z" for c, r in cells if 1.9 < ((c - 3) ** 2 + (r - 3) ** 2) ** .5 < 2.4)}"/>')
+            f'<g class="{kind}" style="animation-delay:{start + t - 7.2:.2f}s" opacity="0"><path d="{squares(cells)}"/></g>'
+            for t, cells in steps) + "</g>")
+        # What people see who asked for less motion: the same picture, lit and still.
+        self.add(f'<path class="still" fill="#f2932f" d="{squares(shape or [c for c in grid if 1.9 < far(c) < 2.4])}"/>')
 
     def finish(self, h, title):
         css = ("@keyframes ring{0%{opacity:0;fill:#ffd75e}10%{opacity:1;fill:#ffd75e}28%{opacity:.9;fill:#f58a1f}48%,to{opacity:0;fill:#c9540e}}.ring{animation:ring 1.8s linear infinite}"
                "@keyframes walk{0%{opacity:0;fill:#ffe45e}3%{opacity:1;fill:#ffe45e}12%{opacity:.95;fill:#f79a24}34%,to{opacity:0;fill:#b5480c}}.walk{animation:walk 3.6s linear infinite}"
+               "@keyframes merge{0%{opacity:0;fill:#ffd75e}5%{opacity:1;fill:#ffd75e}20%{opacity:1;fill:#f79a24}42%,to{opacity:0;fill:#c9540e}}.merge{animation:merge 3.6s linear infinite}"
+               "@keyframes blocks{0%{opacity:0;fill:#ffc24a}5%,20%{opacity:1;fill:#ffb43a}38%,to{opacity:0;fill:#c9540e}}.blocks{animation:blocks 3.6s linear infinite}"
+               "@keyframes glint{0%{opacity:0;fill:#ffe9a8}5%{opacity:1;fill:#ffe9a8}16%{opacity:1;fill:#f79a24}50%,to{opacity:0;fill:#c9540e}}.glint{animation:glint 3.6s linear infinite}"
                "@keyframes rise{from{transform:scaleY(0)}}.bar{transform-box:fill-box;transform-origin:50% 100%;animation:rise .8s cubic-bezier(.2,.8,.2,1) backwards}"
-               "@keyframes twinkle{0%,60%,to{opacity:0}80%{opacity:1}}.star{animation:twinkle 7.2s ease-in-out infinite}"
+               "@keyframes twinkle{0%,60%,to{opacity:0}80%{opacity:1}}.dusk{animation:twinkle 7.2s ease-in-out infinite}"
                + "".join(self.css) +
                ".still{display:none}@media(prefers-reduced-motion:reduce){.move{display:none}.still{display:inline}.bar{animation:none}}")
         shapes = "".join(f'<path id="{g}" d="{FONTS[f]["glyphs"][c][1]}"/>' for (f, c), g in self.used.items())
@@ -151,7 +173,7 @@ def chart(c, f, x, y, w, h, pitch):
     n = int(w // pitch)
     first, last = f["merges"][0][0], f["merges"][-1][0]
     span = max((last - first).total_seconds(), 1)
-    left = x + (w - n * pitch + pitch * .3) / 2
+    left = x + round((w - n * pitch + 2) / 2)
     # Lightest at the bottom, darkest on top.
     order = [k for k in reversed(range(len(names))) if names[k] != "Other"] + [k for k in range(len(names)) if names[k] == "Other"]
     out, scale = [], h * .94 / len(f["merges"])
@@ -163,7 +185,7 @@ def chart(c, f, x, y, w, h, pitch):
             high = sum((lang if lang in names else "Other") == names[k] for lang in done) * scale
             if high:
                 at -= high
-                parts = f'<rect x="{left + i * pitch:.1f}" y="{at:.1f}" width="{pitch * .7:.1f}" height="{y + h - at:.1f}" fill="{color(names[k], k)}"/>' + parts
+                parts = f'<rect x="{left + i * pitch:.1f}" y="{at:.1f}" width="{pitch - 2}" height="{y + h - at:.1f}" fill="{color(names[k], k)}"/>' + parts
         out.append(f'<g class="bar" style="animation-delay:{i * .012:.2f}s">{parts}</g>')
     c.add("".join(out))
 
@@ -181,31 +203,39 @@ def short(n):
 def cells(c, prs, x, y, w):
     """The strip on top: one square per pull request, newest on the right, brighter once merged."""
     c.brackets(x, y - 1, w, 11)
-    pitch, size = 10.5, 6
+    pitch, size = 11, 6
     n = int((w - 28) // pitch)
     last = prs[-n:]
-    left = x + w / 2 - (len(last) * pitch - (pitch - size)) / 2
+    left = x + w // 2 - (len(last) * pitch - (pitch - size)) / 2
     pick = random.Random(7)
     stars = ""
     for i, state in enumerate(last):
-        c.rect(round(left + i * pitch, 1), y + 1.5, size, size, "#3d3d3b" if state == "merged" else "#1a1a1a")
+        c.rect(round(left + i * pitch, 1), y + 1, size, size, "#3d3d3b" if state == "merged" else "#1a1a1a")
         if pick.random() < .3:
-            stars += f'<rect class="star" style="animation-delay:-{pick.random() * 7.2:.1f}s" x="{left + i * pitch:.1f}" y="{y + 1.5}" width="{size}" height="{size}" fill="{pick.choice(["#8a8a86", "#b5561d", "#8a8a86"])}" opacity="0"/>'
+            stars += f'<rect class="dusk" style="animation-delay:-{pick.random() * 7.2:.1f}s" x="{left + i * pitch:.1f}" y="{y + 1}" width="{size}" height="{size}" fill="{pick.choice(["#8a8a86", "#b5561d", "#8a8a86"])}" opacity="0"/>'
     c.add(f'<g class="move">{stars}</g>')
 
 
-def stat(c, x, y, w, label, value, live=False):
-    c.brackets(x, y - 11, w, 14)
-    size, words = 13, [(label + ":", "regular", DIM), (value, "bold", INK)]
-    long = c.width(label + ":" + value, size) + 5 + (24 if live else 0)
-    at = x + (w - long) / 2
-    if live:
-        c.dots(at, y - 12.6, 2.5, "ring")
-        at += 24
-        c.glow(at, y, [(label + ":", "regular", DIM), ("gap", "", ""), (value, "bold", INK)], size)
-    else:
-        at = c.text(at, y, words[0][0], size) + 5
-        c.text(at, y, value, size, "bold", INK)
+def dots_wide(value):
+    return sum(FONTS["dots"][ch][0] for ch in value) * 3 - 4
+
+
+def column(c, x, y, w, pad, size, stats):
+    """Bracketed figures under each other: a moving icon, the number in dots, its name. All three line up."""
+    number = x + pad + 20 + 8
+    names = number + max(dots_wide(value) for _, value, _, _ in stats) + 9
+    # Very long numbers: let each name follow its own number instead.
+    level = all(names + c.width(label, size) <= x + w - 6 for label, _, _, _ in stats)
+    for i, (label, value, icon, start) in enumerate(stats):
+        yy = y + i * 39
+        c.brackets(x, yy, w, 21)
+        c.icon(x + pad, yy + 1, icon, start)
+        c.matrix(number, yy, value, 3, 2.5)
+        at = names if level else number + dots_wide(value) + 7
+        if icon == "ring":
+            c.glow(at, yy + 15, [(label, "regular", DIM)], size)
+        else:
+            c.text(at, yy + 15, label, size)
 
 
 def legend(c, f, x, y, room, size):
@@ -223,30 +253,30 @@ def card(f, phone):
     c, R = Card(W), W - P
     y = 18
     label = "Synced from GitHub"
-    long = c.width(label, 12) + 24
+    long = c.width(label, SMALL) + 27
     cells(c, f["states"], P, y, R - P if phone else R - P - long - 20)
     if not phone:
-        c.dots(R - long, y - 3.6, 2.5, "walk")
-        c.glow(R - long + 24, y + 9, [(label, "regular", DIM)], 12, -1.8)
-    y += 30
-    high = 20 if phone else 21
-    c.title(P, y, "OPEN SOURCE", high, 6.6 if phone else 6.2)
-    c.title(P, y + high + 11, "CONTRIBUTIONS", high, 6.6 if phone else 6.2)
-    stats = [("Merged", f"{f['merged']:,}"), ("Projects", f"{f['projects']:,}"), ("Repo stars", short(f["stars"])), ("In review", f"{f['review']:,}")]
+        long = round(long)
+        c.icon(R - long, y - 5, "walk")
+        c.glow(R - long + 27, y + 9, [(label, "regular", DIM)], SMALL, -1.8)
+    y += 32
+    c.matrix(P, y, "OPEN SOURCE", 4, 3.3)
+    c.matrix(P, y + 36, "CONTRIBUTIONS", 4, 3.3)
+    left = [("Merged", f"{f['merged']:,}", "merge", 0), ("Stars" if phone else "Repo stars", short(f["stars"]), "glint", 1.4)]
+    right = [("Projects", f"{f['projects']:,}", "blocks", .5), ("In review", f"{f['review']:,}", "ring", 0)]
     if phone:
-        y += 2 * high + 11 + 34
-        w, sx = (R - P - 10) / 2, P
+        y += 64 + 22
+        column(c, P, y, 167, 9, 11, left)
+        column(c, P + 175, y, 153, 9, 11, right)
     else:
-        w = 176
-        sx = R - 2 * w - 12
-        y += 15
-    for i, (label, value) in enumerate(stats):
-        stat(c, sx + (i % 2) * (w + (10 if phone else 12)), y + (i // 2) * 31, w, label, value, i == 3)
-    y += 31 + 21
+        y += 2
+        column(c, R - 392, y, 206, 11, SMALL, left)
+        column(c, R - 176, y, 176, 11, SMALL, right)
+    y += 39 + 21 + (20 if phone else 22)
     # The two panels.
     side = R - P if phone else 236
     main = R - P if phone else R - P - side
-    size = 12
+    size = 12 if phone else SMALL
     top, plot = y, 74
     c.text(P + 12, top + 19, "MERGED OVER TIME", size, "bold", INK)
     legend(c, f, P + 12, top + 47, main - 24, 11.5 if phone else size)
@@ -265,7 +295,7 @@ def card(f, phone):
     c.text(x + 12, ptop + 19, "BEST-KNOWN PROJECTS", size, "bold", INK)
     col, row = (side - 24 + (18 if phone else 0)) / cols, (pbottom - ptop - 28 - 12) / rows
     for i, (name, stars) in enumerate(f["best"][:6]):
-        xx, yy = x + 12 + col * (i % cols), ptop + 28 + 6 + row * (i // cols + .5) + 4.5
+        xx, yy = x + 12 + col * (i % cols), round(ptop + 28 + 6 + row * (i // cols + .5) + 4.5)
         room = col - (18 if phone else 0)
         value = short(stars)
         while c.width(name + " " + value, size) > room - 14:
