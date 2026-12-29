@@ -1,0 +1,1003 @@
+{
+ "prs": [
+  {
+   "url": "https://github.com/uutils/findutils/pull/1164",
+   "title": "find: match -regex by bytes in the C locale",
+   "state": "merged",
+   "opened": "2026-12-27T08:29:23Z",
+   "merged": "2026-12-28T11:19:10Z"
+  },
+  {
+   "url": "https://github.com/uutils/diffutils/pull/479",
+   "title": "diff: support -I in the unified and context formats",
+   "state": "waiting",
+   "opened": "2026-12-27T08:36:31Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/uutils/coreutils/pull/17986",
+   "title": "tee: exit in nopipe modes once all outputs are closed",
+   "state": "waiting",
+   "opened": "2026-12-27T08:37:56Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/apache/arrow-rs/pull/12941",
+   "title": "fix(arrow-array): make UnionBuilder's child fields always nullable",
+   "state": "closed",
+   "opened": "2026-12-27T09:05:27Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/version-fox/vfox/pull/1224",
+   "title": "feat(http): use GITHUB_TOKEN for GitHub API requests",
+   "state": "merged",
+   "opened": "2026-12-27T11:10:50Z",
+   "merged": "2026-12-27T15:52:32Z"
+  },
+  {
+   "url": "https://github.com/ChurchCRM/CRM/pull/14577",
+   "title": "Count characters, not bytes, in the password length check",
+   "state": "merged",
+   "opened": "2026-12-27T11:32:40Z",
+   "merged": "2026-12-28T05:28:53Z"
+  },
+  {
+   "url": "https://github.com/apache/arrow-go/pull/2020",
+   "title": "fix(arrow/array): stop writing run ends twice when reading lists from JSON",
+   "state": "waiting",
+   "opened": "2026-12-27T12:24:30Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/RDFLib/rdflib/pull/3956",
+   "title": "fix(container): count items already in the list",
+   "state": "waiting",
+   "opened": "2026-12-27T12:47:22Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/nuxt/ui/pull/7704",
+   "title": "fix(FileUpload): reuse and revoke file preview URLs",
+   "state": "approved",
+   "opened": "2026-12-27T12:59:12Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/fursonek/smooth/pull/1013",
+   "title": "Delete a whole emoji with one Backspace",
+   "state": "merged",
+   "opened": "2026-12-27T13:14:30Z",
+   "merged": "2026-12-29T04:49:24Z"
+  },
+  {
+   "url": "https://github.com/tangency-labs/solidcraft/pull/42293",
+   "title": "Mirror: get a second component in the Browser, not just copied shapes",
+   "state": "merged",
+   "opened": "2026-12-27T13:48:19Z",
+   "merged": "2026-12-27T19:46:24Z"
+  },
+  {
+   "url": "https://github.com/boykopovar/AnyPS5/pull/33489",
+   "title": "fix(web): accept an app folder dropped on the page",
+   "state": "merged",
+   "opened": "2026-12-27T14:12:50Z",
+   "merged": "2026-12-28T06:07:57Z"
+  },
+  {
+   "url": "https://github.com/tangency-labs/solidcraft/pull/42881",
+   "title": "Insert Part: the 69 series ball bearings, 691 to 6910",
+   "state": "merged",
+   "opened": "2026-12-28T07:46:36Z",
+   "merged": "2026-12-28T15:28:55Z"
+  },
+  {
+   "url": "https://github.com/version-fox/vfox/pull/1239",
+   "title": "feat(plugin): let plugins compare versions",
+   "state": "merged",
+   "opened": "2026-12-28T07:47:59Z",
+   "merged": "2026-12-28T09:43:36Z"
+  },
+  {
+   "url": "https://github.com/RustJX/rustjx/pull/127",
+   "title": "fix(dev): ignore a custom Cargo target directory",
+   "state": "waiting",
+   "opened": "2026-12-28T07:49:00Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/ansvisor/ansvisor/pull/4100",
+   "title": "fix(web): show 1M instead of 1000k for numbers just below a million",
+   "state": "merged",
+   "opened": "2026-12-28T07:50:21Z",
+   "merged": "2026-12-28T22:43:33Z"
+  },
+  {
+   "url": "https://github.com/Crokily/pi-durable-bot/pull/408",
+   "title": "pots wake --at with only a date wakes the bot at local midnight, not midnight UTC",
+   "state": "waiting",
+   "opened": "2026-12-28T07:51:05Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/WeftCut/WeftCut/pull/423",
+   "title": "fix(subtitles): import the ASS hard space \\h as a no-break space",
+   "state": "merged",
+   "opened": "2026-12-28T07:53:03Z",
+   "merged": "2026-12-29T04:43:20Z"
+  },
+  {
+   "url": "https://github.com/gookit/config/pull/270",
+   "title": "fix: keep the whole flag description when it contains a colon",
+   "state": "merged",
+   "opened": "2026-12-28T07:53:53Z",
+   "merged": "2026-12-29T01:22:23Z"
+  },
+  {
+   "url": "https://github.com/projectdiscovery/cloudlist/pull/896",
+   "title": "fix(schema): treat blank config values as not set",
+   "state": "approved",
+   "opened": "2026-12-28T07:54:41Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/micro/go-micro/pull/5162",
+   "title": "fix(cache): apply the default expiration in the redis cache",
+   "state": "merged",
+   "opened": "2026-12-28T07:55:14Z",
+   "merged": "2026-12-28T13:29:41Z"
+  },
+  {
+   "url": "https://github.com/nyakang/nyaterm/pull/1678",
+   "title": "fix(core): import top-level Xshell sessions without a group",
+   "state": "merged",
+   "opened": "2026-12-28T07:55:50Z",
+   "merged": "2026-12-29T02:17:25Z"
+  },
+  {
+   "url": "https://github.com/marselnenaj/tachyon/pull/89",
+   "title": "fix(registers): stop using the US state code as the city (#84)",
+   "state": "merged",
+   "opened": "2026-12-28T07:56:50Z",
+   "merged": "2026-12-28T11:32:01Z"
+  },
+  {
+   "url": "https://github.com/MartinDelophy/ai-video-editor/pull/158",
+   "title": "Decode quotes and numeric character references in WebVTT captions",
+   "state": "merged",
+   "opened": "2026-12-28T07:57:38Z",
+   "merged": "2026-12-28T08:40:57Z"
+  },
+  {
+   "url": "https://github.com/Sudhendra/pretrain-index/pull/18",
+   "title": "fix(cli): report unknown symptoms in diagnose",
+   "state": "waiting",
+   "opened": "2026-12-28T07:58:21Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/reef-pi/reef-pi/pull/3533",
+   "title": "(bug) Reject lunar profiles with an invalid start or end time",
+   "state": "waiting",
+   "opened": "2026-12-28T07:59:09Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/epicweb-dev/epic-stack/pull/1112",
+   "title": "fix: return cached Buffers from SQLite as Buffers",
+   "state": "merged",
+   "opened": "2026-12-28T08:00:04Z",
+   "merged": "2026-12-28T08:06:49Z"
+  },
+  {
+   "url": "https://github.com/seraui/seraui/pull/59",
+   "title": "fix: show the volume slider value as a percentage of its range",
+   "state": "waiting",
+   "opened": "2026-12-28T08:02:32Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/gookit/validate/pull/424",
+   "title": "fix: replace every {field} in a message without arguments",
+   "state": "merged",
+   "opened": "2026-12-28T10:45:57Z",
+   "merged": "2026-12-29T01:21:43Z"
+  },
+  {
+   "url": "https://github.com/inotify-tools/inotify-tools/pull/279",
+   "title": "inotifywatch: Refuse to sort by move and close with -d, too",
+   "state": "merged",
+   "opened": "2026-12-28T10:46:32Z",
+   "merged": "2026-12-29T00:26:30Z"
+  },
+  {
+   "url": "https://github.com/CrossGL/crosstl/pull/6228",
+   "title": "Refuse a derived output path that is the input file",
+   "state": "merged",
+   "opened": "2026-12-28T10:47:07Z",
+   "merged": "2026-12-28T12:30:23Z"
+  },
+  {
+   "url": "https://github.com/giuliastro/harness-remote/pull/743",
+   "title": "fix(bridge): accept --acp-arg values that start with --",
+   "state": "merged",
+   "opened": "2026-12-28T10:47:48Z",
+   "merged": "2026-12-28T12:14:37Z"
+  },
+  {
+   "url": "https://github.com/secfoo-com/secfoo/pull/469",
+   "title": "fix: print square brackets in secfoo show reports as they are",
+   "state": "waiting",
+   "opened": "2026-12-28T10:49:08Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/sea-bass/pyrobosim/pull/472",
+   "title": "Check the goal point in is_connectable()",
+   "state": "merged",
+   "opened": "2026-12-28T10:49:43Z",
+   "merged": "2026-12-28T13:24:02Z"
+  },
+  {
+   "url": "https://github.com/kovidgoyal/kitty/pull/11260",
+   "title": "kitten update-self: Fix stray %s in the download progress when the total size is unknown",
+   "state": "merged",
+   "opened": "2026-12-28T10:50:57Z",
+   "merged": "2026-12-28T11:39:55Z"
+  },
+  {
+   "url": "https://github.com/mathua-com/mathua/pull/1555",
+   "title": "fix(coursemapper): keep topics that start like a weekday",
+   "state": "merged",
+   "opened": "2026-12-28T10:51:50Z",
+   "merged": "2026-12-29T06:20:31Z"
+  },
+  {
+   "url": "https://github.com/Yeachan-Heo/oh-my-codex/pull/5026",
+   "title": "fix(session): reject partly numeric --limit and --context values",
+   "state": "merged",
+   "opened": "2026-12-28T10:54:20Z",
+   "merged": "2026-12-28T19:14:38Z"
+  },
+  {
+   "url": "https://github.com/monperrus/crawler-user-agents/pull/531",
+   "title": "fix: keep regex escapes when matching case-insensitively in Python",
+   "state": "waiting",
+   "opened": "2026-12-28T10:54:57Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/barrust/pyspellchecker/pull/219",
+   "title": "fix: use the requested encoding when exporting a gzipped dictionary",
+   "state": "waiting",
+   "opened": "2026-12-28T10:55:33Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/Valen-Team/Roller/pull/250",
+   "title": "fix(import): check that --since is a date",
+   "state": "merged",
+   "opened": "2026-12-28T10:56:31Z",
+   "merged": "2026-12-28T12:17:25Z"
+  },
+  {
+   "url": "https://github.com/SikamikanikoBG/homelab-monitor/pull/434",
+   "title": "fix(uptime): answer a malformed address with a message, not a 500",
+   "state": "merged",
+   "opened": "2026-12-28T10:57:44Z",
+   "merged": "2026-12-29T04:37:37Z"
+  },
+  {
+   "url": "https://github.com/alltheplaces/alltheplaces/pull/23127",
+   "title": "Read \"12-5 PM\" as starting at noon in opening hours",
+   "state": "waiting",
+   "opened": "2026-12-28T10:58:28Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/json-schema-faker/json-schema-faker/pull/909",
+   "title": "fix: generate different items with --count when no seed is set",
+   "state": "approved",
+   "opened": "2026-12-28T11:13:02Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/melonjs/melonJS/pull/2054",
+   "title": "Mesh: a material whose name has a space keeps its color and texture",
+   "state": "merged",
+   "opened": "2026-12-28T11:13:59Z",
+   "merged": "2026-12-28T12:50:04Z"
+  },
+  {
+   "url": "https://github.com/fabio-rovai/open-ontologies/pull/605",
+   "title": "fix(ingest): reject YAML and NDJSON shapes that cannot be mapped",
+   "state": "waiting",
+   "opened": "2026-12-28T11:14:36Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/zzet/gortex/pull/3451",
+   "title": "fix(makefile): link a make call with options before its target",
+   "state": "merged",
+   "opened": "2026-12-28T11:15:36Z",
+   "merged": "2026-12-28T14:47:57Z"
+  },
+  {
+   "url": "https://github.com/oxi-proxy/clash-rs/pull/2018",
+   "title": "fix(api): reject unknown record types in /dns/query",
+   "state": "merged",
+   "opened": "2026-12-28T11:17:14Z",
+   "merged": "2026-12-29T07:29:47Z"
+  },
+  {
+   "url": "https://github.com/adafruit/Adafruit_Blinka/pull/1186",
+   "title": "keypad: report key events again after reset()",
+   "state": "waiting",
+   "opened": "2026-12-28T12:21:57Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/messense/jieba-rs/pull/196",
+   "title": "Skip byte order marks in load_dict",
+   "state": "waiting",
+   "opened": "2026-12-28T12:22:36Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/pypa/bandersnatch/pull/2482",
+   "title": "Print a usage error when the command is missing",
+   "state": "merged",
+   "opened": "2026-12-28T12:23:20Z",
+   "merged": "2026-12-28T16:24:34Z"
+  },
+  {
+   "url": "https://github.com/wormi4ok/evernote2md/pull/170",
+   "title": "Find export files with brackets or braces in the name",
+   "state": "waiting",
+   "opened": "2026-12-28T12:23:52Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/moinwiki/moin/pull/2498",
+   "title": "ItemList macro: keep equals signs inside item titles",
+   "state": "merged",
+   "opened": "2026-12-28T12:24:21Z",
+   "merged": "2026-12-28T13:15:16Z"
+  },
+  {
+   "url": "https://github.com/EschatiaLabs/localdive/pull/498",
+   "title": "fix(cli): name the broken config file in mcp and report",
+   "state": "waiting",
+   "opened": "2026-12-28T12:25:32Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/aixisstudio/Wiretap/pull/165",
+   "title": "fix(nlquery): match country names as whole words",
+   "state": "merged",
+   "opened": "2026-12-28T12:26:51Z",
+   "merged": "2026-12-29T12:08:36Z"
+  },
+  {
+   "url": "https://github.com/Eyevinn/mp4ff/pull/774",
+   "title": "fix(cmd): apply -m to Annex B input in mp4ff-nallister",
+   "state": "merged",
+   "opened": "2026-12-28T12:27:32Z",
+   "merged": "2026-12-28T22:56:38Z"
+  },
+  {
+   "url": "https://github.com/marcolivierarsenault/moonraker-home-assistant/pull/899",
+   "title": "Carry rounded seconds into minutes in time sensors",
+   "state": "waiting",
+   "opened": "2026-12-28T12:28:16Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/gridaco/grida/pull/1292",
+   "title": "fix(tokens): render null as empty text in templates",
+   "state": "merged",
+   "opened": "2026-12-28T12:30:13Z",
+   "merged": "2026-12-28T19:08:26Z"
+  },
+  {
+   "url": "https://github.com/DresdenGman/QuietFrame/pull/128",
+   "title": "fix(replay): read QUIETFRAME_LOCALE in the replay command",
+   "state": "merged",
+   "opened": "2026-12-28T14:09:59Z",
+   "merged": "2026-12-28T20:20:43Z"
+  },
+  {
+   "url": "https://github.com/0xJacky/nginx-ui/pull/2350",
+   "title": "fix(notification): escape HTML in Telegram messages",
+   "state": "merged",
+   "opened": "2026-12-28T14:10:43Z",
+   "merged": "2026-12-29T07:37:51Z"
+  },
+  {
+   "url": "https://github.com/lioensky/VCPToolBox/pull/809",
+   "title": "fix(logger): write error details to the log file instead of {}",
+   "state": "merged",
+   "opened": "2026-12-28T14:11:27Z",
+   "merged": "2026-12-29T05:39:24Z"
+  },
+  {
+   "url": "https://github.com/OWASP/wstg/pull/1938",
+   "title": "Sensitive Information over HTTP: correct the session cookie example text",
+   "state": "merged",
+   "opened": "2026-12-28T14:12:37Z",
+   "merged": "2026-12-28T22:07:15Z"
+  },
+  {
+   "url": "https://github.com/msoedov/agentic_security/pull/804",
+   "title": "fix(streaming): leave Gemini thoughts out of the joined reply",
+   "state": "merged",
+   "opened": "2026-12-28T14:13:58Z",
+   "merged": "2026-12-28T15:18:32Z"
+  },
+  {
+   "url": "https://github.com/AvroraCL/arachne/pull/54",
+   "title": "Report errors that AI services return inside an HTTP 200 reply or stream",
+   "state": "waiting",
+   "opened": "2026-12-28T14:16:04Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/SBoudrias/Inquirer.js/pull/2643",
+   "title": "docs(@inquirer/editor): correct the waitForUserInput description",
+   "state": "merged",
+   "opened": "2026-12-28T14:16:48Z",
+   "merged": "2026-12-28T21:06:39Z"
+  },
+  {
+   "url": "https://github.com/PiSugar/whisplay-ai-chatbot/pull/125",
+   "title": "Keep quotes around .env values that need them",
+   "state": "waiting",
+   "opened": "2026-12-28T14:17:21Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/EschatiaLabs/reevesagents/pull/782",
+   "title": "fix(cli): refuse an empty run id in agents",
+   "state": "waiting",
+   "opened": "2026-12-28T14:18:00Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/apache/hudi-rs/pull/1704",
+   "title": "docs(python): say that relative table paths work",
+   "state": "waiting",
+   "opened": "2026-12-28T14:19:09Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/flyl1u/fly-island/pull/279",
+   "title": "fix(weather): find time zones by padded UTC offsets like UTC+08:00",
+   "state": "waiting",
+   "opened": "2026-12-29T08:30:35Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/maks-sh/scikit-uplift/pull/408",
+   "title": "Report non-binary labels clearly when there are three or more values",
+   "state": "merged",
+   "opened": "2026-12-29T08:49:12Z",
+   "merged": "2026-12-29T11:59:49Z"
+  },
+  {
+   "url": "https://github.com/kiwifs/kiwifs/pull/686",
+   "title": "fix(dql): match startswith and endswith text literally",
+   "state": "waiting",
+   "opened": "2026-12-29T08:50:03Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/jswysnemc/mark-shot/pull/272",
+   "title": "fix(config): name the real option in new config files",
+   "state": "waiting",
+   "opened": "2026-12-29T08:50:27Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/Hufe921/canvas-editor/pull/1546",
+   "title": "fix: count dates and split words at tabs in word count",
+   "state": "merged",
+   "opened": "2026-12-29T08:50:50Z",
+   "merged": "2026-12-29T12:18:53Z"
+  },
+  {
+   "url": "https://github.com/eitchtee/WYGIWYH/pull/737",
+   "title": "fix: show an error instead of crashing on an amount that is not a number",
+   "state": "waiting",
+   "opened": "2026-12-29T08:52:55Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/dream-num/officelab/pull/758",
+   "title": "docs(cli): fix the Doc Skill image enum and paragraph index base",
+   "state": "waiting",
+   "opened": "2026-12-29T08:53:19Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/zzet/gortex/pull/3518",
+   "title": "fix(makefile): stop at a shell operator after a skipped make option",
+   "state": "approved",
+   "opened": "2026-12-29T08:55:21Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/react-native-community/directory/pull/3157",
+   "title": "fix library API dropping names after a comma and a space",
+   "state": "merged",
+   "opened": "2026-12-29T09:19:49Z",
+   "merged": "2026-12-29T11:02:08Z"
+  },
+  {
+   "url": "https://github.com/conorbronsdon/avoid-ai-writing/pull/665",
+   "title": "fix(gate): skip deleted files in --glob",
+   "state": "waiting",
+   "opened": "2026-12-29T09:20:12Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/juananzzz/resonus/pull/437",
+   "title": "Match accented names in playlist files",
+   "state": "waiting",
+   "opened": "2026-12-29T09:20:33Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/erkamyaman/sleepytoken/pull/684",
+   "title": "fix(report): keep a number that belongs to the question",
+   "state": "waiting",
+   "opened": "2026-12-29T09:20:57Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/throttled/throttled/pull/130",
+   "title": "Allow zero in the MaxBurst error message",
+   "state": "waiting",
+   "opened": "2026-12-29T09:21:50Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/codewhale-hq/Codewhale/pull/8028",
+   "title": "fix: recognise iTerm2 over SSH for desktop notifications",
+   "state": "waiting",
+   "opened": "2026-12-29T09:21:59Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/aipoch/open-science/pull/5291",
+   "title": "fix(renderer): count whole units in relative times",
+   "state": "waiting",
+   "opened": "2026-12-29T09:22:11Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/ohler55/ojg/pull/442",
+   "title": "alt: convert json.Number in Float and String",
+   "state": "waiting",
+   "opened": "2026-12-29T10:42:52Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/brianvoe/gofakeit/pull/510",
+   "title": "Send int16 and uint16 from gofakeitserver as plain text",
+   "state": "waiting",
+   "opened": "2026-12-29T10:43:04Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/erkamyaman/blood-native/pull/265",
+   "title": "Show exported pictures whose names have #, ? or %",
+   "state": "waiting",
+   "opened": "2026-12-29T10:43:13Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/Xpra-org/xpra/pull/5275",
+   "title": "decode the credentials of automatically detected proxies",
+   "state": "merged",
+   "opened": "2026-12-29T10:43:17Z",
+   "merged": "2026-12-29T10:52:45Z"
+  },
+  {
+   "url": "https://github.com/Xuanwo/backon/pull/277",
+   "title": "fix: keep the method helper of #[backon] private",
+   "state": "merged",
+   "opened": "2026-12-29T10:43:37Z",
+   "merged": "2026-12-29T11:52:06Z"
+  },
+  {
+   "url": "https://github.com/duke-git/lancet/pull/505",
+   "title": "fix(package): [maputil] keep bool values in MapTo",
+   "state": "waiting",
+   "opened": "2026-12-29T10:43:48Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/moov-io/ach/pull/2131",
+   "title": "fix: report the invalid day in Addenda02 transaction dates",
+   "state": "waiting",
+   "opened": "2026-12-29T10:43:56Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/JJordan0C/owlr-ai/pull/132",
+   "title": "fix(cli): keep owlr read going past invalid UTF-8",
+   "state": "waiting",
+   "opened": "2026-12-29T10:44:04Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/projectdiscovery/naabu/pull/1974",
+   "title": "fix(runner): correct the disabled host discovery message",
+   "state": "waiting",
+   "opened": "2026-12-29T10:44:11Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/openfilm/openfilm/pull/923",
+   "title": "Doctor: shorten only the home folder itself to ~",
+   "state": "waiting",
+   "opened": "2026-12-29T10:46:09Z",
+   "merged": null
+  }
+ ],
+ "projects": {
+  "0xJacky/nginx-ui": {
+   "stars": 12000,
+   "language": "Go"
+  },
+  "adafruit/Adafruit_Blinka": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "aipoch/open-science": {
+   "stars": 4000,
+   "language": "TypeScript"
+  },
+  "aixisstudio/Wiretap": {
+   "stars": 1000,
+   "language": "Python"
+  },
+  "alltheplaces/alltheplaces": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "ansvisor/ansvisor": {
+   "stars": 0,
+   "language": "TypeScript"
+  },
+  "apache/arrow-go": {
+   "stars": 0,
+   "language": "Assembly"
+  },
+  "apache/hudi-rs": {
+   "stars": 0,
+   "language": "Rust"
+  },
+  "AvroraCL/arachne": {
+   "stars": 0,
+   "language": "JavaScript"
+  },
+  "barrust/pyspellchecker": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "boykopovar/AnyPS5": {
+   "stars": 64000,
+   "language": "C++"
+  },
+  "brianvoe/gofakeit": {
+   "stars": 5000,
+   "language": "Go"
+  },
+  "ChurchCRM/CRM": {
+   "stars": 1000,
+   "language": "PHP"
+  },
+  "codewhale-hq/Codewhale": {
+   "stars": 41000,
+   "language": "Rust"
+  },
+  "conorbronsdon/avoid-ai-writing": {
+   "stars": 7000,
+   "language": "JavaScript"
+  },
+  "Crokily/pi-durable-bot": {
+   "stars": 0,
+   "language": "TypeScript"
+  },
+  "CrossGL/crosstl": {
+   "stars": 2000,
+   "language": "Python"
+  },
+  "dream-num/officelab": {
+   "stars": 2000,
+   "language": "TypeScript"
+  },
+  "DresdenGman/QuietFrame": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "duke-git/lancet": {
+   "stars": 5000,
+   "language": "Go"
+  },
+  "eitchtee/WYGIWYH": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "epicweb-dev/epic-stack": {
+   "stars": 5000,
+   "language": "TypeScript"
+  },
+  "erkamyaman/blood-native": {
+   "stars": 0,
+   "language": "TypeScript"
+  },
+  "erkamyaman/sleepytoken": {
+   "stars": 2000,
+   "language": "Rust"
+  },
+  "EschatiaLabs/localdive": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "EschatiaLabs/reevesagents": {
+   "stars": 0,
+   "language": "TypeScript"
+  },
+  "Eyevinn/mp4ff": {
+   "stars": 0,
+   "language": "Go"
+  },
+  "fabio-rovai/open-ontologies": {
+   "stars": 3000,
+   "language": "Rust"
+  },
+  "flyl1u/fly-island": {
+   "stars": 1000,
+   "language": "TypeScript"
+  },
+  "fursonek/smooth": {
+   "stars": 11000,
+   "language": "Rust"
+  },
+  "giuliastro/harness-remote": {
+   "stars": 0,
+   "language": "JavaScript"
+  },
+  "gookit/config": {
+   "stars": 0,
+   "language": "Go"
+  },
+  "gookit/validate": {
+   "stars": 1000,
+   "language": "Go"
+  },
+  "gridaco/grida": {
+   "stars": 2000,
+   "language": "TypeScript"
+  },
+  "Hufe921/canvas-editor": {
+   "stars": 5000,
+   "language": "TypeScript"
+  },
+  "inotify-tools/inotify-tools": {
+   "stars": 3000,
+   "language": "Rust"
+  },
+  "JJordan0C/owlr-ai": {
+   "stars": 1000,
+   "language": "Rust"
+  },
+  "json-schema-faker/json-schema-faker": {
+   "stars": 3000,
+   "language": "JavaScript"
+  },
+  "jswysnemc/mark-shot": {
+   "stars": 0,
+   "language": "Rust"
+  },
+  "juananzzz/resonus": {
+   "stars": 0,
+   "language": "TypeScript"
+  },
+  "kiwifs/kiwifs": {
+   "stars": 0,
+   "language": "Go"
+  },
+  "kovidgoyal/kitty": {
+   "stars": 36000,
+   "language": "Go"
+  },
+  "lioensky/VCPToolBox": {
+   "stars": 2000,
+   "language": "JavaScript"
+  },
+  "maks-sh/scikit-uplift": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "marcolivierarsenault/moonraker-home-assistant": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "marselnenaj/tachyon": {
+   "stars": 0,
+   "language": "Rust"
+  },
+  "MartinDelophy/ai-video-editor": {
+   "stars": 1000,
+   "language": "JavaScript"
+  },
+  "mathua-com/mathua": {
+   "stars": 0,
+   "language": "Go"
+  },
+  "melonjs/melonJS": {
+   "stars": 6000,
+   "language": "JavaScript"
+  },
+  "messense/jieba-rs": {
+   "stars": 1000,
+   "language": "Rust"
+  },
+  "micro/go-micro": {
+   "stars": 23000,
+   "language": "Go"
+  },
+  "moinwiki/moin": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "monperrus/crawler-user-agents": {
+   "stars": 1000,
+   "language": "Go"
+  },
+  "moov-io/ach": {
+   "stars": 0,
+   "language": "Go"
+  },
+  "msoedov/agentic_security": {
+   "stars": 2000,
+   "language": "Python"
+  },
+  "nuxt/ui": {
+   "stars": 7000,
+   "language": "TypeScript"
+  },
+  "nyakang/nyaterm": {
+   "stars": 3000,
+   "language": "Rust"
+  },
+  "ohler55/ojg": {
+   "stars": 0,
+   "language": "Go"
+  },
+  "openfilm/openfilm": {
+   "stars": 11000,
+   "language": "JavaScript"
+  },
+  "OWASP/wstg": {
+   "stars": 10000,
+   "language": "JavaScript"
+  },
+  "oxi-proxy/clash-rs": {
+   "stars": 1000,
+   "language": "Rust"
+  },
+  "PiSugar/whisplay-ai-chatbot": {
+   "stars": 0,
+   "language": "TypeScript"
+  },
+  "projectdiscovery/cloudlist": {
+   "stars": 1000,
+   "language": "Go"
+  },
+  "projectdiscovery/naabu": {
+   "stars": 6000,
+   "language": "Go"
+  },
+  "pypa/bandersnatch": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "RDFLib/rdflib": {
+   "stars": 2000,
+   "language": "Python"
+  },
+  "react-native-community/directory": {
+   "stars": 1000,
+   "language": "TypeScript"
+  },
+  "reef-pi/reef-pi": {
+   "stars": 0,
+   "language": "JavaScript"
+  },
+  "RustJX/rustjx": {
+   "stars": 0,
+   "language": "Rust"
+  },
+  "SBoudrias/Inquirer.js": {
+   "stars": 21000,
+   "language": "TypeScript"
+  },
+  "sea-bass/pyrobosim": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "secfoo-com/secfoo": {
+   "stars": 1000,
+   "language": "Python"
+  },
+  "seraui/seraui": {
+   "stars": 1000,
+   "language": "TypeScript"
+  },
+  "SikamikanikoBG/homelab-monitor": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "Sudhendra/pretrain-index": {
+   "stars": 1000,
+   "language": "TypeScript"
+  },
+  "tangency-labs/solidcraft": {
+   "stars": 23000,
+   "language": "Rust"
+  },
+  "throttled/throttled": {
+   "stars": 1000,
+   "language": "Go"
+  },
+  "uutils/coreutils": {
+   "stars": 24000,
+   "language": "Rust"
+  },
+  "uutils/diffutils": {
+   "stars": 0,
+   "language": "Rust"
+  },
+  "uutils/findutils": {
+   "stars": 0,
+   "language": "Rust"
+  },
+  "Valen-Team/Roller": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "version-fox/vfox": {
+   "stars": 4000,
+   "language": "Go"
+  },
+  "WeftCut/WeftCut": {
+   "stars": 0,
+   "language": "TypeScript"
+  },
+  "wormi4ok/evernote2md": {
+   "stars": 1000,
+   "language": "Go"
+  },
+  "Xpra-org/xpra": {
+   "stars": 3000,
+   "language": "Python"
+  },
+  "Xuanwo/backon": {
+   "stars": 1000,
+   "language": "Rust"
+  },
+  "Yeachan-Heo/oh-my-codex": {
+   "stars": 34000,
+   "language": "TypeScript"
+  },
+  "zzet/gortex": {
+   "stars": 3000,
+   "language": "Go"
+  }
+ },
+ "updated": "2026-12-29T12:56:00Z"
+}

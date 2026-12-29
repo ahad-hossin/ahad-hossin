@@ -1,0 +1,36 @@
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: "23 1,5,9,13,17,21 * * *" # every four hours, UTC
+  push:
+    branches: [main, master]
+  workflow_dispatch: # the "Run workflow" button on the Actions page
+
+permissions:
+  contents: write # to save the new numbers here, and nothing else
+
+concurrency:
+  group: stats
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Read GitHub and redraw
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 stats/update.py
+      - name: Save if something changed
+        run: |
+          git add README.md stats
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update stats"
+          git push

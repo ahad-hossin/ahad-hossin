@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 238" width="410" height="238" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"><title>Languages: Python 11, Go 10, Rust 9, TypeScript 8, JavaScript 5, Other 2</title>
+<text x="0" y="20" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start">Languages</text>
+<text x="0" y="41" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start">Merged, by the project&#x27;s main language</text>
+<text x="0" y="73" font-size="15" font-weight="400" fill="#f0f6fc" text-anchor="start">Python</text>
+<path d="M118 58h248.0a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-248.0z" fill="#ab7df8"/>
+<text x="378" y="73" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="start">11</text>
+<text x="0" y="103" font-size="15" font-weight="400" fill="#f0f6fc" text-anchor="start">Go</text>
+<path d="M118 88h225.1a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-225.1z" fill="#ab7df8"/>
+<text x="355.091" y="103" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="start">10</text>
+<text x="0" y="133" font-size="15" font-weight="400" fill="#f0f6fc" text-anchor="start">Rust</text>
+<path d="M118 118h202.2a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-202.2z" fill="#ab7df8"/>
+<text x="332.182" y="133" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="start">9</text>
+<text x="0" y="163" font-size="15" font-weight="400" fill="#f0f6fc" text-anchor="start">TypeScript</text>
+<path d="M118 148h179.3a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-179.3z" fill="#ab7df8"/>
+<text x="309.273" y="163" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="start">8</text>
+<text x="0" y="193" font-size="15" font-weight="400" fill="#f0f6fc" text-anchor="start">JavaScript</text>
+<path d="M118 178h110.5a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-110.5z" fill="#ab7df8"/>
+<text x="240.545" y="193" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="start">5</text>
+<text x="0" y="223" font-size="15" font-weight="400" fill="#f0f6fc" text-anchor="start">Other</text>
+<path d="M118 208h41.8a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-41.8z" fill="#ab7df8"/>
+<text x="171.818" y="223" font-size="15" font-weight="600" fill="#f0f6fc" text-anchor="start">2</text>
+</svg>
