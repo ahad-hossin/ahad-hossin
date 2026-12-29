@@ -1,12 +1,23 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="46 pull requests merged in 44 open source projects, 45 in review. Languages: Go 11, Python 11, Rust 9, TypeScript 8, JavaScript 5, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), go-micro (23k stars), solidcraft (23k stars), Inquirer.js (21k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="57 pull requests merged in 54 open source projects, 43 in review. Languages: Go 15, Python 12, Rust 12, TypeScript 10, JavaScript 6, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), go-micro (23k stars), solidcraft (23k stars), Inquirer.js (21k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 46 merged</summary>
+<summary>All 57 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/erkamyaman/blood-native/pull/265">Show exported pictures whose names have #, ? or %</a><br><sub><b>erkamyaman/blood-native</b>, merged 29 Dec</sub></li>
+<li><a href="https://github.com/brianvoe/gofakeit/pull/510">Send int16 and uint16 from gofakeitserver as plain text</a><br><sub><b>brianvoe/gofakeit</b> (5k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/openfilm/openfilm/pull/923">Doctor: shorten only the home folder itself to ~</a><br><sub><b>openfilm/openfilm</b> (12k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/fabio-rovai/open-ontologies/pull/605">fix(ingest): reject YAML and NDJSON shapes that cannot be mapped</a><br><sub><b>fabio-rovai/open-ontologies</b> (3k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/throttled/throttled/pull/130">Correct the MaxBurst error message to allow zero</a><br><sub><b>throttled/throttled</b> (1k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/Keats/tera/pull/1091">docs: say what truncate cuts by without the unicode feature</a><br><sub><b>Keats/tera</b> (4k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/TedLin1993/all-set-tw/pull/574">fix(金額): 四捨五入後再選擇萬或億</a><br><sub><b>TedLin1993/all-set-tw</b>, merged 29 Dec</sub></li>
+<li><a href="https://github.com/zzet/gortex/pull/3518">fix(makefile): stop at a shell operator after a skipped make option</a><br><sub><b>zzet/gortex</b> (3k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/gookit/color/pull/186">docs: correct the HsvToRgb signature in the README</a><br><sub><b>gookit/color</b> (1k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/dannymcc/may/pull/515">fix: use the default when the remind days box is empty</a><br><sub><b>dannymcc/may</b>, merged 29 Dec</sub></li>
+<li><a href="https://github.com/JJordan0C/owlr-ai/pull/132">fix(cli): keep owlr read going past invalid UTF-8</a><br><sub><b>JJordan0C/owlr-ai</b> (1k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/wormi4ok/evernote2md/pull/170">Find export files with brackets or braces in the name</a><br><sub><b>wormi4ok/evernote2md</b> (1k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/Hufe921/canvas-editor/pull/1546">fix: count dates and split words at tabs in word count</a><br><sub><b>Hufe921/canvas-editor</b> (5k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/aixisstudio/Wiretap/pull/165">fix(nlquery): match country names as whole words</a><br><sub><b>aixisstudio/Wiretap</b> (1k stars), merged 29 Dec</sub></li>
@@ -56,24 +67,23 @@
 </ul>
 </details>
 <details>
-<summary>All 45 in review</summary>
+<summary>All 43 in review</summary>
 <br>
 <ul>
-<li><a href="https://github.com/zzet/gortex/pull/3518">fix(makefile): stop at a shell operator after a skipped make option</a><br><sub><b>zzet/gortex</b> (3k stars), approved, waiting to be merged</sub></li>
+<li><a href="https://github.com/NewFuture/DDNS/pull/784">fix(cron): let enable and disable succeed when nothing changes</a><br><sub><b>NewFuture/DDNS</b> (4k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/json-schema-faker/json-schema-faker/pull/909">fix: generate different items with --count when no seed is set</a><br><sub><b>json-schema-faker/json-schema-faker</b> (3k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
-<li><a href="https://github.com/openfilm/openfilm/pull/923">Doctor: shorten only the home folder itself to ~</a><br><sub><b>openfilm/openfilm</b> (11k stars), opened 29 Dec</sub></li>
+<li><a href="https://github.com/st3v3nmw/obsidian-spaced-repetition/pull/1747">fix: find the card separator after inline code that contains it</a><br><sub><b>st3v3nmw/obsidian-spaced-repetition</b> (2k stars), opened 29 Dec</sub></li>
+<li><a href="https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1381">fix: ignore empty items in BLACK_LIST</a><br><sub><b>dreamhunter2333/cloudflare_temp_email</b> (12k stars), opened 29 Dec</sub></li>
+<li><a href="https://github.com/OthmanAdi/planning-with-files/pull/432">fix: treat an unpaired backtick as text before an HTML comment</a><br><sub><b>OthmanAdi/planning-with-files</b> (28k stars), opened 29 Dec</sub></li>
+<li><a href="https://github.com/skild-ai/steel/pull/60">Refuse --set without a key inside the section</a><br><sub><b>skild-ai/steel</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/projectdiscovery/naabu/pull/1974">fix(runner): correct the disabled host discovery message</a><br><sub><b>projectdiscovery/naabu</b> (6k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/JJordan0C/owlr-ai/pull/132">fix(cli): keep owlr read going past invalid UTF-8</a><br><sub><b>JJordan0C/owlr-ai</b> (1k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/moov-io/ach/pull/2131">fix: report the invalid day in Addenda02 transaction dates</a><br><sub><b>moov-io/ach</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/duke-git/lancet/pull/505">fix(package): [maputil] keep bool values in MapTo</a><br><sub><b>duke-git/lancet</b> (5k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/erkamyaman/blood-native/pull/265">Show exported pictures whose names have #, ? or %</a><br><sub><b>erkamyaman/blood-native</b>, opened 29 Dec</sub></li>
-<li><a href="https://github.com/brianvoe/gofakeit/pull/510">Send int16 and uint16 from gofakeitserver as plain text</a><br><sub><b>brianvoe/gofakeit</b> (5k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/ohler55/ojg/pull/442">alt: convert json.Number in Float and String</a><br><sub><b>ohler55/ojg</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/aipoch/open-science/pull/5291">fix(renderer): count whole units in relative times</a><br><sub><b>aipoch/open-science</b> (4k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/codewhale-hq/Codewhale/pull/8028">fix: recognise iTerm2 over SSH for desktop notifications</a><br><sub><b>codewhale-hq/Codewhale</b> (41k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/throttled/throttled/pull/130">Allow zero in the MaxBurst error message</a><br><sub><b>throttled/throttled</b> (1k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/erkamyaman/sleepytoken/pull/684">fix(report): keep a number that belongs to the question</a><br><sub><b>erkamyaman/sleepytoken</b> (2k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/juananzzz/resonus/pull/437">Match accented names in playlist files</a><br><sub><b>juananzzz/resonus</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/conorbronsdon/avoid-ai-writing/pull/665">fix(gate): skip deleted files in --glob</a><br><sub><b>conorbronsdon/avoid-ai-writing</b> (7k stars), opened 29 Dec</sub></li>
@@ -90,7 +100,6 @@
 <li><a href="https://github.com/EschatiaLabs/localdive/pull/498">fix(cli): name the broken config file in mcp and report</a><br><sub><b>EschatiaLabs/localdive</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/messense/jieba-rs/pull/196">Skip byte order marks in load_dict</a><br><sub><b>messense/jieba-rs</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/adafruit/Adafruit_Blinka/pull/1186">keypad: report key events again after reset()</a><br><sub><b>adafruit/Adafruit_Blinka</b>, opened 28 Dec</sub></li>
-<li><a href="https://github.com/fabio-rovai/open-ontologies/pull/605">fix(ingest): reject YAML and NDJSON shapes that cannot be mapped</a><br><sub><b>fabio-rovai/open-ontologies</b> (3k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/alltheplaces/alltheplaces/pull/23127">Read &quot;12-5 PM&quot; as starting at noon in opening hours</a><br><sub><b>alltheplaces/alltheplaces</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/barrust/pyspellchecker/pull/219">fix: use the requested encoding when exporting a gzipped dictionary</a><br><sub><b>barrust/pyspellchecker</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/monperrus/crawler-user-agents/pull/531">fix: keep regex escapes when matching case-insensitively in Python</a><br><sub><b>monperrus/crawler-user-agents</b> (1k stars), opened 28 Dec</sub></li>
@@ -111,5 +120,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 29 Dec 2026, 13:10 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 29 Dec 2026, 20:52 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->

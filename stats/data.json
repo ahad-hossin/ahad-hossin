@@ -311,9 +311,9 @@
   {
    "url": "https://github.com/fabio-rovai/open-ontologies/pull/605",
    "title": "fix(ingest): reject YAML and NDJSON shapes that cannot be mapped",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T11:14:36Z",
-   "merged": null
+   "merged": "2026-12-29T18:10:33Z"
   },
   {
    "url": "https://github.com/zzet/gortex/pull/3451",
@@ -521,9 +521,9 @@
   {
    "url": "https://github.com/zzet/gortex/pull/3518",
    "title": "fix(makefile): stop at a shell operator after a skipped make option",
-   "state": "approved",
+   "state": "merged",
    "opened": "2026-12-29T08:55:21Z",
-   "merged": null
+   "merged": "2026-12-29T15:52:54Z"
   },
   {
    "url": "https://github.com/react-native-community/directory/pull/3157",
@@ -555,10 +555,10 @@
   },
   {
    "url": "https://github.com/throttled/throttled/pull/130",
-   "title": "Allow zero in the MaxBurst error message",
-   "state": "waiting",
+   "title": "Correct the MaxBurst error message to allow zero",
+   "state": "merged",
    "opened": "2026-12-29T09:21:50Z",
-   "merged": null
+   "merged": "2026-12-29T17:15:47Z"
   },
   {
    "url": "https://github.com/codewhale-hq/Codewhale/pull/8028",
@@ -584,16 +584,16 @@
   {
    "url": "https://github.com/brianvoe/gofakeit/pull/510",
    "title": "Send int16 and uint16 from gofakeitserver as plain text",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T10:43:04Z",
-   "merged": null
+   "merged": "2026-12-29T20:18:01Z"
   },
   {
    "url": "https://github.com/erkamyaman/blood-native/pull/265",
    "title": "Show exported pictures whose names have #, ? or %",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T10:43:13Z",
-   "merged": null
+   "merged": "2026-12-29T20:46:25Z"
   },
   {
    "url": "https://github.com/Xpra-org/xpra/pull/5275",
@@ -626,9 +626,9 @@
   {
    "url": "https://github.com/JJordan0C/owlr-ai/pull/132",
    "title": "fix(cli): keep owlr read going past invalid UTF-8",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T10:44:04Z",
-   "merged": null
+   "merged": "2026-12-29T14:11:07Z"
   },
   {
    "url": "https://github.com/projectdiscovery/naabu/pull/1974",
@@ -640,8 +640,71 @@
   {
    "url": "https://github.com/openfilm/openfilm/pull/923",
    "title": "Doctor: shorten only the home folder itself to ~",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T10:46:09Z",
+   "merged": "2026-12-29T18:44:58Z"
+  },
+  {
+   "url": "https://github.com/gookit/color/pull/186",
+   "title": "docs: correct the HsvToRgb signature in the README",
+   "state": "merged",
+   "opened": "2026-12-29T13:49:57Z",
+   "merged": "2026-12-29T14:34:14Z"
+  },
+  {
+   "url": "https://github.com/Keats/tera/pull/1091",
+   "title": "docs: say what truncate cuts by without the unicode feature",
+   "state": "merged",
+   "opened": "2026-12-29T13:49:58Z",
+   "merged": "2026-12-29T16:24:02Z"
+  },
+  {
+   "url": "https://github.com/skild-ai/steel/pull/60",
+   "title": "Refuse --set without a key inside the section",
+   "state": "waiting",
+   "opened": "2026-12-29T13:50:00Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/OthmanAdi/planning-with-files/pull/432",
+   "title": "fix: treat an unpaired backtick as text before an HTML comment",
+   "state": "waiting",
+   "opened": "2026-12-29T14:00:51Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1381",
+   "title": "fix: ignore empty items in BLACK_LIST",
+   "state": "waiting",
+   "opened": "2026-12-29T14:00:53Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/NewFuture/DDNS/pull/784",
+   "title": "fix(cron): let enable and disable succeed when nothing changes",
+   "state": "approved",
+   "opened": "2026-12-29T14:00:56Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/dannymcc/may/pull/515",
+   "title": "fix: use the default when the remind days box is empty",
+   "state": "merged",
+   "opened": "2026-12-29T14:00:58Z",
+   "merged": "2026-12-29T14:15:25Z"
+  },
+  {
+   "url": "https://github.com/TedLin1993/all-set-tw/pull/574",
+   "title": "fix(金額): 四捨五入後再選擇萬或億",
+   "state": "merged",
+   "opened": "2026-12-29T14:01:00Z",
+   "merged": "2026-12-29T16:02:51Z"
+  },
+  {
+   "url": "https://github.com/st3v3nmw/obsidian-spaced-repetition/pull/1747",
+   "title": "fix: find the card separator after inline code that contains it",
+   "state": "waiting",
+   "opened": "2026-12-29T14:01:02Z",
    "merged": null
   }
  ],
@@ -714,8 +777,16 @@
    "stars": 2000,
    "language": "Python"
   },
+  "dannymcc/may": {
+   "stars": 0,
+   "language": "Python"
+  },
   "dream-num/officelab": {
    "stars": 2000,
+   "language": "TypeScript"
+  },
+  "dreamhunter2333/cloudflare_temp_email": {
+   "stars": 12000,
    "language": "TypeScript"
   },
   "DresdenGman/QuietFrame": {
@@ -770,6 +841,10 @@
    "stars": 0,
    "language": "JavaScript"
   },
+  "gookit/color": {
+   "stars": 1000,
+   "language": "Go"
+  },
   "gookit/config": {
    "stars": 0,
    "language": "Go"
@@ -805,6 +880,10 @@
   "juananzzz/resonus": {
    "stars": 0,
    "language": "TypeScript"
+  },
+  "Keats/tera": {
+   "stars": 4000,
+   "language": "Rust"
   },
   "kiwifs/kiwifs": {
    "stars": 0,
@@ -866,6 +945,10 @@
    "stars": 2000,
    "language": "Python"
   },
+  "NewFuture/DDNS": {
+   "stars": 4000,
+   "language": "Python"
+  },
   "nuxt/ui": {
    "stars": 7000,
    "language": "TypeScript"
@@ -879,8 +962,12 @@
    "language": "Go"
   },
   "openfilm/openfilm": {
-   "stars": 11000,
+   "stars": 12000,
    "language": "JavaScript"
+  },
+  "OthmanAdi/planning-with-files": {
+   "stars": 28000,
+   "language": "Python"
   },
   "OWASP/wstg": {
    "stars": 10000,
@@ -942,6 +1029,14 @@
    "stars": 0,
    "language": "Python"
   },
+  "skild-ai/steel": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "st3v3nmw/obsidian-spaced-repetition": {
+   "stars": 2000,
+   "language": "TypeScript"
+  },
   "Sudhendra/pretrain-index": {
    "stars": 1000,
    "language": "TypeScript"
@@ -949,6 +1044,10 @@
   "tangency-labs/solidcraft": {
    "stars": 23000,
    "language": "Rust"
+  },
+  "TedLin1993/all-set-tw": {
+   "stars": 0,
+   "language": "TypeScript"
   },
   "throttled/throttled": {
    "stars": 1000,
@@ -999,6 +1098,6 @@
    "language": "Go"
   }
  },
- "stars": 290000,
- "updated": "2026-12-29T13:10:46Z"
+ "stars": 330000,
+ "updated": "2026-12-29T20:52:01Z"
 }
