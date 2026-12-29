@@ -184,7 +184,8 @@ def headline(prs, c, title):
     projects = len({project(p) for p in prs if p["state"] == "merged"})
     big = f"{merged:,}"
     size = 128 if len(big) < 4 else 84
-    tx = 22 + len(big) * size * 0.58
+    # Fonts differ in width, so this leaves room for the widest one.
+    tx = 24 + size * sum(0.3 if ch == "," else 0.66 for ch in big)
     out = [
         text(0, 112 if size == 128 else 97, size, c["ink"], big, 700),
         f'<circle cx="{tx + 9}" cy="49" r="9" fill="{c["merged"]}"/>',
