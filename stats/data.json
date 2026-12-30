@@ -899,9 +899,9 @@
   {
    "url": "https://github.com/term-llm/term-llm/pull/1610",
    "title": "Read files whose path contains glob characters",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T06:52:00Z",
-   "merged": null
+   "merged": "2026-12-30T21:39:18Z"
   },
   {
    "url": "https://github.com/spencermountain/wtf_wikipedia/pull/628",
@@ -1053,15 +1053,71 @@
   {
    "url": "https://github.com/Xpra-org/xpra/pull/5279",
    "title": "fix detection of RHEL 10 and its clones when choosing the virtual display",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T20:15:54Z",
-   "merged": null
+   "merged": "2026-12-30T21:40:53Z"
   },
   {
    "url": "https://github.com/Xuanwo/backon/pull/279",
    "title": "fix: pass generic arguments to the method helper of #[backon]",
    "state": "waiting",
    "opened": "2026-12-30T20:16:00Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/rubocop/rubocop/pull/16830",
+   "title": "Fix false negatives for `Style/NumericLiteralPrefix` with underscores and lowercase hex digits",
+   "state": "waiting",
+   "opened": "2026-12-30T20:20:17Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/ruby/rdoc/pull/1927",
+   "title": "Fix Markdown emphasis inside a word",
+   "state": "waiting",
+   "opened": "2026-12-30T20:20:45Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/orangecoding/fredy/pull/581",
+   "title": "fix: keep the Mattermost table intact with more than one listing",
+   "state": "waiting",
+   "opened": "2026-12-30T20:23:42Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/apache/echarts/pull/22149",
+   "title": "fix(dataTool): keep node attributes when a GEXF file defines edge attributes first",
+   "state": "waiting",
+   "opened": "2026-12-30T21:33:47Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/SBoudrias/Inquirer.js/pull/2684",
+   "title": "docs(inquirer): correct the non-interactive environment section",
+   "state": "waiting",
+   "opened": "2026-12-30T21:33:51Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/lioensky/VCPToolBox/pull/847",
+   "title": "fix(ScheduleBriefing): keep date-only schedules until the day ends",
+   "state": "waiting",
+   "opened": "2026-12-30T21:33:52Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/DresdenGman/QuietFrame/pull/129",
+   "title": "fix(vision): keep scores just below the confidence gate uncertain",
+   "state": "waiting",
+   "opened": "2026-12-30T21:34:02Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/egoist/mygo/pull/5021",
+   "title": "fix(cli): sort a .deb with build metadata after its release",
+   "state": "waiting",
+   "opened": "2026-12-30T21:35:42Z",
    "merged": null
   }
  ],
@@ -1097,6 +1153,10 @@
   "apache/arrow-go": {
    "stars": 0,
    "language": "Assembly"
+  },
+  "apache/echarts": {
+   "stars": 68000,
+   "language": "TypeScript"
   },
   "apache/hudi-rs": {
    "stars": 0,
@@ -1176,6 +1236,10 @@
   },
   "duke-git/lancet": {
    "stars": 5000,
+   "language": "Go"
+  },
+  "egoist/mygo": {
+   "stars": 9000,
    "language": "Go"
   },
   "eitchtee/WYGIWYH": {
@@ -1366,6 +1430,10 @@
    "stars": 12000,
    "language": "JavaScript"
   },
+  "orangecoding/fredy": {
+   "stars": 1000,
+   "language": "JavaScript"
+  },
   "OthmanAdi/planning-with-files": {
    "stars": 28000,
    "language": "Python"
@@ -1422,7 +1490,15 @@
    "stars": 0,
    "language": "Python"
   },
+  "rubocop/rubocop": {
+   "stars": 12000,
+   "language": "Ruby"
+  },
   "ruby/csv": {
+   "stars": 0,
+   "language": "Ruby"
+  },
+  "ruby/rdoc": {
    "stars": 0,
    "language": "Ruby"
   },
@@ -1548,5 +1624,5 @@
   }
  },
  "stars": 420000,
- "updated": "2026-12-30T20:19:29Z"
+ "updated": "2026-12-30T22:03:00Z"
 }

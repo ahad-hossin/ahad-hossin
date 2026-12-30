@@ -1,12 +1,14 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="104 pull requests merged in 83 open source projects, 44 in review. Languages: Go 28, Python 25, TypeScript 18, Rust 17, JavaScript 14, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="106 pull requests merged in 84 open source projects, 50 in review. Languages: Go 29, Python 26, TypeScript 18, Rust 17, JavaScript 14, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 104 merged</summary>
+<summary>All 106 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/Xpra-org/xpra/pull/5279">fix detection of RHEL 10 and its clones when choosing the virtual display</a><br><sub><b>Xpra-org/xpra</b> (3k stars), merged 30 Dec</sub></li>
+<li><a href="https://github.com/term-llm/term-llm/pull/1610">Read files whose path contains glob characters</a><br><sub><b>term-llm/term-llm</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/planetscale/cli/pull/1638">dumper: restore views into a differently named database</a><br><sub><b>planetscale/cli</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/azat-io/eslint-plugin-perfectionist/pull/820">fix(sort-object-types): use the name of quoted methods</a><br><sub><b>azat-io/eslint-plugin-perfectionist</b> (2k stars), merged 30 Dec</sub></li>
 <li><a href="https://github.com/marselnenaj/tachyon/pull/95">fix(batch): keep rows apart when an unquoted cell contains a quote</a><br><sub><b>marselnenaj/tachyon</b>, merged 30 Dec</sub></li>
@@ -114,13 +116,20 @@
 </ul>
 </details>
 <details>
-<summary>All 44 in review</summary>
+<summary>All 50 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
+<li><a href="https://github.com/egoist/mygo/pull/5021">fix(cli): sort a .deb with build metadata after its release</a><br><sub><b>egoist/mygo</b> (9k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/DresdenGman/QuietFrame/pull/129">fix(vision): keep scores just below the confidence gate uncertain</a><br><sub><b>DresdenGman/QuietFrame</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/lioensky/VCPToolBox/pull/847">fix(ScheduleBriefing): keep date-only schedules until the day ends</a><br><sub><b>lioensky/VCPToolBox</b> (2k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/SBoudrias/Inquirer.js/pull/2684">docs(inquirer): correct the non-interactive environment section</a><br><sub><b>SBoudrias/Inquirer.js</b> (21k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/apache/echarts/pull/22149">fix(dataTool): keep node attributes when a GEXF file defines edge attributes first</a><br><sub><b>apache/echarts</b> (68k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/orangecoding/fredy/pull/581">fix: keep the Mattermost table intact with more than one listing</a><br><sub><b>orangecoding/fredy</b> (1k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/ruby/rdoc/pull/1927">Fix Markdown emphasis inside a word</a><br><sub><b>ruby/rdoc</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/rubocop/rubocop/pull/16830">Fix false negatives for `Style/NumericLiteralPrefix` with underscores and lowercase hex digits</a><br><sub><b>rubocop/rubocop</b> (12k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/Xuanwo/backon/pull/279">fix: pass generic arguments to the method helper of #[backon]</a><br><sub><b>Xuanwo/backon</b> (1k stars), opened 30 Dec</sub></li>
-<li><a href="https://github.com/Xpra-org/xpra/pull/5279">fix detection of RHEL 10 and its clones when choosing the virtual display</a><br><sub><b>Xpra-org/xpra</b> (3k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/schemathesis/schemathesis/pull/6955">fix: Accept passwords with a colon in `--auth`</a><br><sub><b>schemathesis/schemathesis</b> (3k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/mitmproxy/mitmproxy/pull/8789">Fix content.size in HAR exports of compressed responses</a><br><sub><b>mitmproxy/mitmproxy</b> (48k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/apache/airflow/pull/80224">Fix missing GitDagBundle source link for ssh:// repository URLs</a><br><sub><b>apache/airflow</b> (48k stars), opened 30 Dec</sub></li>
@@ -131,7 +140,6 @@
 <li><a href="https://github.com/rich-iannone/greenwood/pull/79">fix: use nulls for missing text in split_episodes</a><br><sub><b>rich-iannone/greenwood</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/F1bonacc1/process-compose/pull/631">fix(mcp): run tool commands that contain a literal @{...}</a><br><sub><b>F1bonacc1/process-compose</b> (3k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/yeqown/go-qrcode/pull/158">fix(qrcode): accept named string and []byte types in New and NewWith</a><br><sub><b>yeqown/go-qrcode</b>, opened 30 Dec</sub></li>
-<li><a href="https://github.com/term-llm/term-llm/pull/1610">Read files whose path contains glob characters</a><br><sub><b>term-llm/term-llm</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): keep the in-band SPS between fragmented samples in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/0xJacky/nginx-ui/pull/2372">fix(nginx-log): detect Chrome OS before the Linux fallback</a><br><sub><b>0xJacky/nginx-ui</b> (12k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/moinwiki/moin/pull/2501">moinwiki_out: keep the whole query string of links</a><br><sub><b>moinwiki/moin</b>, opened 29 Dec</sub></li>
@@ -168,5 +176,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 30 Dec 2026, 20:19 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 30 Dec 2026, 22:03 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->
