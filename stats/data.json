@@ -465,9 +465,9 @@
   {
    "url": "https://github.com/apache/hudi-rs/pull/1704",
    "title": "docs(python): say that relative table paths work",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T14:19:09Z",
-   "merged": null
+   "merged": "2026-12-29T23:14:37Z"
   },
   {
    "url": "https://github.com/flyl1u/fly-island/pull/279",
@@ -542,7 +542,7 @@
   {
    "url": "https://github.com/juananzzz/resonus/pull/437",
    "title": "Match accented names in playlist files",
-   "state": "waiting",
+   "state": "closed",
    "opened": "2026-12-29T09:20:33Z",
    "merged": null
   },
@@ -619,9 +619,9 @@
   {
    "url": "https://github.com/moov-io/ach/pull/2131",
    "title": "fix: report the invalid day in Addenda02 transaction dates",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T10:43:56Z",
-   "merged": null
+   "merged": "2026-12-29T23:36:18Z"
   },
   {
    "url": "https://github.com/JJordan0C/owlr-ai/pull/132",
@@ -668,9 +668,9 @@
   {
    "url": "https://github.com/OthmanAdi/planning-with-files/pull/432",
    "title": "fix: treat an unpaired backtick as text before an HTML comment",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T14:00:51Z",
-   "merged": null
+   "merged": "2026-12-29T22:29:19Z"
   },
   {
    "url": "https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1381",
@@ -717,9 +717,9 @@
   {
    "url": "https://github.com/MartinDelophy/ai-video-editor/pull/173",
    "title": "fix(voice): keep number ranges and curly apostrophes for the Hojo voices",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T20:57:00Z",
-   "merged": null
+   "merged": "2026-12-29T23:47:59Z"
   },
   {
    "url": "https://github.com/marselnenaj/tachyon/pull/95",
@@ -773,9 +773,9 @@
   {
    "url": "https://github.com/Hufe921/canvas-editor/pull/1548",
    "title": "fix: ignore empty controls in min and max compute expressions",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T21:06:41Z",
-   "merged": null
+   "merged": "2026-12-30T01:15:43Z"
   },
   {
    "url": "https://github.com/moinwiki/moin/pull/2501",
@@ -843,8 +843,36 @@
   {
    "url": "https://github.com/maks-sh/scikit-uplift/pull/418",
    "title": "Name the right function in the corrupt dataset error",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T21:20:09Z",
+   "merged": "2026-12-30T00:31:26Z"
+  },
+  {
+   "url": "https://github.com/aixisstudio/Wiretap/pull/168",
+   "title": "fix(dnsfw): read the cached filter lists back",
+   "state": "merged",
+   "opened": "2026-12-30T00:00:59Z",
+   "merged": "2026-12-30T00:05:31Z"
+  },
+  {
+   "url": "https://github.com/Yeachan-Heo/oh-my-codex/pull/5070",
+   "title": "fix(wiki): keep Vietnamese words whole in query tokens",
+   "state": "merged",
+   "opened": "2026-12-30T00:01:26Z",
+   "merged": "2026-12-30T00:46:27Z"
+  },
+  {
+   "url": "https://github.com/ansvisor/ansvisor/pull/4251",
+   "title": "fix(web): keep underscores in a report's mention evidence",
+   "state": "waiting",
+   "opened": "2026-12-30T00:01:58Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/SikamikanikoBG/homelab-monitor/pull/439",
+   "title": "fix(alerts): forget an outage that a maintenance window kept quiet",
+   "state": "waiting",
+   "opened": "2026-12-30T00:02:38Z",
    "merged": null
   }
  ],
@@ -974,7 +1002,7 @@
    "language": "TypeScript"
   },
   "fursonek/smooth": {
-   "stars": 11000,
+   "stars": 12000,
    "language": "Rust"
   },
   "giuliastro/harness-remote": {
@@ -1016,10 +1044,6 @@
   "jswysnemc/mark-shot": {
    "stars": 0,
    "language": "Rust"
-  },
-  "juananzzz/resonus": {
-   "stars": 0,
-   "language": "TypeScript"
   },
   "Keats/tera": {
    "stars": 4000,
@@ -1238,6 +1262,6 @@
    "language": "Go"
   }
  },
- "stars": 330000,
- "updated": "2026-12-29T22:22:43Z"
+ "stars": 360000,
+ "updated": "2026-12-30T01:57:24Z"
 }
