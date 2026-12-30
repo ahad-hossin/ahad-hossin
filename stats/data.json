@@ -178,9 +178,9 @@
   {
    "url": "https://github.com/reef-pi/reef-pi/pull/3533",
    "title": "(bug) Reject lunar profiles with an invalid start or end time",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T07:59:09Z",
-   "merged": null
+   "merged": "2026-12-30T16:35:21Z"
   },
   {
    "url": "https://github.com/epicweb-dev/epic-stack/pull/1112",
@@ -227,9 +227,9 @@
   {
    "url": "https://github.com/secfoo-com/secfoo/pull/469",
    "title": "fix: print square brackets in secfoo show reports as they are",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T10:49:08Z",
-   "merged": null
+   "merged": "2026-12-30T14:58:54Z"
   },
   {
    "url": "https://github.com/sea-bass/pyrobosim/pull/472",
@@ -633,9 +633,9 @@
   {
    "url": "https://github.com/projectdiscovery/naabu/pull/1974",
    "title": "fix(runner): correct the disabled host discovery message",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T10:44:11Z",
-   "merged": null
+   "merged": "2026-12-30T14:58:06Z"
   },
   {
    "url": "https://github.com/openfilm/openfilm/pull/923",
@@ -682,9 +682,9 @@
   {
    "url": "https://github.com/NewFuture/DDNS/pull/784",
    "title": "fix(cron): let enable and disable succeed when nothing changes",
-   "state": "approved",
+   "state": "merged",
    "opened": "2026-12-29T14:00:56Z",
-   "merged": null
+   "merged": "2026-12-30T13:29:00Z"
   },
   {
    "url": "https://github.com/dannymcc/may/pull/515",
@@ -724,30 +724,30 @@
   {
    "url": "https://github.com/marselnenaj/tachyon/pull/95",
    "title": "fix(batch): keep rows apart when an unquoted cell contains a quote",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T20:57:13Z",
-   "merged": null
+   "merged": "2026-12-30T17:15:55Z"
   },
   {
    "url": "https://github.com/gookit/config/pull/274",
    "title": "fix: apply JSONMarshalIndent to the default JSON driver",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T20:57:30Z",
-   "merged": null
+   "merged": "2026-12-30T14:34:03Z"
   },
   {
    "url": "https://github.com/gookit/validate/pull/431",
    "title": "fix: keep a trailing colon in the arguments of a string rule",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T20:57:32Z",
-   "merged": null
+   "merged": "2026-12-30T14:33:45Z"
   },
   {
    "url": "https://github.com/nyakang/nyaterm/pull/1700",
    "title": "fix(core): stop treating ssh -A and -a as options with a value",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T20:57:35Z",
-   "merged": null
+   "merged": "2026-12-30T14:48:26Z"
   },
   {
    "url": "https://github.com/wormi4ok/evernote2md/pull/172",
@@ -808,9 +808,9 @@
   {
    "url": "https://github.com/WeftCut/WeftCut/pull/432",
    "title": "fix(subtitles): drop WebVTT tags instead of showing them as text",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T21:10:12Z",
-   "merged": null
+   "merged": "2026-12-30T14:14:07Z"
   },
   {
    "url": "https://github.com/micro/go-micro/pull/5165",
@@ -906,9 +906,9 @@
   {
    "url": "https://github.com/spencermountain/wtf_wikipedia/pull/628",
    "title": "fix: carry rounded seconds into the minutes in {{Deg2HMS}}",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T06:52:02Z",
-   "merged": null
+   "merged": "2026-12-30T15:30:44Z"
   },
   {
    "url": "https://github.com/planetscale/cli/pull/1638",
@@ -920,9 +920,9 @@
   {
    "url": "https://github.com/mbloch/mapshaper/pull/746",
    "title": "Fix format_dms() and parse_dms() with [NS] in some DMS formats",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T10:09:56Z",
-   "merged": null
+   "merged": "2026-12-30T13:46:00Z"
   },
   {
    "url": "https://github.com/iprak/winix/pull/226",
@@ -969,9 +969,9 @@
   {
    "url": "https://github.com/unpoller/unifi/pull/281",
    "title": "fix(temp): use the 9/5 factor when converting to Fahrenheit",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T10:44:10Z",
-   "merged": null
+   "merged": "2026-12-30T14:30:28Z"
   },
   {
    "url": "https://github.com/avantrec/soco-cli/pull/103",
@@ -983,7 +983,7 @@
   {
    "url": "https://github.com/ronkok/Temml/pull/182",
    "title": "Fix \\pdv with a space after a command, as in \\pdv{\\rho v}{t}",
-   "state": "waiting",
+   "state": "closed",
    "opened": "2026-12-30T10:47:30Z",
    "merged": null
   },
@@ -997,16 +997,16 @@
   {
    "url": "https://github.com/azat-io/eslint-plugin-perfectionist/pull/820",
    "title": "fix(sort-object-types): use the name of quoted methods",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T10:47:34Z",
-   "merged": null
+   "merged": "2026-12-30T17:18:56Z"
   },
   {
    "url": "https://github.com/raihankhan-rk/bloodwright/pull/81",
    "title": "fix(runner): ignore undefined properties in toEqual like Playwright",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T10:47:36Z",
-   "merged": null
+   "merged": "2026-12-30T13:54:21Z"
   },
   {
    "url": "https://github.com/awf-project/cli/pull/569",
@@ -1361,10 +1361,6 @@
    "stars": 0,
    "language": "Python"
   },
-  "ronkok/Temml": {
-   "stars": 0,
-   "language": "JavaScript"
-  },
   "RustJX/rustjx": {
    "stars": 0,
    "language": "Rust"
@@ -1482,6 +1478,6 @@
    "language": "Go"
   }
  },
- "stars": 390000,
- "updated": "2026-12-30T12:57:51Z"
+ "stars": 400000,
+ "updated": "2026-12-30T17:57:20Z"
 }
