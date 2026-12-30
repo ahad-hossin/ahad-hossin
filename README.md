@@ -1,12 +1,13 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="103 pull requests merged in 82 open source projects, 38 in review. Languages: Go 27, Python 25, TypeScript 18, Rust 17, JavaScript 14, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="104 pull requests merged in 83 open source projects, 44 in review. Languages: Go 28, Python 25, TypeScript 18, Rust 17, JavaScript 14, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 103 merged</summary>
+<summary>All 104 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/planetscale/cli/pull/1638">dumper: restore views into a differently named database</a><br><sub><b>planetscale/cli</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/azat-io/eslint-plugin-perfectionist/pull/820">fix(sort-object-types): use the name of quoted methods</a><br><sub><b>azat-io/eslint-plugin-perfectionist</b> (2k stars), merged 30 Dec</sub></li>
 <li><a href="https://github.com/marselnenaj/tachyon/pull/95">fix(batch): keep rows apart when an unquoted cell contains a quote</a><br><sub><b>marselnenaj/tachyon</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/reef-pi/reef-pi/pull/3533">(bug) Reject lunar profiles with an invalid start or end time</a><br><sub><b>reef-pi/reef-pi</b>, merged 30 Dec</sub></li>
@@ -113,12 +114,18 @@
 </ul>
 </details>
 <details>
-<summary>All 38 in review</summary>
+<summary>All 44 in review</summary>
 <br>
 <ul>
-<li><a href="https://github.com/planetscale/cli/pull/1638">dumper: restore views into a differently named database</a><br><sub><b>planetscale/cli</b>, approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
+<li><a href="https://github.com/Xuanwo/backon/pull/279">fix: pass generic arguments to the method helper of #[backon]</a><br><sub><b>Xuanwo/backon</b> (1k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/Xpra-org/xpra/pull/5279">fix detection of RHEL 10 and its clones when choosing the virtual display</a><br><sub><b>Xpra-org/xpra</b> (3k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/schemathesis/schemathesis/pull/6955">fix: Accept passwords with a colon in `--auth`</a><br><sub><b>schemathesis/schemathesis</b> (3k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/mitmproxy/mitmproxy/pull/8789">Fix content.size in HAR exports of compressed responses</a><br><sub><b>mitmproxy/mitmproxy</b> (48k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/apache/airflow/pull/80224">Fix missing GitDagBundle source link for ssh:// repository URLs</a><br><sub><b>apache/airflow</b> (48k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/ruby/csv/pull/474">Don&#x27;t write headers to the input in `CSV.filter`</a><br><sub><b>ruby/csv</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/rails/rails/pull/61257">Fix `String#to_time` using the current day when only the day is missing</a><br><sub><b>rails/rails</b> (59k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/awf-project/cli/pull/569">fix(diagram): quote the whole cluster name</a><br><sub><b>awf-project/cli</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/gammons/slk/pull/679">fix(export): decode Slack entities inside code</a><br><sub><b>gammons/slk</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/rich-iannone/greenwood/pull/79">fix: use nulls for missing text in split_episodes</a><br><sub><b>rich-iannone/greenwood</b>, opened 30 Dec</sub></li>
@@ -161,5 +168,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 30 Dec 2026, 18:52 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 30 Dec 2026, 20:19 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->

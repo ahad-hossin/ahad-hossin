@@ -913,9 +913,9 @@
   {
    "url": "https://github.com/planetscale/cli/pull/1638",
    "title": "dumper: restore views into a differently named database",
-   "state": "approved",
+   "state": "merged",
    "opened": "2026-12-30T10:09:53Z",
-   "merged": null
+   "merged": "2026-12-30T19:03:35Z"
   },
   {
    "url": "https://github.com/mbloch/mapshaper/pull/746",
@@ -1014,6 +1014,55 @@
    "state": "waiting",
    "opened": "2026-12-30T10:47:38Z",
    "merged": null
+  },
+  {
+   "url": "https://github.com/rails/rails/pull/61257",
+   "title": "Fix `String#to_time` using the current day when only the day is missing",
+   "state": "waiting",
+   "opened": "2026-12-30T19:48:31Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/ruby/csv/pull/474",
+   "title": "Don't write headers to the input in `CSV.filter`",
+   "state": "waiting",
+   "opened": "2026-12-30T19:48:33Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/apache/airflow/pull/80224",
+   "title": "Fix missing GitDagBundle source link for ssh:// repository URLs",
+   "state": "waiting",
+   "opened": "2026-12-30T19:48:49Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/mitmproxy/mitmproxy/pull/8789",
+   "title": "Fix content.size in HAR exports of compressed responses",
+   "state": "waiting",
+   "opened": "2026-12-30T19:48:57Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/schemathesis/schemathesis/pull/6955",
+   "title": "fix: Accept passwords with a colon in `--auth`",
+   "state": "waiting",
+   "opened": "2026-12-30T19:49:09Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/Xpra-org/xpra/pull/5279",
+   "title": "fix detection of RHEL 10 and its clones when choosing the virtual display",
+   "state": "waiting",
+   "opened": "2026-12-30T20:15:54Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/Xuanwo/backon/pull/279",
+   "title": "fix: pass generic arguments to the method helper of #[backon]",
+   "state": "waiting",
+   "opened": "2026-12-30T20:16:00Z",
+   "merged": null
   }
  ],
  "projects": {
@@ -1040,6 +1089,10 @@
   "ansvisor/ansvisor": {
    "stars": 0,
    "language": "TypeScript"
+  },
+  "apache/airflow": {
+   "stars": 48000,
+   "language": "Python"
   },
   "apache/arrow-go": {
    "stars": 0,
@@ -1273,6 +1326,10 @@
    "stars": 23000,
    "language": "Go"
   },
+  "mitmproxy/mitmproxy": {
+   "stars": 48000,
+   "language": "Python"
+  },
   "moinwiki/moin": {
    "stars": 0,
    "language": "Python"
@@ -1345,6 +1402,10 @@
    "stars": 0,
    "language": "JavaScript"
   },
+  "rails/rails": {
+   "stars": 59000,
+   "language": "Ruby"
+  },
   "RDFLib/rdflib": {
    "stars": 2000,
    "language": "Python"
@@ -1361,6 +1422,10 @@
    "stars": 0,
    "language": "Python"
   },
+  "ruby/csv": {
+   "stars": 0,
+   "language": "Ruby"
+  },
   "RustJX/rustjx": {
    "stars": 0,
    "language": "Rust"
@@ -1368,6 +1433,10 @@
   "SBoudrias/Inquirer.js": {
    "stars": 21000,
    "language": "TypeScript"
+  },
+  "schemathesis/schemathesis": {
+   "stars": 3000,
+   "language": "Python"
   },
   "sea-bass/pyrobosim": {
    "stars": 0,
@@ -1479,5 +1548,5 @@
   }
  },
  "stars": 420000,
- "updated": "2026-12-30T18:52:01Z"
+ "updated": "2026-12-30T20:19:29Z"
 }
