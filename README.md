@@ -1,12 +1,19 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="76 pull requests merged in 64 open source projects, 46 in review. Languages: Python 20, Go 19, Rust 14, TypeScript 13, JavaScript 8, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="83 pull requests merged in 67 open source projects, 54 in review. Languages: Go 21, Python 20, Rust 15, TypeScript 15, JavaScript 10, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 76 merged</summary>
+<summary>All 83 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/t8y2/motty/pull/4584">fix(remotetools): read docker stats kB, MB and GB as decimal units</a><br><sub><b>t8y2/motty</b> (6k stars), merged 30 Dec</sub></li>
+<li><a href="https://github.com/ansvisor/ansvisor/pull/4251">fix(web): keep underscores in a report&#x27;s mention evidence</a><br><sub><b>ansvisor/ansvisor</b>, merged 30 Dec</sub></li>
+<li><a href="https://github.com/brunnojob/cifuse/pull/129">fix(context): resolve folder imports to index.jsx</a><br><sub><b>brunnojob/cifuse</b>, merged 30 Dec</sub></li>
+<li><a href="https://github.com/inotify-tools/inotify-tools/pull/288">man: fix the inverted loop condition in the inotifywait log example</a><br><sub><b>inotify-tools/inotify-tools</b> (3k stars), merged 30 Dec</sub></li>
+<li><a href="https://github.com/giuliastro/harness-remote/pull/749">fix(web): keep the script name in activity rows</a><br><sub><b>giuliastro/harness-remote</b>, merged 30 Dec</sub></li>
+<li><a href="https://github.com/micro/go-micro/pull/5165">fix(mcp): describe slice request fields as arrays in tool schemas</a><br><sub><b>micro/go-micro</b> (23k stars), merged 30 Dec</sub></li>
+<li><a href="https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1381">fix: ignore empty items in BLACK_LIST</a><br><sub><b>dreamhunter2333/cloudflare_temp_email</b> (12k stars), merged 30 Dec</sub></li>
 <li><a href="https://github.com/barrust/pyspellchecker/pull/219">fix: use the requested encoding when exporting a gzipped dictionary</a><br><sub><b>barrust/pyspellchecker</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/SikamikanikoBG/homelab-monitor/pull/439">fix(alerts): forget an outage that a maintenance window kept quiet</a><br><sub><b>SikamikanikoBG/homelab-monitor</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/json-schema-faker/json-schema-faker/pull/909">fix: generate different items with --count when no seed is set</a><br><sub><b>json-schema-faker/json-schema-faker</b> (3k stars), merged 30 Dec</sub></li>
@@ -86,20 +93,29 @@
 </ul>
 </details>
 <details>
-<summary>All 46 in review</summary>
+<summary>All 54 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/NewFuture/DDNS/pull/784">fix(cron): let enable and disable succeed when nothing changes</a><br><sub><b>NewFuture/DDNS</b> (4k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
-<li><a href="https://github.com/ansvisor/ansvisor/pull/4251">fix(web): keep underscores in a report&#x27;s mention evidence</a><br><sub><b>ansvisor/ansvisor</b>, opened 30 Dec</sub></li>
-<li><a href="https://github.com/inotify-tools/inotify-tools/pull/288">man: fix the inverted loop condition in the inotifywait log example</a><br><sub><b>inotify-tools/inotify-tools</b> (3k stars), opened 29 Dec</sub></li>
+<li><a href="https://github.com/avantrec/soco-cli/pull/103">Clear the old favourite&#x27;s metadata when an alarm is set to CHIME</a><br><sub><b>avantrec/soco-cli</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/unpoller/unifi/pull/281">fix(temp): use the 9/5 factor when converting to Fahrenheit</a><br><sub><b>unpoller/unifi</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/rich-iannone/greenwood/pull/79">fix: use nulls for missing text in split_episodes</a><br><sub><b>rich-iannone/greenwood</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/go-fuego/fuego/pull/966">fix: accept spaces between the values of the Accept header</a><br><sub><b>go-fuego/fuego</b> (1k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/F1bonacc1/process-compose/pull/631">fix(mcp): run tool commands that contain a literal @{...}</a><br><sub><b>F1bonacc1/process-compose</b> (3k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/skyhook-io/radar/pull/3617">fix(architecture): skip commented-out lines in mounted INI files</a><br><sub><b>skyhook-io/radar</b> (4k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/yeqown/go-qrcode/pull/158">fix(qrcode): accept named string and []byte types in New and NewWith</a><br><sub><b>yeqown/go-qrcode</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/iprak/winix/pull/226">fix: raise an error when the retry of a command also fails</a><br><sub><b>iprak/winix</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/mbloch/mapshaper/pull/746">Fix format_dms() and parse_dms() with [NS] in some DMS formats</a><br><sub><b>mbloch/mapshaper</b> (4k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/planetscale/cli/pull/1638">dumper: restore views into a differently named database</a><br><sub><b>planetscale/cli</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/spencermountain/wtf_wikipedia/pull/628">fix: carry rounded seconds into the minutes in {{Deg2HMS}}</a><br><sub><b>spencermountain/wtf_wikipedia</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/term-llm/term-llm/pull/1610">Read files whose path contains glob characters</a><br><sub><b>term-llm/term-llm</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/DataScienceUIBK/Rankify/pull/201">fix(retrieval): count each passage once per retriever in weighted fusion</a><br><sub><b>DataScienceUIBK/Rankify</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): keep the in-band SPS between fragmented samples in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, opened 29 Dec</sub></li>
-<li><a href="https://github.com/micro/go-micro/pull/5165">fix(mcp): describe slice request fields as arrays in tool schemas</a><br><sub><b>micro/go-micro</b> (23k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/WeftCut/WeftCut/pull/432">fix(subtitles): drop WebVTT tags instead of showing them as text</a><br><sub><b>WeftCut/WeftCut</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/0xJacky/nginx-ui/pull/2372">fix(nginx-log): detect Chrome OS before the Linux fallback</a><br><sub><b>0xJacky/nginx-ui</b> (12k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/moinwiki/moin/pull/2501">moinwiki_out: keep the whole query string of links</a><br><sub><b>moinwiki/moin</b>, opened 29 Dec</sub></li>
-<li><a href="https://github.com/giuliastro/harness-remote/pull/749">fix(web): keep the script name in activity rows</a><br><sub><b>giuliastro/harness-remote</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/wormi4ok/evernote2md/pull/172">Keep the extension of attachments with a query in the source URL</a><br><sub><b>wormi4ok/evernote2md</b> (1k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/nyakang/nyaterm/pull/1700">fix(core): stop treating ssh -A and -a as options with a value</a><br><sub><b>nyakang/nyaterm</b> (3k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/gookit/validate/pull/431">fix: keep a trailing colon in the arguments of a string rule</a><br><sub><b>gookit/validate</b> (1k stars), opened 29 Dec</sub></li>
@@ -107,7 +123,6 @@
 <li><a href="https://github.com/marselnenaj/tachyon/pull/95">fix(batch): keep rows apart when an unquoted cell contains a quote</a><br><sub><b>marselnenaj/tachyon</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/react-native-community/directory/pull/3162">keep RSS item guids stable when a library is added</a><br><sub><b>react-native-community/directory</b> (1k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/st3v3nmw/obsidian-spaced-repetition/pull/1747">fix: find the card separator after inline code that contains it</a><br><sub><b>st3v3nmw/obsidian-spaced-repetition</b> (2k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1381">fix: ignore empty items in BLACK_LIST</a><br><sub><b>dreamhunter2333/cloudflare_temp_email</b> (12k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/skild-ai/steel/pull/60">Refuse --set without a key inside the section</a><br><sub><b>skild-ai/steel</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/projectdiscovery/naabu/pull/1974">fix(runner): correct the disabled host discovery message</a><br><sub><b>projectdiscovery/naabu</b> (6k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/duke-git/lancet/pull/505">fix(package): [maputil] keep bool values in MapTo</a><br><sub><b>duke-git/lancet</b> (5k stars), opened 29 Dec</sub></li>
@@ -142,5 +157,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 30 Dec 2026, 06:09 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 30 Dec 2026, 10:45 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->

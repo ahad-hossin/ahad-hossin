@@ -675,9 +675,9 @@
   {
    "url": "https://github.com/dreamhunter2333/cloudflare_temp_email/pull/1381",
    "title": "fix: ignore empty items in BLACK_LIST",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T14:00:53Z",
-   "merged": null
+   "merged": "2026-12-30T06:17:43Z"
   },
   {
    "url": "https://github.com/NewFuture/DDNS/pull/784",
@@ -766,9 +766,9 @@
   {
    "url": "https://github.com/giuliastro/harness-remote/pull/749",
    "title": "fix(web): keep the script name in activity rows",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T21:06:39Z",
-   "merged": null
+   "merged": "2026-12-30T07:28:21Z"
   },
   {
    "url": "https://github.com/Hufe921/canvas-editor/pull/1548",
@@ -815,9 +815,9 @@
   {
    "url": "https://github.com/micro/go-micro/pull/5165",
    "title": "fix(mcp): describe slice request fields as arrays in tool schemas",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T21:19:38Z",
-   "merged": null
+   "merged": "2026-12-30T07:27:03Z"
   },
   {
    "url": "https://github.com/Eyevinn/mp4ff/pull/776",
@@ -836,9 +836,9 @@
   {
    "url": "https://github.com/inotify-tools/inotify-tools/pull/288",
    "title": "man: fix the inverted loop condition in the inotifywait log example",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T21:20:03Z",
-   "merged": null
+   "merged": "2026-12-30T07:34:05Z"
   },
   {
    "url": "https://github.com/maks-sh/scikit-uplift/pull/418",
@@ -864,9 +864,9 @@
   {
    "url": "https://github.com/ansvisor/ansvisor/pull/4251",
    "title": "fix(web): keep underscores in a report's mention evidence",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T00:01:58Z",
-   "merged": null
+   "merged": "2026-12-30T08:12:16Z"
   },
   {
    "url": "https://github.com/SikamikanikoBG/homelab-monitor/pull/439",
@@ -874,6 +874,111 @@
    "state": "merged",
    "opened": "2026-12-30T00:02:38Z",
    "merged": "2026-12-30T04:30:59Z"
+  },
+  {
+   "url": "https://github.com/t8y2/motty/pull/4584",
+   "title": "fix(remotetools): read docker stats kB, MB and GB as decimal units",
+   "state": "merged",
+   "opened": "2026-12-30T06:51:55Z",
+   "merged": "2026-12-30T08:29:29Z"
+  },
+  {
+   "url": "https://github.com/brunnojob/cifuse/pull/129",
+   "title": "fix(context): resolve folder imports to index.jsx",
+   "state": "merged",
+   "opened": "2026-12-30T06:51:57Z",
+   "merged": "2026-12-30T07:56:59Z"
+  },
+  {
+   "url": "https://github.com/DataScienceUIBK/Rankify/pull/201",
+   "title": "fix(retrieval): count each passage once per retriever in weighted fusion",
+   "state": "waiting",
+   "opened": "2026-12-30T06:51:59Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/term-llm/term-llm/pull/1610",
+   "title": "Read files whose path contains glob characters",
+   "state": "waiting",
+   "opened": "2026-12-30T06:52:00Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/spencermountain/wtf_wikipedia/pull/628",
+   "title": "fix: carry rounded seconds into the minutes in {{Deg2HMS}}",
+   "state": "waiting",
+   "opened": "2026-12-30T06:52:02Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/planetscale/cli/pull/1638",
+   "title": "dumper: restore views into a differently named database",
+   "state": "waiting",
+   "opened": "2026-12-30T10:09:53Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/mbloch/mapshaper/pull/746",
+   "title": "Fix format_dms() and parse_dms() with [NS] in some DMS formats",
+   "state": "waiting",
+   "opened": "2026-12-30T10:09:56Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/iprak/winix/pull/226",
+   "title": "fix: raise an error when the retry of a command also fails",
+   "state": "waiting",
+   "opened": "2026-12-30T10:09:58Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/yeqown/go-qrcode/pull/158",
+   "title": "fix(qrcode): accept named string and []byte types in New and NewWith",
+   "state": "waiting",
+   "opened": "2026-12-30T10:10:00Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/skyhook-io/radar/pull/3617",
+   "title": "fix(architecture): skip commented-out lines in mounted INI files",
+   "state": "waiting",
+   "opened": "2026-12-30T10:10:41Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/F1bonacc1/process-compose/pull/631",
+   "title": "fix(mcp): run tool commands that contain a literal @{...}",
+   "state": "waiting",
+   "opened": "2026-12-30T10:44:05Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/go-fuego/fuego/pull/966",
+   "title": "fix: accept spaces between the values of the Accept header",
+   "state": "waiting",
+   "opened": "2026-12-30T10:44:06Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/rich-iannone/greenwood/pull/79",
+   "title": "fix: use nulls for missing text in split_episodes",
+   "state": "waiting",
+   "opened": "2026-12-30T10:44:08Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/unpoller/unifi/pull/281",
+   "title": "fix(temp): use the 9/5 factor when converting to Fahrenheit",
+   "state": "waiting",
+   "opened": "2026-12-30T10:44:10Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/avantrec/soco-cli/pull/103",
+   "title": "Clear the old favourite's metadata when an alarm is set to CHIME",
+   "state": "waiting",
+   "opened": "2026-12-30T10:44:12Z",
+   "merged": null
   }
  ],
  "projects": {
@@ -909,6 +1014,10 @@
    "stars": 0,
    "language": "Rust"
   },
+  "avantrec/soco-cli": {
+   "stars": 0,
+   "language": "Python"
+  },
   "AvroraCL/arachne": {
    "stars": 0,
    "language": "JavaScript"
@@ -924,6 +1033,10 @@
   "brianvoe/gofakeit": {
    "stars": 5000,
    "language": "Go"
+  },
+  "brunnojob/cifuse": {
+   "stars": 0,
+   "language": "JavaScript"
   },
   "ChurchCRM/CRM": {
    "stars": 1000,
@@ -946,6 +1059,10 @@
    "language": "Python"
   },
   "dannymcc/may": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "DataScienceUIBK/Rankify": {
    "stars": 0,
    "language": "Python"
   },
@@ -993,6 +1110,10 @@
    "stars": 0,
    "language": "Go"
   },
+  "F1bonacc1/process-compose": {
+   "stars": 3000,
+   "language": "Go"
+  },
   "fabio-rovai/open-ontologies": {
    "stars": 3000,
    "language": "Rust"
@@ -1008,6 +1129,10 @@
   "giuliastro/harness-remote": {
    "stars": 0,
    "language": "JavaScript"
+  },
+  "go-fuego/fuego": {
+   "stars": 1000,
+   "language": "Go"
   },
   "gookit/color": {
    "stars": 1000,
@@ -1032,6 +1157,10 @@
   "inotify-tools/inotify-tools": {
    "stars": 3000,
    "language": "Rust"
+  },
+  "iprak/winix": {
+   "stars": 0,
+   "language": "Python"
   },
   "JJordan0C/owlr-ai": {
    "stars": 1000,
@@ -1080,6 +1209,10 @@
   "mathua-com/mathua": {
    "stars": 0,
    "language": "Go"
+  },
+  "mbloch/mapshaper": {
+   "stars": 4000,
+   "language": "JavaScript"
   },
   "melonjs/melonJS": {
    "stars": 6000,
@@ -1145,6 +1278,10 @@
    "stars": 0,
    "language": "TypeScript"
   },
+  "planetscale/cli": {
+   "stars": 0,
+   "language": "Go"
+  },
   "projectdiscovery/cloudlist": {
    "stars": 1000,
    "language": "Go"
@@ -1168,6 +1305,10 @@
   "reef-pi/reef-pi": {
    "stars": 0,
    "language": "JavaScript"
+  },
+  "rich-iannone/greenwood": {
+   "stars": 0,
+   "language": "Python"
   },
   "RustJX/rustjx": {
    "stars": 0,
@@ -1197,6 +1338,14 @@
    "stars": 0,
    "language": "Python"
   },
+  "skyhook-io/radar": {
+   "stars": 4000,
+   "language": "Go"
+  },
+  "spencermountain/wtf_wikipedia": {
+   "stars": 0,
+   "language": "JavaScript"
+  },
   "st3v3nmw/obsidian-spaced-repetition": {
    "stars": 2000,
    "language": "TypeScript"
@@ -1204,6 +1353,10 @@
   "Sudhendra/pretrain-index": {
    "stars": 1000,
    "language": "TypeScript"
+  },
+  "t8y2/motty": {
+   "stars": 6000,
+   "language": "Go"
   },
   "tangency-labs/solidcraft": {
    "stars": 23000,
@@ -1213,8 +1366,16 @@
    "stars": 0,
    "language": "TypeScript"
   },
+  "term-llm/term-llm": {
+   "stars": 0,
+   "language": "Go"
+  },
   "throttled/throttled": {
    "stars": 1000,
+   "language": "Go"
+  },
+  "unpoller/unifi": {
+   "stars": 0,
    "language": "Go"
   },
   "uutils/coreutils": {
@@ -1257,11 +1418,15 @@
    "stars": 34000,
    "language": "TypeScript"
   },
+  "yeqown/go-qrcode": {
+   "stars": 0,
+   "language": "Go"
+  },
   "zzet/gortex": {
    "stars": 3000,
    "language": "Go"
   }
  },
- "stars": 370000,
- "updated": "2026-12-30T06:09:11Z"
+ "stars": 390000,
+ "updated": "2026-12-30T10:45:22Z"
 }
