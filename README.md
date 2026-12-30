@@ -75,7 +75,7 @@
 <li><a href="https://github.com/oxi-proxy/clash-rs/pull/2018">fix(api): reject unknown record types in /dns/query</a><br><sub><b>oxi-proxy/clash-rs</b> (1k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/mathua-com/mathua/pull/1555">fix(coursemapper): keep topics that start like a weekday</a><br><sub><b>mathua-com/mathua</b>, merged 29 Dec</sub></li>
 <li><a href="https://github.com/lioensky/VCPToolBox/pull/809">fix(logger): write error details to the log file instead of {}</a><br><sub><b>lioensky/VCPToolBox</b> (2k stars), merged 29 Dec</sub></li>
-<li><a href="https://github.com/fursonek/smooth/pull/1013">Delete a whole emoji with one Backspace</a><br><sub><b>fursonek/smooth</b> (12k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/fursonek/smooth/pull/1013">Delete a whole emoji with one Backspace</a><br><sub><b>fursonek/smooth</b> (13k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/WeftCut/WeftCut/pull/423">fix(subtitles): import the ASS hard space \h as a no-break space</a><br><sub><b>WeftCut/WeftCut</b>, merged 29 Dec</sub></li>
 <li><a href="https://github.com/SikamikanikoBG/homelab-monitor/pull/434">fix(uptime): answer a malformed address with a message, not a 500</a><br><sub><b>SikamikanikoBG/homelab-monitor</b>, merged 29 Dec</sub></li>
 <li><a href="https://github.com/nyakang/nyaterm/pull/1678">fix(core): import top-level Xshell sessions without a group</a><br><sub><b>nyakang/nyaterm</b> (3k stars), merged 29 Dec</sub></li>
@@ -116,6 +116,7 @@
 <summary>All 38 in review</summary>
 <br>
 <ul>
+<li><a href="https://github.com/planetscale/cli/pull/1638">dumper: restore views into a differently named database</a><br><sub><b>planetscale/cli</b>, approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/awf-project/cli/pull/569">fix(diagram): quote the whole cluster name</a><br><sub><b>awf-project/cli</b>, opened 30 Dec</sub></li>
@@ -123,7 +124,6 @@
 <li><a href="https://github.com/rich-iannone/greenwood/pull/79">fix: use nulls for missing text in split_episodes</a><br><sub><b>rich-iannone/greenwood</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/F1bonacc1/process-compose/pull/631">fix(mcp): run tool commands that contain a literal @{...}</a><br><sub><b>F1bonacc1/process-compose</b> (3k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/yeqown/go-qrcode/pull/158">fix(qrcode): accept named string and []byte types in New and NewWith</a><br><sub><b>yeqown/go-qrcode</b>, opened 30 Dec</sub></li>
-<li><a href="https://github.com/planetscale/cli/pull/1638">dumper: restore views into a differently named database</a><br><sub><b>planetscale/cli</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/term-llm/term-llm/pull/1610">Read files whose path contains glob characters</a><br><sub><b>term-llm/term-llm</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): keep the in-band SPS between fragmented samples in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/0xJacky/nginx-ui/pull/2372">fix(nginx-log): detect Chrome OS before the Linux fallback</a><br><sub><b>0xJacky/nginx-ui</b> (12k stars), opened 29 Dec</sub></li>
@@ -161,5 +161,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 30 Dec 2026, 17:57 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 30 Dec 2026, 18:52 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->
