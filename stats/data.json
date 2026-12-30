@@ -269,9 +269,9 @@
   {
    "url": "https://github.com/barrust/pyspellchecker/pull/219",
    "title": "fix: use the requested encoding when exporting a gzipped dictionary",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T10:55:33Z",
-   "merged": null
+   "merged": "2026-12-30T05:09:56Z"
   },
   {
    "url": "https://github.com/Valen-Team/Roller/pull/250",
@@ -297,9 +297,9 @@
   {
    "url": "https://github.com/json-schema-faker/json-schema-faker/pull/909",
    "title": "fix: generate different items with --count when no seed is set",
-   "state": "approved",
+   "state": "merged",
    "opened": "2026-12-28T11:13:02Z",
-   "merged": null
+   "merged": "2026-12-30T04:18:29Z"
   },
   {
    "url": "https://github.com/melonjs/melonJS/pull/2054",
@@ -507,9 +507,9 @@
   {
    "url": "https://github.com/eitchtee/WYGIWYH/pull/737",
    "title": "fix: show an error instead of crashing on an amount that is not a number",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T08:52:55Z",
-   "merged": null
+   "merged": "2026-12-30T02:26:03Z"
   },
   {
    "url": "https://github.com/dream-num/officelab/pull/758",
@@ -794,7 +794,7 @@
   {
    "url": "https://github.com/kovidgoyal/kitty/pull/11280",
    "title": "show-key kitten: Fix non-ASCII characters being garbled in the UNIX column",
-   "state": "waiting",
+   "state": "closed",
    "opened": "2026-12-29T21:09:22Z",
    "merged": null
   },
@@ -871,9 +871,9 @@
   {
    "url": "https://github.com/SikamikanikoBG/homelab-monitor/pull/439",
    "title": "fix(alerts): forget an outage that a maintenance window kept quiet",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T00:02:38Z",
-   "merged": null
+   "merged": "2026-12-30T04:30:59Z"
   }
  ],
  "projects": {
@@ -1262,6 +1262,6 @@
    "language": "Go"
   }
  },
- "stars": 360000,
- "updated": "2026-12-30T01:57:24Z"
+ "stars": 370000,
+ "updated": "2026-12-30T06:09:11Z"
 }

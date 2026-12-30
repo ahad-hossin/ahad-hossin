@@ -1,12 +1,16 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="72 pull requests merged in 61 open source projects, 51 in review. Languages: Go 19, Python 17, Rust 14, TypeScript 13, JavaScript 7, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="76 pull requests merged in 64 open source projects, 46 in review. Languages: Python 20, Go 19, Rust 14, TypeScript 13, JavaScript 8, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 72 merged</summary>
+<summary>All 76 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/barrust/pyspellchecker/pull/219">fix: use the requested encoding when exporting a gzipped dictionary</a><br><sub><b>barrust/pyspellchecker</b>, merged 30 Dec</sub></li>
+<li><a href="https://github.com/SikamikanikoBG/homelab-monitor/pull/439">fix(alerts): forget an outage that a maintenance window kept quiet</a><br><sub><b>SikamikanikoBG/homelab-monitor</b>, merged 30 Dec</sub></li>
+<li><a href="https://github.com/json-schema-faker/json-schema-faker/pull/909">fix: generate different items with --count when no seed is set</a><br><sub><b>json-schema-faker/json-schema-faker</b> (3k stars), merged 30 Dec</sub></li>
+<li><a href="https://github.com/eitchtee/WYGIWYH/pull/737">fix: show an error instead of crashing on an amount that is not a number</a><br><sub><b>eitchtee/WYGIWYH</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/Hufe921/canvas-editor/pull/1548">fix: ignore empty controls in min and max compute expressions</a><br><sub><b>Hufe921/canvas-editor</b> (5k stars), merged 30 Dec</sub></li>
 <li><a href="https://github.com/Yeachan-Heo/oh-my-codex/pull/5070">fix(wiki): keep Vietnamese words whole in query tokens</a><br><sub><b>Yeachan-Heo/oh-my-codex</b> (34k stars), merged 30 Dec</sub></li>
 <li><a href="https://github.com/maks-sh/scikit-uplift/pull/418">Name the right function in the corrupt dataset error</a><br><sub><b>maks-sh/scikit-uplift</b>, merged 30 Dec</sub></li>
@@ -82,21 +86,18 @@
 </ul>
 </details>
 <details>
-<summary>All 51 in review</summary>
+<summary>All 46 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/NewFuture/DDNS/pull/784">fix(cron): let enable and disable succeed when nothing changes</a><br><sub><b>NewFuture/DDNS</b> (4k stars), approved, waiting to be merged</sub></li>
-<li><a href="https://github.com/json-schema-faker/json-schema-faker/pull/909">fix: generate different items with --count when no seed is set</a><br><sub><b>json-schema-faker/json-schema-faker</b> (3k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
-<li><a href="https://github.com/SikamikanikoBG/homelab-monitor/pull/439">fix(alerts): forget an outage that a maintenance window kept quiet</a><br><sub><b>SikamikanikoBG/homelab-monitor</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/ansvisor/ansvisor/pull/4251">fix(web): keep underscores in a report&#x27;s mention evidence</a><br><sub><b>ansvisor/ansvisor</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/inotify-tools/inotify-tools/pull/288">man: fix the inverted loop condition in the inotifywait log example</a><br><sub><b>inotify-tools/inotify-tools</b> (3k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): keep the in-band SPS between fragmented samples in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/micro/go-micro/pull/5165">fix(mcp): describe slice request fields as arrays in tool schemas</a><br><sub><b>micro/go-micro</b> (23k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/WeftCut/WeftCut/pull/432">fix(subtitles): drop WebVTT tags instead of showing them as text</a><br><sub><b>WeftCut/WeftCut</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/0xJacky/nginx-ui/pull/2372">fix(nginx-log): detect Chrome OS before the Linux fallback</a><br><sub><b>0xJacky/nginx-ui</b> (12k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/kovidgoyal/kitty/pull/11280">show-key kitten: Fix non-ASCII characters being garbled in the UNIX column</a><br><sub><b>kovidgoyal/kitty</b> (36k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/moinwiki/moin/pull/2501">moinwiki_out: keep the whole query string of links</a><br><sub><b>moinwiki/moin</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/giuliastro/harness-remote/pull/749">fix(web): keep the script name in activity rows</a><br><sub><b>giuliastro/harness-remote</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/wormi4ok/evernote2md/pull/172">Keep the extension of attachments with a query in the source URL</a><br><sub><b>wormi4ok/evernote2md</b> (1k stars), opened 29 Dec</sub></li>
@@ -114,7 +115,6 @@
 <li><a href="https://github.com/codewhale-hq/Codewhale/pull/8028">fix: recognise iTerm2 over SSH for desktop notifications</a><br><sub><b>codewhale-hq/Codewhale</b> (41k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/conorbronsdon/avoid-ai-writing/pull/665">fix(gate): skip deleted files in --glob</a><br><sub><b>conorbronsdon/avoid-ai-writing</b> (7k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/dream-num/officelab/pull/758">docs(cli): fix the Doc Skill image enum and paragraph index base</a><br><sub><b>dream-num/officelab</b> (2k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/eitchtee/WYGIWYH/pull/737">fix: show an error instead of crashing on an amount that is not a number</a><br><sub><b>eitchtee/WYGIWYH</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/jswysnemc/mark-shot/pull/272">fix(config): name the real option in new config files</a><br><sub><b>jswysnemc/mark-shot</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/flyl1u/fly-island/pull/279">fix(weather): find time zones by padded UTC offsets like UTC+08:00</a><br><sub><b>flyl1u/fly-island</b> (1k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/EschatiaLabs/reevesagents/pull/782">fix(cli): refuse an empty run id in agents</a><br><sub><b>EschatiaLabs/reevesagents</b>, opened 28 Dec</sub></li>
@@ -124,7 +124,6 @@
 <li><a href="https://github.com/EschatiaLabs/localdive/pull/498">fix(cli): name the broken config file in mcp and report</a><br><sub><b>EschatiaLabs/localdive</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/messense/jieba-rs/pull/196">Skip byte order marks in load_dict</a><br><sub><b>messense/jieba-rs</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/alltheplaces/alltheplaces/pull/23127">Read &quot;12-5 PM&quot; as starting at noon in opening hours</a><br><sub><b>alltheplaces/alltheplaces</b>, opened 28 Dec</sub></li>
-<li><a href="https://github.com/barrust/pyspellchecker/pull/219">fix: use the requested encoding when exporting a gzipped dictionary</a><br><sub><b>barrust/pyspellchecker</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/monperrus/crawler-user-agents/pull/531">fix: keep regex escapes when matching case-insensitively in Python</a><br><sub><b>monperrus/crawler-user-agents</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/secfoo-com/secfoo/pull/469">fix: print square brackets in secfoo show reports as they are</a><br><sub><b>secfoo-com/secfoo</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/seraui/seraui/pull/59">fix: show the volume slider value as a percentage of its range</a><br><sub><b>seraui/seraui</b> (1k stars), opened 28 Dec</sub></li>
@@ -143,5 +142,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 30 Dec 2026, 01:57 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 30 Dec 2026, 06:09 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->
