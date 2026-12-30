@@ -115,9 +115,9 @@
   {
    "url": "https://github.com/Crokily/pi-durable-bot/pull/408",
    "title": "pots wake --at with only a date wakes the bot at local midnight, not midnight UTC",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T07:51:05Z",
-   "merged": null
+   "merged": "2026-12-30T10:58:38Z"
   },
   {
    "url": "https://github.com/WeftCut/WeftCut/pull/423",
@@ -892,9 +892,9 @@
   {
    "url": "https://github.com/DataScienceUIBK/Rankify/pull/201",
    "title": "fix(retrieval): count each passage once per retriever in weighted fusion",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T06:51:59Z",
-   "merged": null
+   "merged": "2026-12-30T11:31:50Z"
   },
   {
    "url": "https://github.com/term-llm/term-llm/pull/1610",
@@ -927,9 +927,9 @@
   {
    "url": "https://github.com/iprak/winix/pull/226",
    "title": "fix: raise an error when the retry of a command also fails",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T10:09:58Z",
-   "merged": null
+   "merged": "2026-12-30T12:52:13Z"
   },
   {
    "url": "https://github.com/yeqown/go-qrcode/pull/158",
@@ -941,9 +941,9 @@
   {
    "url": "https://github.com/skyhook-io/radar/pull/3617",
    "title": "fix(architecture): skip commented-out lines in mounted INI files",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T10:10:41Z",
-   "merged": null
+   "merged": "2026-12-30T11:22:15Z"
   },
   {
    "url": "https://github.com/F1bonacc1/process-compose/pull/631",
@@ -955,9 +955,9 @@
   {
    "url": "https://github.com/go-fuego/fuego/pull/966",
    "title": "fix: accept spaces between the values of the Accept header",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T10:44:06Z",
-   "merged": null
+   "merged": "2026-12-30T11:09:41Z"
   },
   {
    "url": "https://github.com/rich-iannone/greenwood/pull/79",
@@ -976,8 +976,43 @@
   {
    "url": "https://github.com/avantrec/soco-cli/pull/103",
    "title": "Clear the old favourite's metadata when an alarm is set to CHIME",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T10:44:12Z",
+   "merged": "2026-12-30T12:02:36Z"
+  },
+  {
+   "url": "https://github.com/ronkok/Temml/pull/182",
+   "title": "Fix \\pdv with a space after a command, as in \\pdv{\\rho v}{t}",
+   "state": "waiting",
+   "opened": "2026-12-30T10:47:30Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/gammons/slk/pull/679",
+   "title": "fix(export): decode Slack entities inside code",
+   "state": "waiting",
+   "opened": "2026-12-30T10:47:32Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/azat-io/eslint-plugin-perfectionist/pull/820",
+   "title": "fix(sort-object-types): use the name of quoted methods",
+   "state": "waiting",
+   "opened": "2026-12-30T10:47:34Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/raihankhan-rk/bloodwright/pull/81",
+   "title": "fix(runner): ignore undefined properties in toEqual like Playwright",
+   "state": "waiting",
+   "opened": "2026-12-30T10:47:36Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/awf-project/cli/pull/569",
+   "title": "fix(diagram): quote the whole cluster name",
+   "state": "waiting",
+   "opened": "2026-12-30T10:47:38Z",
    "merged": null
   }
  ],
@@ -1021,6 +1056,14 @@
   "AvroraCL/arachne": {
    "stars": 0,
    "language": "JavaScript"
+  },
+  "awf-project/cli": {
+   "stars": 0,
+   "language": "Go"
+  },
+  "azat-io/eslint-plugin-perfectionist": {
+   "stars": 2000,
+   "language": "TypeScript"
   },
   "barrust/pyspellchecker": {
    "stars": 0,
@@ -1125,6 +1168,10 @@
   "fursonek/smooth": {
    "stars": 12000,
    "language": "Rust"
+  },
+  "gammons/slk": {
+   "stars": 0,
+   "language": "Go"
   },
   "giuliastro/harness-remote": {
    "stars": 0,
@@ -1294,6 +1341,10 @@
    "stars": 0,
    "language": "Python"
   },
+  "raihankhan-rk/bloodwright": {
+   "stars": 0,
+   "language": "JavaScript"
+  },
   "RDFLib/rdflib": {
    "stars": 2000,
    "language": "Python"
@@ -1309,6 +1360,10 @@
   "rich-iannone/greenwood": {
    "stars": 0,
    "language": "Python"
+  },
+  "ronkok/Temml": {
+   "stars": 0,
+   "language": "JavaScript"
   },
   "RustJX/rustjx": {
    "stars": 0,
@@ -1428,5 +1483,5 @@
   }
  },
  "stars": 390000,
- "updated": "2026-12-30T10:45:22Z"
+ "updated": "2026-12-30T12:57:51Z"
 }

@@ -1,12 +1,18 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="83 pull requests merged in 67 open source projects, 54 in review. Languages: Go 21, Python 20, Rust 15, TypeScript 15, JavaScript 10, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="89 pull requests merged in 73 open source projects, 53 in review. Languages: Go 23, Python 23, TypeScript 16, Rust 15, JavaScript 10, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 83 merged</summary>
+<summary>All 89 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/iprak/winix/pull/226">fix: raise an error when the retry of a command also fails</a><br><sub><b>iprak/winix</b>, merged 30 Dec</sub></li>
+<li><a href="https://github.com/avantrec/soco-cli/pull/103">Clear the old favourite&#x27;s metadata when an alarm is set to CHIME</a><br><sub><b>avantrec/soco-cli</b>, merged 30 Dec</sub></li>
+<li><a href="https://github.com/DataScienceUIBK/Rankify/pull/201">fix(retrieval): count each passage once per retriever in weighted fusion</a><br><sub><b>DataScienceUIBK/Rankify</b>, merged 30 Dec</sub></li>
+<li><a href="https://github.com/skyhook-io/radar/pull/3617">fix(architecture): skip commented-out lines in mounted INI files</a><br><sub><b>skyhook-io/radar</b> (4k stars), merged 30 Dec</sub></li>
+<li><a href="https://github.com/go-fuego/fuego/pull/966">fix: accept spaces between the values of the Accept header</a><br><sub><b>go-fuego/fuego</b> (1k stars), merged 30 Dec</sub></li>
+<li><a href="https://github.com/Crokily/pi-durable-bot/pull/408">pots wake --at with only a date wakes the bot at local midnight, not midnight UTC</a><br><sub><b>Crokily/pi-durable-bot</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/t8y2/motty/pull/4584">fix(remotetools): read docker stats kB, MB and GB as decimal units</a><br><sub><b>t8y2/motty</b> (6k stars), merged 30 Dec</sub></li>
 <li><a href="https://github.com/ansvisor/ansvisor/pull/4251">fix(web): keep underscores in a report&#x27;s mention evidence</a><br><sub><b>ansvisor/ansvisor</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/brunnojob/cifuse/pull/129">fix(context): resolve folder imports to index.jsx</a><br><sub><b>brunnojob/cifuse</b>, merged 30 Dec</sub></li>
@@ -93,25 +99,25 @@
 </ul>
 </details>
 <details>
-<summary>All 54 in review</summary>
+<summary>All 53 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/NewFuture/DDNS/pull/784">fix(cron): let enable and disable succeed when nothing changes</a><br><sub><b>NewFuture/DDNS</b> (4k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
-<li><a href="https://github.com/avantrec/soco-cli/pull/103">Clear the old favourite&#x27;s metadata when an alarm is set to CHIME</a><br><sub><b>avantrec/soco-cli</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/awf-project/cli/pull/569">fix(diagram): quote the whole cluster name</a><br><sub><b>awf-project/cli</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/raihankhan-rk/bloodwright/pull/81">fix(runner): ignore undefined properties in toEqual like Playwright</a><br><sub><b>raihankhan-rk/bloodwright</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/azat-io/eslint-plugin-perfectionist/pull/820">fix(sort-object-types): use the name of quoted methods</a><br><sub><b>azat-io/eslint-plugin-perfectionist</b> (2k stars), opened 30 Dec</sub></li>
+<li><a href="https://github.com/gammons/slk/pull/679">fix(export): decode Slack entities inside code</a><br><sub><b>gammons/slk</b>, opened 30 Dec</sub></li>
+<li><a href="https://github.com/ronkok/Temml/pull/182">Fix \pdv with a space after a command, as in \pdv{\rho v}{t}</a><br><sub><b>ronkok/Temml</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/unpoller/unifi/pull/281">fix(temp): use the 9/5 factor when converting to Fahrenheit</a><br><sub><b>unpoller/unifi</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/rich-iannone/greenwood/pull/79">fix: use nulls for missing text in split_episodes</a><br><sub><b>rich-iannone/greenwood</b>, opened 30 Dec</sub></li>
-<li><a href="https://github.com/go-fuego/fuego/pull/966">fix: accept spaces between the values of the Accept header</a><br><sub><b>go-fuego/fuego</b> (1k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/F1bonacc1/process-compose/pull/631">fix(mcp): run tool commands that contain a literal @{...}</a><br><sub><b>F1bonacc1/process-compose</b> (3k stars), opened 30 Dec</sub></li>
-<li><a href="https://github.com/skyhook-io/radar/pull/3617">fix(architecture): skip commented-out lines in mounted INI files</a><br><sub><b>skyhook-io/radar</b> (4k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/yeqown/go-qrcode/pull/158">fix(qrcode): accept named string and []byte types in New and NewWith</a><br><sub><b>yeqown/go-qrcode</b>, opened 30 Dec</sub></li>
-<li><a href="https://github.com/iprak/winix/pull/226">fix: raise an error when the retry of a command also fails</a><br><sub><b>iprak/winix</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/mbloch/mapshaper/pull/746">Fix format_dms() and parse_dms() with [NS] in some DMS formats</a><br><sub><b>mbloch/mapshaper</b> (4k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/planetscale/cli/pull/1638">dumper: restore views into a differently named database</a><br><sub><b>planetscale/cli</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/spencermountain/wtf_wikipedia/pull/628">fix: carry rounded seconds into the minutes in {{Deg2HMS}}</a><br><sub><b>spencermountain/wtf_wikipedia</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/term-llm/term-llm/pull/1610">Read files whose path contains glob characters</a><br><sub><b>term-llm/term-llm</b>, opened 30 Dec</sub></li>
-<li><a href="https://github.com/DataScienceUIBK/Rankify/pull/201">fix(retrieval): count each passage once per retriever in weighted fusion</a><br><sub><b>DataScienceUIBK/Rankify</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): keep the in-band SPS between fragmented samples in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/WeftCut/WeftCut/pull/432">fix(subtitles): drop WebVTT tags instead of showing them as text</a><br><sub><b>WeftCut/WeftCut</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/0xJacky/nginx-ui/pull/2372">fix(nginx-log): detect Chrome OS before the Linux fallback</a><br><sub><b>0xJacky/nginx-ui</b> (12k stars), opened 29 Dec</sub></li>
@@ -144,7 +150,6 @@
 <li><a href="https://github.com/seraui/seraui/pull/59">fix: show the volume slider value as a percentage of its range</a><br><sub><b>seraui/seraui</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/reef-pi/reef-pi/pull/3533">(bug) Reject lunar profiles with an invalid start or end time</a><br><sub><b>reef-pi/reef-pi</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/Sudhendra/pretrain-index/pull/18">fix(cli): report unknown symptoms in diagnose</a><br><sub><b>Sudhendra/pretrain-index</b> (1k stars), opened 28 Dec</sub></li>
-<li><a href="https://github.com/Crokily/pi-durable-bot/pull/408">pots wake --at with only a date wakes the bot at local midnight, not midnight UTC</a><br><sub><b>Crokily/pi-durable-bot</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/RustJX/rustjx/pull/127">fix(dev): ignore a custom Cargo target directory</a><br><sub><b>RustJX/rustjx</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/RDFLib/rdflib/pull/3956">fix(container): count items already in the list</a><br><sub><b>RDFLib/rdflib</b> (2k stars), opened 27 Dec</sub></li>
 <li><a href="https://github.com/apache/arrow-go/pull/2020">fix(arrow/array): stop writing run ends twice when reading lists from JSON</a><br><sub><b>apache/arrow-go</b>, opened 27 Dec</sub></li>
@@ -157,5 +162,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 30 Dec 2026, 10:45 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 30 Dec 2026, 12:57 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->
