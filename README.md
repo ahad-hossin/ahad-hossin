@@ -1,12 +1,16 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="106 pull requests merged in 84 open source projects, 50 in review. Languages: Go 29, Python 26, TypeScript 18, Rust 17, JavaScript 14, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="110 pull requests merged in 87 open source projects, 46 in review. Languages: Go 30, Python 27, Rust 18, TypeScript 18, JavaScript 15, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 106 merged</summary>
+<summary>All 110 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/conorbronsdon/avoid-ai-writing/pull/665">fix(gate): skip deleted files in --glob</a><br><sub><b>conorbronsdon/avoid-ai-writing</b> (7k stars), merged 31 Dec</sub></li>
+<li><a href="https://github.com/DresdenGman/QuietFrame/pull/129">fix(vision): keep scores just below the confidence gate uncertain</a><br><sub><b>DresdenGman/QuietFrame</b>, merged 31 Dec</sub></li>
+<li><a href="https://github.com/egoist/mygo/pull/5021">fix(cli): sort a .deb with build metadata after its release</a><br><sub><b>egoist/mygo</b> (9k stars), merged 30 Dec</sub></li>
+<li><a href="https://github.com/uutils/diffutils/pull/479">diff: support -I in the unified and context formats</a><br><sub><b>uutils/diffutils</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/Xpra-org/xpra/pull/5279">fix detection of RHEL 10 and its clones when choosing the virtual display</a><br><sub><b>Xpra-org/xpra</b> (3k stars), merged 30 Dec</sub></li>
 <li><a href="https://github.com/term-llm/term-llm/pull/1610">Read files whose path contains glob characters</a><br><sub><b>term-llm/term-llm</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/planetscale/cli/pull/1638">dumper: restore views into a differently named database</a><br><sub><b>planetscale/cli</b>, merged 30 Dec</sub></li>
@@ -116,13 +120,11 @@
 </ul>
 </details>
 <details>
-<summary>All 50 in review</summary>
+<summary>All 46 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
-<li><a href="https://github.com/egoist/mygo/pull/5021">fix(cli): sort a .deb with build metadata after its release</a><br><sub><b>egoist/mygo</b> (9k stars), opened 30 Dec</sub></li>
-<li><a href="https://github.com/DresdenGman/QuietFrame/pull/129">fix(vision): keep scores just below the confidence gate uncertain</a><br><sub><b>DresdenGman/QuietFrame</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/lioensky/VCPToolBox/pull/847">fix(ScheduleBriefing): keep date-only schedules until the day ends</a><br><sub><b>lioensky/VCPToolBox</b> (2k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/SBoudrias/Inquirer.js/pull/2684">docs(inquirer): correct the non-interactive environment section</a><br><sub><b>SBoudrias/Inquirer.js</b> (21k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/apache/echarts/pull/22149">fix(dataTool): keep node attributes when a GEXF file defines edge attributes first</a><br><sub><b>apache/echarts</b> (68k stars), opened 30 Dec</sub></li>
@@ -150,7 +152,6 @@
 <li><a href="https://github.com/duke-git/lancet/pull/505">fix(package): [maputil] keep bool values in MapTo</a><br><sub><b>duke-git/lancet</b> (5k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/aipoch/open-science/pull/5291">fix(renderer): count whole units in relative times</a><br><sub><b>aipoch/open-science</b> (4k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/codewhale-hq/Codewhale/pull/8028">fix: recognise iTerm2 over SSH for desktop notifications</a><br><sub><b>codewhale-hq/Codewhale</b> (41k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/conorbronsdon/avoid-ai-writing/pull/665">fix(gate): skip deleted files in --glob</a><br><sub><b>conorbronsdon/avoid-ai-writing</b> (7k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/dream-num/officelab/pull/758">docs(cli): fix the Doc Skill image enum and paragraph index base</a><br><sub><b>dream-num/officelab</b> (2k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/jswysnemc/mark-shot/pull/272">fix(config): name the real option in new config files</a><br><sub><b>jswysnemc/mark-shot</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/flyl1u/fly-island/pull/279">fix(weather): find time zones by padded UTC offsets like UTC+08:00</a><br><sub><b>flyl1u/fly-island</b> (1k stars), opened 29 Dec</sub></li>
@@ -168,7 +169,6 @@
 <li><a href="https://github.com/RDFLib/rdflib/pull/3956">fix(container): count items already in the list</a><br><sub><b>RDFLib/rdflib</b> (2k stars), opened 27 Dec</sub></li>
 <li><a href="https://github.com/apache/arrow-go/pull/2020">fix(arrow/array): stop writing run ends twice when reading lists from JSON</a><br><sub><b>apache/arrow-go</b>, opened 27 Dec</sub></li>
 <li><a href="https://github.com/uutils/coreutils/pull/17986">tee: exit in nopipe modes once all outputs are closed</a><br><sub><b>uutils/coreutils</b> (24k stars), opened 27 Dec</sub></li>
-<li><a href="https://github.com/uutils/diffutils/pull/479">diff: support -I in the unified and context formats</a><br><sub><b>uutils/diffutils</b>, opened 27 Dec</sub></li>
 </ul>
 </details>
 <!-- lists:end -->
@@ -176,5 +176,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 30 Dec 2026, 22:03 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 31 Dec 2026, 01:46 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->

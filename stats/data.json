@@ -10,9 +10,9 @@
   {
    "url": "https://github.com/uutils/diffutils/pull/479",
    "title": "diff: support -I in the unified and context formats",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-27T08:36:31Z",
-   "merged": null
+   "merged": "2026-12-30T22:27:59Z"
   },
   {
    "url": "https://github.com/uutils/coreutils/pull/17986",
@@ -535,9 +535,9 @@
   {
    "url": "https://github.com/conorbronsdon/avoid-ai-writing/pull/665",
    "title": "fix(gate): skip deleted files in --glob",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T09:20:12Z",
-   "merged": null
+   "merged": "2026-12-31T00:29:40Z"
   },
   {
    "url": "https://github.com/juananzzz/resonus/pull/437",
@@ -1109,16 +1109,16 @@
   {
    "url": "https://github.com/DresdenGman/QuietFrame/pull/129",
    "title": "fix(vision): keep scores just below the confidence gate uncertain",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T21:34:02Z",
-   "merged": null
+   "merged": "2026-12-31T00:21:46Z"
   },
   {
    "url": "https://github.com/egoist/mygo/pull/5021",
    "title": "fix(cli): sort a .deb with build metadata after its release",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T21:35:42Z",
-   "merged": null
+   "merged": "2026-12-30T23:47:52Z"
   }
  ],
  "projects": {
@@ -1623,6 +1623,6 @@
    "language": "Go"
   }
  },
- "stars": 420000,
- "updated": "2026-12-30T22:03:00Z"
+ "stars": 430000,
+ "updated": "2026-12-31T01:46:21Z"
 }
