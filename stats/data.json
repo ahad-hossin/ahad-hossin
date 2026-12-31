@@ -367,9 +367,9 @@
   {
    "url": "https://github.com/EschatiaLabs/localdive/pull/498",
    "title": "fix(cli): name the broken config file in mcp and report",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T12:25:32Z",
-   "merged": null
+   "merged": "2026-12-31T11:19:37Z"
   },
   {
    "url": "https://github.com/aixisstudio/Wiretap/pull/165",
@@ -451,16 +451,16 @@
   {
    "url": "https://github.com/PiSugar/whisplay-ai-chatbot/pull/125",
    "title": "Keep quotes around .env values that need them",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T14:17:21Z",
-   "merged": null
+   "merged": "2026-12-31T10:04:17Z"
   },
   {
    "url": "https://github.com/EschatiaLabs/reevesagents/pull/782",
    "title": "fix(cli): refuse an empty run id in agents",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T14:18:00Z",
-   "merged": null
+   "merged": "2026-12-31T11:06:05Z"
   },
   {
    "url": "https://github.com/apache/hudi-rs/pull/1704",
@@ -710,9 +710,9 @@
   {
    "url": "https://github.com/react-native-community/directory/pull/3162",
    "title": "keep RSS item guids stable when a library is added",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T20:56:33Z",
-   "merged": null
+   "merged": "2026-12-31T11:50:14Z"
   },
   {
    "url": "https://github.com/MartinDelophy/ai-video-editor/pull/173",
@@ -780,9 +780,9 @@
   {
    "url": "https://github.com/moinwiki/moin/pull/2501",
    "title": "moinwiki_out: keep the whole query string of links",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T21:06:43Z",
-   "merged": null
+   "merged": "2026-12-31T09:52:38Z"
   },
   {
    "url": "https://github.com/epicweb-dev/epic-stack/pull/1113",
@@ -821,7 +821,7 @@
   },
   {
    "url": "https://github.com/Eyevinn/mp4ff/pull/776",
-   "title": "fix(cmd): keep the in-band SPS between fragmented samples in mp4ff-nallister",
+   "title": "fix(cmd): decode AVC pic_timing with the most recent SPS in mp4ff-nallister",
    "state": "waiting",
    "opened": "2026-12-29T21:19:46Z",
    "merged": null
@@ -1060,9 +1060,9 @@
   {
    "url": "https://github.com/Xuanwo/backon/pull/279",
    "title": "fix: pass generic arguments to the method helper of #[backon]",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T20:16:00Z",
-   "merged": null
+   "merged": "2026-12-31T08:39:41Z"
   },
   {
    "url": "https://github.com/rubocop/rubocop/pull/16830",
@@ -1081,9 +1081,9 @@
   {
    "url": "https://github.com/orangecoding/fredy/pull/581",
    "title": "fix: keep the Mattermost table intact with more than one listing",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T20:23:42Z",
-   "merged": null
+   "merged": "2026-12-31T12:16:36Z"
   },
   {
    "url": "https://github.com/apache/echarts/pull/22149",
@@ -1624,5 +1624,5 @@
   }
  },
  "stars": 440000,
- "updated": "2026-12-31T07:58:59Z"
+ "updated": "2026-12-31T13:17:17Z"
 }

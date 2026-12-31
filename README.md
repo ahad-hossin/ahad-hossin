@@ -1,12 +1,19 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="113 pull requests merged in 88 open source projects, 43 in review. Languages: Go 31, Python 27, Rust 19, TypeScript 18, JavaScript 16, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="120 pull requests merged in 92 open source projects, 36 in review. Languages: Go 31, Python 29, TypeScript 21, Rust 20, JavaScript 17, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 113 merged</summary>
+<summary>All 120 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/orangecoding/fredy/pull/581">fix: keep the Mattermost table intact with more than one listing</a><br><sub><b>orangecoding/fredy</b> (1k stars), merged 31 Dec</sub></li>
+<li><a href="https://github.com/react-native-community/directory/pull/3162">keep RSS item guids stable when a library is added</a><br><sub><b>react-native-community/directory</b> (1k stars), merged 31 Dec</sub></li>
+<li><a href="https://github.com/EschatiaLabs/localdive/pull/498">fix(cli): name the broken config file in mcp and report</a><br><sub><b>EschatiaLabs/localdive</b>, merged 31 Dec</sub></li>
+<li><a href="https://github.com/EschatiaLabs/reevesagents/pull/782">fix(cli): refuse an empty run id in agents</a><br><sub><b>EschatiaLabs/reevesagents</b>, merged 31 Dec</sub></li>
+<li><a href="https://github.com/PiSugar/whisplay-ai-chatbot/pull/125">Keep quotes around .env values that need them</a><br><sub><b>PiSugar/whisplay-ai-chatbot</b>, merged 31 Dec</sub></li>
+<li><a href="https://github.com/moinwiki/moin/pull/2501">moinwiki_out: keep the whole query string of links</a><br><sub><b>moinwiki/moin</b>, merged 31 Dec</sub></li>
+<li><a href="https://github.com/Xuanwo/backon/pull/279">fix: pass generic arguments to the method helper of #[backon]</a><br><sub><b>Xuanwo/backon</b> (1k stars), merged 31 Dec</sub></li>
 <li><a href="https://github.com/lioensky/VCPToolBox/pull/847">fix(ScheduleBriefing): keep date-only schedules until the day ends</a><br><sub><b>lioensky/VCPToolBox</b> (2k stars), merged 31 Dec</sub></li>
 <li><a href="https://github.com/0xJacky/nginx-ui/pull/2372">fix(nginx-log): detect Chrome OS before the Linux fallback</a><br><sub><b>0xJacky/nginx-ui</b> (12k stars), merged 31 Dec</sub></li>
 <li><a href="https://github.com/messense/jieba-rs/pull/196">Skip byte order marks in load_dict</a><br><sub><b>messense/jieba-rs</b> (1k stars), merged 31 Dec</sub></li>
@@ -123,7 +130,7 @@
 </ul>
 </details>
 <details>
-<summary>All 43 in review</summary>
+<summary>All 36 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/duke-git/lancet/pull/505">fix(package): [maputil] keep bool values in MapTo</a><br><sub><b>duke-git/lancet</b> (5k stars), approved, waiting to be merged</sub></li>
@@ -131,10 +138,8 @@
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/SBoudrias/Inquirer.js/pull/2684">docs(inquirer): correct the non-interactive environment section</a><br><sub><b>SBoudrias/Inquirer.js</b> (21k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/apache/echarts/pull/22149">fix(dataTool): keep node attributes when a GEXF file defines edge attributes first</a><br><sub><b>apache/echarts</b> (68k stars), opened 30 Dec</sub></li>
-<li><a href="https://github.com/orangecoding/fredy/pull/581">fix: keep the Mattermost table intact with more than one listing</a><br><sub><b>orangecoding/fredy</b> (1k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/ruby/rdoc/pull/1927">Fix Markdown emphasis inside a word</a><br><sub><b>ruby/rdoc</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/rubocop/rubocop/pull/16830">Fix false negatives for `Style/NumericLiteralPrefix` with underscores and lowercase hex digits</a><br><sub><b>rubocop/rubocop</b> (12k stars), opened 30 Dec</sub></li>
-<li><a href="https://github.com/Xuanwo/backon/pull/279">fix: pass generic arguments to the method helper of #[backon]</a><br><sub><b>Xuanwo/backon</b> (1k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/schemathesis/schemathesis/pull/6955">fix: Accept passwords with a colon in `--auth`</a><br><sub><b>schemathesis/schemathesis</b> (3k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/mitmproxy/mitmproxy/pull/8789">Fix content.size in HAR exports of compressed responses</a><br><sub><b>mitmproxy/mitmproxy</b> (48k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/apache/airflow/pull/80224">Fix missing GitDagBundle source link for ssh:// repository URLs</a><br><sub><b>apache/airflow</b> (48k stars), opened 30 Dec</sub></li>
@@ -145,10 +150,8 @@
 <li><a href="https://github.com/rich-iannone/greenwood/pull/79">fix: use nulls for missing text in split_episodes</a><br><sub><b>rich-iannone/greenwood</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/F1bonacc1/process-compose/pull/631">fix(mcp): run tool commands that contain a literal @{...}</a><br><sub><b>F1bonacc1/process-compose</b> (3k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/yeqown/go-qrcode/pull/158">fix(qrcode): accept named string and []byte types in New and NewWith</a><br><sub><b>yeqown/go-qrcode</b>, opened 30 Dec</sub></li>
-<li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): keep the in-band SPS between fragmented samples in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, opened 29 Dec</sub></li>
-<li><a href="https://github.com/moinwiki/moin/pull/2501">moinwiki_out: keep the whole query string of links</a><br><sub><b>moinwiki/moin</b>, opened 29 Dec</sub></li>
+<li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): decode AVC pic_timing with the most recent SPS in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/wormi4ok/evernote2md/pull/172">Keep the extension of attachments with a query in the source URL</a><br><sub><b>wormi4ok/evernote2md</b> (1k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/react-native-community/directory/pull/3162">keep RSS item guids stable when a library is added</a><br><sub><b>react-native-community/directory</b> (1k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/st3v3nmw/obsidian-spaced-repetition/pull/1747">fix: find the card separator after inline code that contains it</a><br><sub><b>st3v3nmw/obsidian-spaced-repetition</b> (2k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/skild-ai/steel/pull/60">Refuse --set without a key inside the section</a><br><sub><b>skild-ai/steel</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/aipoch/open-science/pull/5291">fix(renderer): count whole units in relative times</a><br><sub><b>aipoch/open-science</b> (4k stars), opened 29 Dec</sub></li>
@@ -156,11 +159,8 @@
 <li><a href="https://github.com/dream-num/officelab/pull/758">docs(cli): fix the Doc Skill image enum and paragraph index base</a><br><sub><b>dream-num/officelab</b> (2k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/jswysnemc/mark-shot/pull/272">fix(config): name the real option in new config files</a><br><sub><b>jswysnemc/mark-shot</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/flyl1u/fly-island/pull/279">fix(weather): find time zones by padded UTC offsets like UTC+08:00</a><br><sub><b>flyl1u/fly-island</b> (1k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/EschatiaLabs/reevesagents/pull/782">fix(cli): refuse an empty run id in agents</a><br><sub><b>EschatiaLabs/reevesagents</b>, opened 28 Dec</sub></li>
-<li><a href="https://github.com/PiSugar/whisplay-ai-chatbot/pull/125">Keep quotes around .env values that need them</a><br><sub><b>PiSugar/whisplay-ai-chatbot</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/AvroraCL/arachne/pull/54">Report errors that AI services return inside an HTTP 200 reply or stream</a><br><sub><b>AvroraCL/arachne</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/marcolivierarsenault/moonraker-home-assistant/pull/899">Carry rounded seconds into minutes in time sensors</a><br><sub><b>marcolivierarsenault/moonraker-home-assistant</b>, opened 28 Dec</sub></li>
-<li><a href="https://github.com/EschatiaLabs/localdive/pull/498">fix(cli): name the broken config file in mcp and report</a><br><sub><b>EschatiaLabs/localdive</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/alltheplaces/alltheplaces/pull/23127">Read &quot;12-5 PM&quot; as starting at noon in opening hours</a><br><sub><b>alltheplaces/alltheplaces</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/monperrus/crawler-user-agents/pull/531">fix: keep regex escapes when matching case-insensitively in Python</a><br><sub><b>monperrus/crawler-user-agents</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/seraui/seraui/pull/59">fix: show the volume slider value as a percentage of its range</a><br><sub><b>seraui/seraui</b> (1k stars), opened 28 Dec</sub></li>
@@ -176,5 +176,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 31 Dec 2026, 07:58 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 31 Dec 2026, 13:17 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->
