@@ -1,12 +1,15 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="120 pull requests merged in 92 open source projects, 36 in review. Languages: Go 31, Python 29, TypeScript 21, Rust 20, JavaScript 17, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="123 pull requests merged in 94 open source projects, 33 in review. Languages: Go 32, Python 30, TypeScript 22, Rust 20, JavaScript 17, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 120 merged</summary>
+<summary>All 123 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/rich-iannone/greenwood/pull/79">fix: use nulls for missing text in split_episodes</a><br><sub><b>rich-iannone/greenwood</b>, merged 31 Dec</sub></li>
+<li><a href="https://github.com/awf-project/cli/pull/569">fix(diagram): quote the whole cluster name</a><br><sub><b>awf-project/cli</b>, merged 31 Dec</sub></li>
+<li><a href="https://github.com/SBoudrias/Inquirer.js/pull/2684">docs(inquirer): correct the non-interactive environment section</a><br><sub><b>SBoudrias/Inquirer.js</b> (21k stars), merged 31 Dec</sub></li>
 <li><a href="https://github.com/orangecoding/fredy/pull/581">fix: keep the Mattermost table intact with more than one listing</a><br><sub><b>orangecoding/fredy</b> (1k stars), merged 31 Dec</sub></li>
 <li><a href="https://github.com/react-native-community/directory/pull/3162">keep RSS item guids stable when a library is added</a><br><sub><b>react-native-community/directory</b> (1k stars), merged 31 Dec</sub></li>
 <li><a href="https://github.com/EschatiaLabs/localdive/pull/498">fix(cli): name the broken config file in mcp and report</a><br><sub><b>EschatiaLabs/localdive</b>, merged 31 Dec</sub></li>
@@ -92,7 +95,7 @@
 <li><a href="https://github.com/oxi-proxy/clash-rs/pull/2018">fix(api): reject unknown record types in /dns/query</a><br><sub><b>oxi-proxy/clash-rs</b> (1k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/mathua-com/mathua/pull/1555">fix(coursemapper): keep topics that start like a weekday</a><br><sub><b>mathua-com/mathua</b>, merged 29 Dec</sub></li>
 <li><a href="https://github.com/lioensky/VCPToolBox/pull/809">fix(logger): write error details to the log file instead of {}</a><br><sub><b>lioensky/VCPToolBox</b> (2k stars), merged 29 Dec</sub></li>
-<li><a href="https://github.com/fursonek/smooth/pull/1013">Delete a whole emoji with one Backspace</a><br><sub><b>fursonek/smooth</b> (13k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/fursonek/smooth/pull/1013">Delete a whole emoji with one Backspace</a><br><sub><b>fursonek/smooth</b> (14k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/WeftCut/WeftCut/pull/423">fix(subtitles): import the ASS hard space \h as a no-break space</a><br><sub><b>WeftCut/WeftCut</b>, merged 29 Dec</sub></li>
 <li><a href="https://github.com/SikamikanikoBG/homelab-monitor/pull/434">fix(uptime): answer a malformed address with a message, not a 500</a><br><sub><b>SikamikanikoBG/homelab-monitor</b>, merged 29 Dec</sub></li>
 <li><a href="https://github.com/nyakang/nyaterm/pull/1678">fix(core): import top-level Xshell sessions without a group</a><br><sub><b>nyakang/nyaterm</b> (3k stars), merged 29 Dec</sub></li>
@@ -130,13 +133,12 @@
 </ul>
 </details>
 <details>
-<summary>All 36 in review</summary>
+<summary>All 33 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/duke-git/lancet/pull/505">fix(package): [maputil] keep bool values in MapTo</a><br><sub><b>duke-git/lancet</b> (5k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
-<li><a href="https://github.com/SBoudrias/Inquirer.js/pull/2684">docs(inquirer): correct the non-interactive environment section</a><br><sub><b>SBoudrias/Inquirer.js</b> (21k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/apache/echarts/pull/22149">fix(dataTool): keep node attributes when a GEXF file defines edge attributes first</a><br><sub><b>apache/echarts</b> (68k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/ruby/rdoc/pull/1927">Fix Markdown emphasis inside a word</a><br><sub><b>ruby/rdoc</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/rubocop/rubocop/pull/16830">Fix false negatives for `Style/NumericLiteralPrefix` with underscores and lowercase hex digits</a><br><sub><b>rubocop/rubocop</b> (12k stars), opened 30 Dec</sub></li>
@@ -145,9 +147,7 @@
 <li><a href="https://github.com/apache/airflow/pull/80224">Fix missing GitDagBundle source link for ssh:// repository URLs</a><br><sub><b>apache/airflow</b> (48k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/ruby/csv/pull/474">Don&#x27;t write headers to the input in `CSV.filter`</a><br><sub><b>ruby/csv</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/rails/rails/pull/61257">Fix `String#to_time` using the current day when only the day is missing</a><br><sub><b>rails/rails</b> (59k stars), opened 30 Dec</sub></li>
-<li><a href="https://github.com/awf-project/cli/pull/569">fix(diagram): quote the whole cluster name</a><br><sub><b>awf-project/cli</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/gammons/slk/pull/679">fix(export): decode Slack entities inside code</a><br><sub><b>gammons/slk</b>, opened 30 Dec</sub></li>
-<li><a href="https://github.com/rich-iannone/greenwood/pull/79">fix: use nulls for missing text in split_episodes</a><br><sub><b>rich-iannone/greenwood</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/F1bonacc1/process-compose/pull/631">fix(mcp): run tool commands that contain a literal @{...}</a><br><sub><b>F1bonacc1/process-compose</b> (3k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/yeqown/go-qrcode/pull/158">fix(qrcode): accept named string and []byte types in New and NewWith</a><br><sub><b>yeqown/go-qrcode</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): decode AVC pic_timing with the most recent SPS in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, opened 29 Dec</sub></li>
@@ -176,5 +176,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 31 Dec 2026, 13:17 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 31 Dec 2026, 20:37 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->
