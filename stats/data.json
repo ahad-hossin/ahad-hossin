@@ -339,9 +339,9 @@
   {
    "url": "https://github.com/messense/jieba-rs/pull/196",
    "title": "Skip byte order marks in load_dict",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T12:22:36Z",
-   "merged": null
+   "merged": "2026-12-31T04:57:44Z"
   },
   {
    "url": "https://github.com/pypa/bandersnatch/pull/2482",
@@ -612,7 +612,7 @@
   {
    "url": "https://github.com/duke-git/lancet/pull/505",
    "title": "fix(package): [maputil] keep bool values in MapTo",
-   "state": "waiting",
+   "state": "approved",
    "opened": "2026-12-29T10:43:48Z",
    "merged": null
   },
@@ -801,9 +801,9 @@
   {
    "url": "https://github.com/0xJacky/nginx-ui/pull/2372",
    "title": "fix(nginx-log): detect Chrome OS before the Linux fallback",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T21:09:28Z",
-   "merged": null
+   "merged": "2026-12-31T05:07:09Z"
   },
   {
    "url": "https://github.com/WeftCut/WeftCut/pull/432",
@@ -1102,9 +1102,9 @@
   {
    "url": "https://github.com/lioensky/VCPToolBox/pull/847",
    "title": "fix(ScheduleBriefing): keep date-only schedules until the day ends",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-30T21:33:52Z",
-   "merged": null
+   "merged": "2026-12-31T06:54:50Z"
   },
   {
    "url": "https://github.com/DresdenGman/QuietFrame/pull/129",
@@ -1255,7 +1255,7 @@
    "language": "TypeScript"
   },
   "erkamyaman/sleepytoken": {
-   "stars": 2000,
+   "stars": 3000,
    "language": "Rust"
   },
   "EschatiaLabs/localdive": {
@@ -1623,6 +1623,6 @@
    "language": "Go"
   }
  },
- "stars": 430000,
- "updated": "2026-12-31T01:46:21Z"
+ "stars": 440000,
+ "updated": "2026-12-31T07:58:59Z"
 }
