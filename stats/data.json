@@ -493,9 +493,9 @@
   {
    "url": "https://github.com/jswysnemc/mark-shot/pull/272",
    "title": "fix(config): name the real option in new config files",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T08:50:27Z",
-   "merged": null
+   "merged": "2027-01-01T07:27:21Z"
   },
   {
    "url": "https://github.com/Hufe921/canvas-editor/pull/1546",
@@ -563,9 +563,9 @@
   {
    "url": "https://github.com/codewhale-hq/Codewhale/pull/8028",
    "title": "fix: recognise iTerm2 over SSH for desktop notifications",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T09:21:59Z",
-   "merged": null
+   "merged": "2027-01-01T06:51:06Z"
   },
   {
    "url": "https://github.com/aipoch/open-science/pull/5291",
@@ -822,9 +822,9 @@
   {
    "url": "https://github.com/Eyevinn/mp4ff/pull/776",
    "title": "fix(cmd): decode AVC pic_timing with the most recent SPS in mp4ff-nallister",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T21:19:46Z",
-   "merged": null
+   "merged": "2027-01-01T12:03:20Z"
   },
   {
    "url": "https://github.com/mathua-com/mathua/pull/1565",
@@ -1623,6 +1623,6 @@
    "language": "Go"
   }
  },
- "stars": 440000,
- "updated": "2027-01-01T01:57:19Z"
+ "stars": 480000,
+ "updated": "2027-01-01T13:48:27Z"
 }

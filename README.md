@@ -1,12 +1,15 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="124 pull requests merged in 95 open source projects, 32 in review. Languages: Go 32, Python 30, TypeScript 22, Rust 21, JavaScript 17, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="127 pull requests merged in 97 open source projects, 29 in review. Languages: Go 33, Python 30, Rust 23, TypeScript 22, JavaScript 17, Other 2. Best-known projects: AnyPS5 (64k stars), Codewhale (41k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 124 merged</summary>
+<summary>All 127 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): decode AVC pic_timing with the most recent SPS in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, merged 1 Jan</sub></li>
+<li><a href="https://github.com/jswysnemc/mark-shot/pull/272">fix(config): name the real option in new config files</a><br><sub><b>jswysnemc/mark-shot</b>, merged 1 Jan</sub></li>
+<li><a href="https://github.com/codewhale-hq/Codewhale/pull/8028">fix: recognise iTerm2 over SSH for desktop notifications</a><br><sub><b>codewhale-hq/Codewhale</b> (41k stars), merged 1 Jan</sub></li>
 <li><a href="https://github.com/RustJX/rustjx/pull/127">fix(dev): ignore a custom Cargo target directory</a><br><sub><b>RustJX/rustjx</b>, merged 31 Dec</sub></li>
 <li><a href="https://github.com/rich-iannone/greenwood/pull/79">fix: use nulls for missing text in split_episodes</a><br><sub><b>rich-iannone/greenwood</b>, merged 31 Dec</sub></li>
 <li><a href="https://github.com/awf-project/cli/pull/569">fix(diagram): quote the whole cluster name</a><br><sub><b>awf-project/cli</b>, merged 31 Dec</sub></li>
@@ -134,7 +137,7 @@
 </ul>
 </details>
 <details>
-<summary>All 32 in review</summary>
+<summary>All 29 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/duke-git/lancet/pull/505">fix(package): [maputil] keep bool values in MapTo</a><br><sub><b>duke-git/lancet</b> (5k stars), approved, waiting to be merged</sub></li>
@@ -151,14 +154,11 @@
 <li><a href="https://github.com/gammons/slk/pull/679">fix(export): decode Slack entities inside code</a><br><sub><b>gammons/slk</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/F1bonacc1/process-compose/pull/631">fix(mcp): run tool commands that contain a literal @{...}</a><br><sub><b>F1bonacc1/process-compose</b> (3k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/yeqown/go-qrcode/pull/158">fix(qrcode): accept named string and []byte types in New and NewWith</a><br><sub><b>yeqown/go-qrcode</b>, opened 30 Dec</sub></li>
-<li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): decode AVC pic_timing with the most recent SPS in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/wormi4ok/evernote2md/pull/172">Keep the extension of attachments with a query in the source URL</a><br><sub><b>wormi4ok/evernote2md</b> (1k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/st3v3nmw/obsidian-spaced-repetition/pull/1747">fix: find the card separator after inline code that contains it</a><br><sub><b>st3v3nmw/obsidian-spaced-repetition</b> (2k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/skild-ai/steel/pull/60">Refuse --set without a key inside the section</a><br><sub><b>skild-ai/steel</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/aipoch/open-science/pull/5291">fix(renderer): count whole units in relative times</a><br><sub><b>aipoch/open-science</b> (4k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/codewhale-hq/Codewhale/pull/8028">fix: recognise iTerm2 over SSH for desktop notifications</a><br><sub><b>codewhale-hq/Codewhale</b> (41k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/dream-num/officelab/pull/758">docs(cli): fix the Doc Skill image enum and paragraph index base</a><br><sub><b>dream-num/officelab</b> (2k stars), opened 29 Dec</sub></li>
-<li><a href="https://github.com/jswysnemc/mark-shot/pull/272">fix(config): name the real option in new config files</a><br><sub><b>jswysnemc/mark-shot</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/flyl1u/fly-island/pull/279">fix(weather): find time zones by padded UTC offsets like UTC+08:00</a><br><sub><b>flyl1u/fly-island</b> (1k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/AvroraCL/arachne/pull/54">Report errors that AI services return inside an HTTP 200 reply or stream</a><br><sub><b>AvroraCL/arachne</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/marcolivierarsenault/moonraker-home-assistant/pull/899">Carry rounded seconds into minutes in time sensors</a><br><sub><b>marcolivierarsenault/moonraker-home-assistant</b>, opened 28 Dec</sub></li>
@@ -176,5 +176,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 1 Jan 2027, 01:57 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 1 Jan 2027, 13:48 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->
