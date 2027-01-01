@@ -101,9 +101,9 @@
   {
    "url": "https://github.com/RustJX/rustjx/pull/127",
    "title": "fix(dev): ignore a custom Cargo target directory",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T07:49:00Z",
-   "merged": null
+   "merged": "2026-12-31T23:03:42Z"
   },
   {
    "url": "https://github.com/ansvisor/ansvisor/pull/4100",
@@ -1624,5 +1624,5 @@
   }
  },
  "stars": 440000,
- "updated": "2026-12-31T20:37:07Z"
+ "updated": "2027-01-01T01:57:19Z"
 }

@@ -1,12 +1,13 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="123 pull requests merged in 94 open source projects, 33 in review. Languages: Go 32, Python 30, TypeScript 22, Rust 20, JavaScript 17, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="124 pull requests merged in 95 open source projects, 32 in review. Languages: Go 32, Python 30, TypeScript 22, Rust 21, JavaScript 17, Other 2. Best-known projects: AnyPS5 (64k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars), solidcraft (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 123 merged</summary>
+<summary>All 124 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/RustJX/rustjx/pull/127">fix(dev): ignore a custom Cargo target directory</a><br><sub><b>RustJX/rustjx</b>, merged 31 Dec</sub></li>
 <li><a href="https://github.com/rich-iannone/greenwood/pull/79">fix: use nulls for missing text in split_episodes</a><br><sub><b>rich-iannone/greenwood</b>, merged 31 Dec</sub></li>
 <li><a href="https://github.com/awf-project/cli/pull/569">fix(diagram): quote the whole cluster name</a><br><sub><b>awf-project/cli</b>, merged 31 Dec</sub></li>
 <li><a href="https://github.com/SBoudrias/Inquirer.js/pull/2684">docs(inquirer): correct the non-interactive environment section</a><br><sub><b>SBoudrias/Inquirer.js</b> (21k stars), merged 31 Dec</sub></li>
@@ -133,7 +134,7 @@
 </ul>
 </details>
 <details>
-<summary>All 33 in review</summary>
+<summary>All 32 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/duke-git/lancet/pull/505">fix(package): [maputil] keep bool values in MapTo</a><br><sub><b>duke-git/lancet</b> (5k stars), approved, waiting to be merged</sub></li>
@@ -165,7 +166,6 @@
 <li><a href="https://github.com/monperrus/crawler-user-agents/pull/531">fix: keep regex escapes when matching case-insensitively in Python</a><br><sub><b>monperrus/crawler-user-agents</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/seraui/seraui/pull/59">fix: show the volume slider value as a percentage of its range</a><br><sub><b>seraui/seraui</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/Sudhendra/pretrain-index/pull/18">fix(cli): report unknown symptoms in diagnose</a><br><sub><b>Sudhendra/pretrain-index</b> (1k stars), opened 28 Dec</sub></li>
-<li><a href="https://github.com/RustJX/rustjx/pull/127">fix(dev): ignore a custom Cargo target directory</a><br><sub><b>RustJX/rustjx</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/RDFLib/rdflib/pull/3956">fix(container): count items already in the list</a><br><sub><b>RDFLib/rdflib</b> (2k stars), opened 27 Dec</sub></li>
 <li><a href="https://github.com/apache/arrow-go/pull/2020">fix(arrow/array): stop writing run ends twice when reading lists from JSON</a><br><sub><b>apache/arrow-go</b>, opened 27 Dec</sub></li>
 <li><a href="https://github.com/uutils/coreutils/pull/17986">tee: exit in nopipe modes once all outputs are closed</a><br><sub><b>uutils/coreutils</b> (24k stars), opened 27 Dec</sub></li>
@@ -176,5 +176,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 31 Dec 2026, 20:37 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 1 Jan 2027, 01:57 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->
