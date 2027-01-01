@@ -1,12 +1,13 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="127 pull requests merged in 97 open source projects, 29 in review. Languages: Go 33, Python 30, Rust 23, TypeScript 22, JavaScript 17, Other 2. Best-known projects: AnyPS5 (64k stars), Codewhale (41k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="128 pull requests merged in 98 open source projects, 43 in review. Languages: Go 33, Python 31, Rust 23, TypeScript 22, JavaScript 17, Other 2. Best-known projects: AnyPS5 (64k stars), Codewhale (41k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 127 merged</summary>
+<summary>All 128 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/alltheplaces/alltheplaces/pull/23127">Read &quot;12-5 PM&quot; as starting at noon in opening hours</a><br><sub><b>alltheplaces/alltheplaces</b>, merged 1 Jan</sub></li>
 <li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): decode AVC pic_timing with the most recent SPS in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, merged 1 Jan</sub></li>
 <li><a href="https://github.com/jswysnemc/mark-shot/pull/272">fix(config): name the real option in new config files</a><br><sub><b>jswysnemc/mark-shot</b>, merged 1 Jan</sub></li>
 <li><a href="https://github.com/codewhale-hq/Codewhale/pull/8028">fix: recognise iTerm2 over SSH for desktop notifications</a><br><sub><b>codewhale-hq/Codewhale</b> (41k stars), merged 1 Jan</sub></li>
@@ -79,7 +80,7 @@
 <li><a href="https://github.com/erkamyaman/sleepytoken/pull/684">fix(report): keep a number that belongs to the question</a><br><sub><b>erkamyaman/sleepytoken</b> (3k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/erkamyaman/blood-native/pull/265">Show exported pictures whose names have #, ? or %</a><br><sub><b>erkamyaman/blood-native</b>, merged 29 Dec</sub></li>
 <li><a href="https://github.com/brianvoe/gofakeit/pull/510">Send int16 and uint16 from gofakeitserver as plain text</a><br><sub><b>brianvoe/gofakeit</b> (5k stars), merged 29 Dec</sub></li>
-<li><a href="https://github.com/openfilm/openfilm/pull/923">Doctor: shorten only the home folder itself to ~</a><br><sub><b>openfilm/openfilm</b> (12k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/openfilm/openfilm/pull/923">Doctor: shorten only the home folder itself to ~</a><br><sub><b>openfilm/openfilm</b> (13k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/fabio-rovai/open-ontologies/pull/605">fix(ingest): reject YAML and NDJSON shapes that cannot be mapped</a><br><sub><b>fabio-rovai/open-ontologies</b> (3k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/throttled/throttled/pull/130">Correct the MaxBurst error message to allow zero</a><br><sub><b>throttled/throttled</b> (1k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/Keats/tera/pull/1091">docs: say what truncate cuts by without the unicode feature</a><br><sub><b>Keats/tera</b> (4k stars), merged 29 Dec</sub></li>
@@ -99,7 +100,7 @@
 <li><a href="https://github.com/oxi-proxy/clash-rs/pull/2018">fix(api): reject unknown record types in /dns/query</a><br><sub><b>oxi-proxy/clash-rs</b> (1k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/mathua-com/mathua/pull/1555">fix(coursemapper): keep topics that start like a weekday</a><br><sub><b>mathua-com/mathua</b>, merged 29 Dec</sub></li>
 <li><a href="https://github.com/lioensky/VCPToolBox/pull/809">fix(logger): write error details to the log file instead of {}</a><br><sub><b>lioensky/VCPToolBox</b> (2k stars), merged 29 Dec</sub></li>
-<li><a href="https://github.com/fursonek/smooth/pull/1013">Delete a whole emoji with one Backspace</a><br><sub><b>fursonek/smooth</b> (14k stars), merged 29 Dec</sub></li>
+<li><a href="https://github.com/fursonek/smooth/pull/1013">Delete a whole emoji with one Backspace</a><br><sub><b>fursonek/smooth</b> (15k stars), merged 29 Dec</sub></li>
 <li><a href="https://github.com/WeftCut/WeftCut/pull/423">fix(subtitles): import the ASS hard space \h as a no-break space</a><br><sub><b>WeftCut/WeftCut</b>, merged 29 Dec</sub></li>
 <li><a href="https://github.com/SikamikanikoBG/homelab-monitor/pull/434">fix(uptime): answer a malformed address with a message, not a 500</a><br><sub><b>SikamikanikoBG/homelab-monitor</b>, merged 29 Dec</sub></li>
 <li><a href="https://github.com/nyakang/nyaterm/pull/1678">fix(core): import top-level Xshell sessions without a group</a><br><sub><b>nyakang/nyaterm</b> (3k stars), merged 29 Dec</sub></li>
@@ -137,12 +138,27 @@
 </ul>
 </details>
 <details>
-<summary>All 29 in review</summary>
+<summary>All 43 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/duke-git/lancet/pull/505">fix(package): [maputil] keep bool values in MapTo</a><br><sub><b>duke-git/lancet</b> (5k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
+<li><a href="https://github.com/ilius/pyglossary/pull/798">fix(xdxf, xdxf_lax): keep the text after &lt;k&gt; in an article</a><br><sub><b>ilius/pyglossary</b> (2k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/zhiburt/tabled/pull/620">fix(table_to_html): write valid CSS for bottom and middle alignment</a><br><sub><b>zhiburt/tabled</b> (2k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/spatie/holidays/pull/391">Move Jamaica&#x27;s Labour Day to Monday when it falls on a Sunday</a><br><sub><b>spatie/holidays</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/thephpleague/uri-src/pull/298">Keep an IP host unchanged in Modifier::hostToAscii</a><br><sub><b>thephpleague/uri-src</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/svenfuchs/rails-i18n/pull/1221">bn, cy, en-AU, en-IN, en-NZ, lb: Fix date.order to day, month, year</a><br><sub><b>svenfuchs/rails-i18n</b> (4k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/datafaker-net/datafaker/pull/2228">Fix Spanish passport numbers</a><br><sub><b>datafaker-net/datafaker</b> (1k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/tj/terminal-table/pull/162">Respect border_bottom: false with all_separators</a><br><sub><b>tj/terminal-table</b> (1k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/matthiasmullie/minify/pull/467">Keep the media query of an @import when moving it to the top</a><br><sub><b>matthiasmullie/minify</b> (2k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/drewnoakes/metadata-extractor/pull/821">Correct the black and white filter names of Fujifilm&#x27;s saturation tag</a><br><sub><b>drewnoakes/metadata-extractor</b> (2k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/rust-bio/rust-bio/pull/741">fix: use the match score for a lone k-mer match in sdpkpp</a><br><sub><b>rust-bio/rust-bio</b> (1k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/mozilla/grcov/pull/1605">Fix HTML report links to files without an extension</a><br><sub><b>mozilla/grcov</b> (1k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/wanasit/chrono/pull/792">fix(ar): read &quot;12 ليلا&quot; and the hours after it as AM</a><br><sub><b>wanasit/chrono</b> (5k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/doctrine/inflector/pull/374">Fix singular of reserves, nerves and sleeves</a><br><sub><b>doctrine/inflector</b> (11k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/PrismJS/prism/pull/4385">Julia: Highlight numbers such as `1e-3` as one number</a><br><sub><b>PrismJS/prism</b> (13k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/AlDanial/cloc/pull/1032">Count #| ... |# block comments in Scheme and Racket as comments</a><br><sub><b>AlDanial/cloc</b> (23k stars), opened 1 Jan</sub></li>
 <li><a href="https://github.com/apache/echarts/pull/22149">fix(dataTool): keep node attributes when a GEXF file defines edge attributes first</a><br><sub><b>apache/echarts</b> (68k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/ruby/rdoc/pull/1927">Fix Markdown emphasis inside a word</a><br><sub><b>ruby/rdoc</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/rubocop/rubocop/pull/16830">Fix false negatives for `Style/NumericLiteralPrefix` with underscores and lowercase hex digits</a><br><sub><b>rubocop/rubocop</b> (12k stars), opened 30 Dec</sub></li>
@@ -162,7 +178,6 @@
 <li><a href="https://github.com/flyl1u/fly-island/pull/279">fix(weather): find time zones by padded UTC offsets like UTC+08:00</a><br><sub><b>flyl1u/fly-island</b> (1k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/AvroraCL/arachne/pull/54">Report errors that AI services return inside an HTTP 200 reply or stream</a><br><sub><b>AvroraCL/arachne</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/marcolivierarsenault/moonraker-home-assistant/pull/899">Carry rounded seconds into minutes in time sensors</a><br><sub><b>marcolivierarsenault/moonraker-home-assistant</b>, opened 28 Dec</sub></li>
-<li><a href="https://github.com/alltheplaces/alltheplaces/pull/23127">Read &quot;12-5 PM&quot; as starting at noon in opening hours</a><br><sub><b>alltheplaces/alltheplaces</b>, opened 28 Dec</sub></li>
 <li><a href="https://github.com/monperrus/crawler-user-agents/pull/531">fix: keep regex escapes when matching case-insensitively in Python</a><br><sub><b>monperrus/crawler-user-agents</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/seraui/seraui/pull/59">fix: show the volume slider value as a percentage of its range</a><br><sub><b>seraui/seraui</b> (1k stars), opened 28 Dec</sub></li>
 <li><a href="https://github.com/Sudhendra/pretrain-index/pull/18">fix(cli): report unknown symptoms in diagnose</a><br><sub><b>Sudhendra/pretrain-index</b> (1k stars), opened 28 Dec</sub></li>
@@ -176,5 +191,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 1 Jan 2027, 13:48 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 1 Jan 2027, 18:36 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->

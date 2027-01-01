@@ -290,9 +290,9 @@
   {
    "url": "https://github.com/alltheplaces/alltheplaces/pull/23127",
    "title": "Read \"12-5 PM\" as starting at noon in opening hours",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-28T10:58:28Z",
-   "merged": null
+   "merged": "2027-01-01T14:54:07Z"
   },
   {
    "url": "https://github.com/json-schema-faker/json-schema-faker/pull/909",
@@ -1119,6 +1119,111 @@
    "state": "merged",
    "opened": "2026-12-30T21:35:42Z",
    "merged": "2026-12-30T23:47:52Z"
+  },
+  {
+   "url": "https://github.com/AlDanial/cloc/pull/1032",
+   "title": "Count #| ... |# block comments in Scheme and Racket as comments",
+   "state": "waiting",
+   "opened": "2027-01-01T16:41:40Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/PrismJS/prism/pull/4385",
+   "title": "Julia: Highlight numbers such as `1e-3` as one number",
+   "state": "waiting",
+   "opened": "2027-01-01T16:41:42Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/doctrine/inflector/pull/374",
+   "title": "Fix singular of reserves, nerves and sleeves",
+   "state": "waiting",
+   "opened": "2027-01-01T16:41:44Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/wanasit/chrono/pull/792",
+   "title": "fix(ar): read \"12 ليلا\" and the hours after it as AM",
+   "state": "waiting",
+   "opened": "2027-01-01T16:41:46Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/mozilla/grcov/pull/1605",
+   "title": "Fix HTML report links to files without an extension",
+   "state": "waiting",
+   "opened": "2027-01-01T16:41:49Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/rust-bio/rust-bio/pull/741",
+   "title": "fix: use the match score for a lone k-mer match in sdpkpp",
+   "state": "waiting",
+   "opened": "2027-01-01T17:14:39Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/drewnoakes/metadata-extractor/pull/821",
+   "title": "Correct the black and white filter names of Fujifilm's saturation tag",
+   "state": "waiting",
+   "opened": "2027-01-01T17:14:40Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/matthiasmullie/minify/pull/467",
+   "title": "Keep the media query of an @import when moving it to the top",
+   "state": "waiting",
+   "opened": "2027-01-01T17:14:42Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/tj/terminal-table/pull/162",
+   "title": "Respect border_bottom: false with all_separators",
+   "state": "waiting",
+   "opened": "2027-01-01T17:14:52Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/datafaker-net/datafaker/pull/2228",
+   "title": "Fix Spanish passport numbers",
+   "state": "waiting",
+   "opened": "2027-01-01T17:14:54Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/svenfuchs/rails-i18n/pull/1221",
+   "title": "bn, cy, en-AU, en-IN, en-NZ, lb: Fix date.order to day, month, year",
+   "state": "waiting",
+   "opened": "2027-01-01T18:27:36Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/thephpleague/uri-src/pull/298",
+   "title": "Keep an IP host unchanged in Modifier::hostToAscii",
+   "state": "waiting",
+   "opened": "2027-01-01T18:28:24Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/spatie/holidays/pull/391",
+   "title": "Move Jamaica's Labour Day to Monday when it falls on a Sunday",
+   "state": "waiting",
+   "opened": "2027-01-01T18:28:27Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/zhiburt/tabled/pull/620",
+   "title": "fix(table_to_html): write valid CSS for bottom and middle alignment",
+   "state": "waiting",
+   "opened": "2027-01-01T18:28:29Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/ilius/pyglossary/pull/798",
+   "title": "fix(xdxf, xdxf_lax): keep the text after <k> in an article",
+   "state": "waiting",
+   "opened": "2027-01-01T18:28:31Z",
+   "merged": null
   }
  ],
  "projects": {
@@ -1137,6 +1242,10 @@
   "aixisstudio/Wiretap": {
    "stars": 1000,
    "language": "Python"
+  },
+  "AlDanial/cloc": {
+   "stars": 23000,
+   "language": "Perl"
   },
   "alltheplaces/alltheplaces": {
    "stars": 0,
@@ -1218,9 +1327,17 @@
    "stars": 0,
    "language": "Python"
   },
+  "datafaker-net/datafaker": {
+   "stars": 1000,
+   "language": "Java"
+  },
   "DataScienceUIBK/Rankify": {
    "stars": 0,
    "language": "Python"
+  },
+  "doctrine/inflector": {
+   "stars": 11000,
+   "language": "PHP"
   },
   "dream-num/officelab": {
    "stars": 2000,
@@ -1233,6 +1350,10 @@
   "DresdenGman/QuietFrame": {
    "stars": 0,
    "language": "Python"
+  },
+  "drewnoakes/metadata-extractor": {
+   "stars": 2000,
+   "language": "Java"
   },
   "duke-git/lancet": {
    "stars": 5000,
@@ -1283,7 +1404,7 @@
    "language": "TypeScript"
   },
   "fursonek/smooth": {
-   "stars": 14000,
+   "stars": 15000,
    "language": "Rust"
   },
   "gammons/slk": {
@@ -1317,6 +1438,10 @@
   "Hufe921/canvas-editor": {
    "stars": 5000,
    "language": "TypeScript"
+  },
+  "ilius/pyglossary": {
+   "stars": 2000,
+   "language": "Python"
   },
   "inotify-tools/inotify-tools": {
    "stars": 3000,
@@ -1374,6 +1499,10 @@
    "stars": 0,
    "language": "Go"
   },
+  "matthiasmullie/minify": {
+   "stars": 2000,
+   "language": "PHP"
+  },
   "mbloch/mapshaper": {
    "stars": 4000,
    "language": "JavaScript"
@@ -1406,6 +1535,10 @@
    "stars": 0,
    "language": "Go"
   },
+  "mozilla/grcov": {
+   "stars": 1000,
+   "language": "Rust"
+  },
   "msoedov/agentic_security": {
    "stars": 2000,
    "language": "Python"
@@ -1427,7 +1560,7 @@
    "language": "Go"
   },
   "openfilm/openfilm": {
-   "stars": 12000,
+   "stars": 13000,
    "language": "JavaScript"
   },
   "orangecoding/fredy": {
@@ -1453,6 +1586,10 @@
   "planetscale/cli": {
    "stars": 0,
    "language": "Go"
+  },
+  "PrismJS/prism": {
+   "stars": 13000,
+   "language": "JavaScript"
   },
   "projectdiscovery/cloudlist": {
    "stars": 1000,
@@ -1502,6 +1639,10 @@
    "stars": 0,
    "language": "Ruby"
   },
+  "rust-bio/rust-bio": {
+   "stars": 1000,
+   "language": "Rust"
+  },
   "RustJX/rustjx": {
    "stars": 0,
    "language": "Rust"
@@ -1538,6 +1679,10 @@
    "stars": 4000,
    "language": "Go"
   },
+  "spatie/holidays": {
+   "stars": 0,
+   "language": "PHP"
+  },
   "spencermountain/wtf_wikipedia": {
    "stars": 0,
    "language": "JavaScript"
@@ -1549,6 +1694,10 @@
   "Sudhendra/pretrain-index": {
    "stars": 1000,
    "language": "TypeScript"
+  },
+  "svenfuchs/rails-i18n": {
+   "stars": 4000,
+   "language": "Ruby"
   },
   "t8y2/motty": {
    "stars": 6000,
@@ -1566,9 +1715,17 @@
    "stars": 0,
    "language": "Go"
   },
+  "thephpleague/uri-src": {
+   "stars": 0,
+   "language": "PHP"
+  },
   "throttled/throttled": {
    "stars": 1000,
    "language": "Go"
+  },
+  "tj/terminal-table": {
+   "stars": 1000,
+   "language": "Ruby"
   },
   "unpoller/unifi": {
    "stars": 0,
@@ -1594,6 +1751,10 @@
    "stars": 4000,
    "language": "Go"
   },
+  "wanasit/chrono": {
+   "stars": 5000,
+   "language": "TypeScript"
+  },
   "WeftCut/WeftCut": {
    "stars": 0,
    "language": "TypeScript"
@@ -1618,11 +1779,15 @@
    "stars": 0,
    "language": "Go"
   },
+  "zhiburt/tabled": {
+   "stars": 2000,
+   "language": "Rust"
+  },
   "zzet/gortex": {
    "stars": 3000,
    "language": "Go"
   }
  },
- "stars": 480000,
- "updated": "2027-01-01T13:48:27Z"
+ "stars": 490000,
+ "updated": "2027-01-01T18:36:00Z"
 }
