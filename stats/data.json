@@ -752,9 +752,9 @@
   {
    "url": "https://github.com/wormi4ok/evernote2md/pull/172",
    "title": "Keep the extension of attachments with a query in the source URL",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2026-12-29T20:57:39Z",
-   "merged": null
+   "merged": "2027-01-01T19:55:11Z"
   },
   {
    "url": "https://github.com/pypa/bandersnatch/pull/2496",
@@ -1221,8 +1221,141 @@
   {
    "url": "https://github.com/ilius/pyglossary/pull/798",
    "title": "fix(xdxf, xdxf_lax): keep the text after <k> in an article",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2027-01-01T18:28:31Z",
+   "merged": "2027-01-01T19:19:34Z"
+  },
+  {
+   "url": "https://github.com/textile/python-textile/pull/108",
+   "title": "Stop treating exclamation marks in prose as images",
+   "state": "merged",
+   "opened": "2027-01-01T18:48:50Z",
+   "merged": "2027-01-01T20:19:46Z"
+  },
+  {
+   "url": "https://github.com/arthurdejong/python-stdnum/pull/560",
+   "title": "Accept multi-word city names in French RCS numbers",
+   "state": "waiting",
+   "opened": "2027-01-01T18:48:54Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/richardpenman/whois/pull/357",
+   "title": "Read all name servers from .be replies",
+   "state": "waiting",
+   "opened": "2027-01-01T18:48:57Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/asticode/go-astisub/pull/190",
+   "title": "Duration: use the item that ends last when items overlap",
+   "state": "waiting",
+   "opened": "2027-01-01T18:48:59Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/pb33f/libopenapi/pull/768",
+   "title": "fix(index): avoid panic formatting the size of an empty rolodex",
+   "state": "waiting",
+   "opened": "2027-01-01T18:49:01Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/EvanHahn/HumanizeDuration.js/pull/268",
+   "title": "Fix Welsh forms after numbers such as 2, 3, and 5",
+   "state": "waiting",
+   "opened": "2027-01-01T19:58:57Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/forzagreen/n2words/pull/647",
+   "title": "fix(lv-LV): do not say the scale word twice in round ordinals: 2000th is \"divtūkstošais\"",
+   "state": "waiting",
+   "opened": "2027-01-01T19:59:00Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/d99kris/rapidcsv/pull/242",
+   "title": "Write numbers so that they can be read back in any C++ locale",
+   "state": "waiting",
+   "opened": "2027-01-01T19:59:02Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/jpmens/jo/pull/232",
+   "title": "Keep words that only begin with a coercion flag",
+   "state": "waiting",
+   "opened": "2027-01-01T19:59:04Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/phuslu/log/pull/136",
+   "title": "log: write IPv4 addresses in NetAddr without the ::ffff: prefix",
+   "state": "waiting",
+   "opened": "2027-01-01T19:59:07Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/translate/translate/pull/6912",
+   "title": "fix(tools): keep a single header in phppo2pypo and pypo2phppo",
+   "state": "waiting",
+   "opened": "2027-01-01T20:11:30Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/nerdocs/pydifact/pull/182",
+   "title": "Accept repeated elements at the end of a segment",
+   "state": "waiting",
+   "opened": "2027-01-01T20:11:32Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/lucc/khard/pull/379",
+   "title": "Fix the UTC offset of formatted dates with a time",
+   "state": "waiting",
+   "opened": "2027-01-01T20:11:35Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/naggie/dstask/pull/268",
+   "title": "Keep the words after / in done, note, start and stop",
+   "state": "waiting",
+   "opened": "2027-01-01T20:11:38Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/gookit/slog/pull/227",
+   "title": "fix: report the name of generic functions as caller",
+   "state": "waiting",
+   "opened": "2027-01-01T20:11:40Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/hashie/hashie/pull/727",
+   "title": "Call the DeepMerge block when a hash replaces another value",
+   "state": "waiting",
+   "opened": "2027-01-01T21:11:19Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/markuspoerschke/iCal/pull/829",
+   "title": "Render date times in time zone \"Z\" as UTC",
+   "state": "waiting",
+   "opened": "2027-01-01T21:11:21Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/sds/overcommit/pull/946",
+   "title": "Allow the amend! prefix in CapitalizedSubject and TextWidth",
+   "state": "waiting",
+   "opened": "2027-01-01T21:11:23Z",
+   "merged": null
+  },
+  {
+   "url": "https://github.com/nette/utils/pull/353",
+   "title": "Html: href() fixed adding a query to a URL with a query or fragment",
+   "state": "waiting",
+   "opened": "2027-01-01T21:11:27Z",
    "merged": null
   }
  ],
@@ -1270,6 +1403,14 @@
   "apache/hudi-rs": {
    "stars": 0,
    "language": "Rust"
+  },
+  "arthurdejong/python-stdnum": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "asticode/go-astisub": {
+   "stars": 0,
+   "language": "Go"
   },
   "avantrec/soco-cli": {
    "stars": 0,
@@ -1322,6 +1463,10 @@
   "CrossGL/crosstl": {
    "stars": 2000,
    "language": "Python"
+  },
+  "d99kris/rapidcsv": {
+   "stars": 1000,
+   "language": "C++"
   },
   "dannymcc/may": {
    "stars": 0,
@@ -1387,6 +1532,10 @@
    "stars": 0,
    "language": "TypeScript"
   },
+  "EvanHahn/HumanizeDuration.js": {
+   "stars": 1000,
+   "language": "JavaScript"
+  },
   "Eyevinn/mp4ff": {
    "stars": 0,
    "language": "Go"
@@ -1402,6 +1551,10 @@
   "flyl1u/fly-island": {
    "stars": 1000,
    "language": "TypeScript"
+  },
+  "forzagreen/n2words": {
+   "stars": 0,
+   "language": "JavaScript"
   },
   "fursonek/smooth": {
    "stars": 15000,
@@ -1427,6 +1580,10 @@
    "stars": 0,
    "language": "Go"
   },
+  "gookit/slog": {
+   "stars": 0,
+   "language": "Go"
+  },
   "gookit/validate": {
    "stars": 1000,
    "language": "Go"
@@ -1434,6 +1591,10 @@
   "gridaco/grida": {
    "stars": 2000,
    "language": "TypeScript"
+  },
+  "hashie/hashie": {
+   "stars": 3000,
+   "language": "Ruby"
   },
   "Hufe921/canvas-editor": {
    "stars": 5000,
@@ -1454,6 +1615,10 @@
   "JJordan0C/owlr-ai": {
    "stars": 1000,
    "language": "Rust"
+  },
+  "jpmens/jo": {
+   "stars": 4000,
+   "language": "C"
   },
   "json-schema-faker/json-schema-faker": {
    "stars": 3000,
@@ -1479,6 +1644,10 @@
    "stars": 2000,
    "language": "JavaScript"
   },
+  "lucc/khard": {
+   "stars": 0,
+   "language": "Python"
+  },
   "maks-sh/scikit-uplift": {
    "stars": 0,
    "language": "Python"
@@ -1486,6 +1655,10 @@
   "marcolivierarsenault/moonraker-home-assistant": {
    "stars": 0,
    "language": "Python"
+  },
+  "markuspoerschke/iCal": {
+   "stars": 1000,
+   "language": "PHP"
   },
   "marselnenaj/tachyon": {
    "stars": 0,
@@ -1543,6 +1716,18 @@
    "stars": 2000,
    "language": "Python"
   },
+  "naggie/dstask": {
+   "stars": 1000,
+   "language": "Go"
+  },
+  "nerdocs/pydifact": {
+   "stars": 0,
+   "language": "Python"
+  },
+  "nette/utils": {
+   "stars": 2000,
+   "language": "PHP"
+  },
   "NewFuture/DDNS": {
    "stars": 4000,
    "language": "Python"
@@ -1578,6 +1763,14 @@
   "oxi-proxy/clash-rs": {
    "stars": 1000,
    "language": "Rust"
+  },
+  "pb33f/libopenapi": {
+   "stars": 0,
+   "language": "Go"
+  },
+  "phuslu/log": {
+   "stars": 0,
+   "language": "Go"
   },
   "PiSugar/whisplay-ai-chatbot": {
    "stars": 0,
@@ -1627,6 +1820,10 @@
    "stars": 0,
    "language": "Python"
   },
+  "richardpenman/whois": {
+   "stars": 0,
+   "language": "Python"
+  },
   "rubocop/rubocop": {
    "stars": 12000,
    "language": "Ruby"
@@ -1654,6 +1851,10 @@
   "schemathesis/schemathesis": {
    "stars": 3000,
    "language": "Python"
+  },
+  "sds/overcommit": {
+   "stars": 4000,
+   "language": "Ruby"
   },
   "sea-bass/pyrobosim": {
    "stars": 0,
@@ -1715,6 +1916,10 @@
    "stars": 0,
    "language": "Go"
   },
+  "textile/python-textile": {
+   "stars": 0,
+   "language": null
+  },
   "thephpleague/uri-src": {
    "stars": 0,
    "language": "PHP"
@@ -1726,6 +1931,10 @@
   "tj/terminal-table": {
    "stars": 1000,
    "language": "Ruby"
+  },
+  "translate/translate": {
+   "stars": 0,
+   "language": "Python"
   },
   "unpoller/unifi": {
    "stars": 0,
@@ -1789,5 +1998,5 @@
   }
  },
  "stars": 490000,
- "updated": "2027-01-01T18:36:00Z"
+ "updated": "2027-01-01T22:48:30Z"
 }

@@ -1,12 +1,15 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="128 pull requests merged in 98 open source projects, 43 in review. Languages: Go 33, Python 31, Rust 23, TypeScript 22, JavaScript 17, Other 2. Best-known projects: AnyPS5 (64k stars), Codewhale (41k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="131 pull requests merged in 100 open source projects, 59 in review. Languages: Go 34, Python 32, Rust 23, TypeScript 22, JavaScript 17, Other 3. Best-known projects: AnyPS5 (64k stars), Codewhale (41k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 128 merged</summary>
+<summary>All 131 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/textile/python-textile/pull/108">Stop treating exclamation marks in prose as images</a><br><sub><b>textile/python-textile</b>, merged 1 Jan</sub></li>
+<li><a href="https://github.com/wormi4ok/evernote2md/pull/172">Keep the extension of attachments with a query in the source URL</a><br><sub><b>wormi4ok/evernote2md</b> (1k stars), merged 1 Jan</sub></li>
+<li><a href="https://github.com/ilius/pyglossary/pull/798">fix(xdxf, xdxf_lax): keep the text after &lt;k&gt; in an article</a><br><sub><b>ilius/pyglossary</b> (2k stars), merged 1 Jan</sub></li>
 <li><a href="https://github.com/alltheplaces/alltheplaces/pull/23127">Read &quot;12-5 PM&quot; as starting at noon in opening hours</a><br><sub><b>alltheplaces/alltheplaces</b>, merged 1 Jan</sub></li>
 <li><a href="https://github.com/Eyevinn/mp4ff/pull/776">fix(cmd): decode AVC pic_timing with the most recent SPS in mp4ff-nallister</a><br><sub><b>Eyevinn/mp4ff</b>, merged 1 Jan</sub></li>
 <li><a href="https://github.com/jswysnemc/mark-shot/pull/272">fix(config): name the real option in new config files</a><br><sub><b>jswysnemc/mark-shot</b>, merged 1 Jan</sub></li>
@@ -138,13 +141,30 @@
 </ul>
 </details>
 <details>
-<summary>All 43 in review</summary>
+<summary>All 59 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/duke-git/lancet/pull/505">fix(package): [maputil] keep bool values in MapTo</a><br><sub><b>duke-git/lancet</b> (5k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/projectdiscovery/cloudlist/pull/896">fix(schema): treat blank config values as not set</a><br><sub><b>projectdiscovery/cloudlist</b> (1k stars), approved, waiting to be merged</sub></li>
 <li><a href="https://github.com/nuxt/ui/pull/7704">fix(FileUpload): reuse and revoke file preview URLs</a><br><sub><b>nuxt/ui</b> (7k stars), approved, waiting to be merged</sub></li>
-<li><a href="https://github.com/ilius/pyglossary/pull/798">fix(xdxf, xdxf_lax): keep the text after &lt;k&gt; in an article</a><br><sub><b>ilius/pyglossary</b> (2k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/nette/utils/pull/353">Html: href() fixed adding a query to a URL with a query or fragment</a><br><sub><b>nette/utils</b> (2k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/sds/overcommit/pull/946">Allow the amend! prefix in CapitalizedSubject and TextWidth</a><br><sub><b>sds/overcommit</b> (4k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/markuspoerschke/iCal/pull/829">Render date times in time zone &quot;Z&quot; as UTC</a><br><sub><b>markuspoerschke/iCal</b> (1k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/hashie/hashie/pull/727">Call the DeepMerge block when a hash replaces another value</a><br><sub><b>hashie/hashie</b> (3k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/gookit/slog/pull/227">fix: report the name of generic functions as caller</a><br><sub><b>gookit/slog</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/naggie/dstask/pull/268">Keep the words after / in done, note, start and stop</a><br><sub><b>naggie/dstask</b> (1k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/lucc/khard/pull/379">Fix the UTC offset of formatted dates with a time</a><br><sub><b>lucc/khard</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/nerdocs/pydifact/pull/182">Accept repeated elements at the end of a segment</a><br><sub><b>nerdocs/pydifact</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/translate/translate/pull/6912">fix(tools): keep a single header in phppo2pypo and pypo2phppo</a><br><sub><b>translate/translate</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/phuslu/log/pull/136">log: write IPv4 addresses in NetAddr without the ::ffff: prefix</a><br><sub><b>phuslu/log</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/jpmens/jo/pull/232">Keep words that only begin with a coercion flag</a><br><sub><b>jpmens/jo</b> (4k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/d99kris/rapidcsv/pull/242">Write numbers so that they can be read back in any C++ locale</a><br><sub><b>d99kris/rapidcsv</b> (1k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/forzagreen/n2words/pull/647">fix(lv-LV): do not say the scale word twice in round ordinals: 2000th is &quot;divtūkstošais&quot;</a><br><sub><b>forzagreen/n2words</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/EvanHahn/HumanizeDuration.js/pull/268">Fix Welsh forms after numbers such as 2, 3, and 5</a><br><sub><b>EvanHahn/HumanizeDuration.js</b> (1k stars), opened 1 Jan</sub></li>
+<li><a href="https://github.com/pb33f/libopenapi/pull/768">fix(index): avoid panic formatting the size of an empty rolodex</a><br><sub><b>pb33f/libopenapi</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/asticode/go-astisub/pull/190">Duration: use the item that ends last when items overlap</a><br><sub><b>asticode/go-astisub</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/richardpenman/whois/pull/357">Read all name servers from .be replies</a><br><sub><b>richardpenman/whois</b>, opened 1 Jan</sub></li>
+<li><a href="https://github.com/arthurdejong/python-stdnum/pull/560">Accept multi-word city names in French RCS numbers</a><br><sub><b>arthurdejong/python-stdnum</b>, opened 1 Jan</sub></li>
 <li><a href="https://github.com/zhiburt/tabled/pull/620">fix(table_to_html): write valid CSS for bottom and middle alignment</a><br><sub><b>zhiburt/tabled</b> (2k stars), opened 1 Jan</sub></li>
 <li><a href="https://github.com/spatie/holidays/pull/391">Move Jamaica&#x27;s Labour Day to Monday when it falls on a Sunday</a><br><sub><b>spatie/holidays</b>, opened 1 Jan</sub></li>
 <li><a href="https://github.com/thephpleague/uri-src/pull/298">Keep an IP host unchanged in Modifier::hostToAscii</a><br><sub><b>thephpleague/uri-src</b>, opened 1 Jan</sub></li>
@@ -170,7 +190,6 @@
 <li><a href="https://github.com/gammons/slk/pull/679">fix(export): decode Slack entities inside code</a><br><sub><b>gammons/slk</b>, opened 30 Dec</sub></li>
 <li><a href="https://github.com/F1bonacc1/process-compose/pull/631">fix(mcp): run tool commands that contain a literal @{...}</a><br><sub><b>F1bonacc1/process-compose</b> (3k stars), opened 30 Dec</sub></li>
 <li><a href="https://github.com/yeqown/go-qrcode/pull/158">fix(qrcode): accept named string and []byte types in New and NewWith</a><br><sub><b>yeqown/go-qrcode</b>, opened 30 Dec</sub></li>
-<li><a href="https://github.com/wormi4ok/evernote2md/pull/172">Keep the extension of attachments with a query in the source URL</a><br><sub><b>wormi4ok/evernote2md</b> (1k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/st3v3nmw/obsidian-spaced-repetition/pull/1747">fix: find the card separator after inline code that contains it</a><br><sub><b>st3v3nmw/obsidian-spaced-repetition</b> (2k stars), opened 29 Dec</sub></li>
 <li><a href="https://github.com/skild-ai/steel/pull/60">Refuse --set without a key inside the section</a><br><sub><b>skild-ai/steel</b>, opened 29 Dec</sub></li>
 <li><a href="https://github.com/aipoch/open-science/pull/5291">fix(renderer): count whole units in relative times</a><br><sub><b>aipoch/open-science</b> (4k stars), opened 29 Dec</sub></li>
@@ -191,5 +210,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 1 Jan 2027, 18:36 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 1 Jan 2027, 22:48 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->
