@@ -1165,9 +1165,9 @@
   {
    "url": "https://github.com/drewnoakes/metadata-extractor/pull/821",
    "title": "Correct the black and white filter names of Fujifilm's saturation tag",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2027-01-01T17:14:40Z",
-   "merged": null
+   "merged": "2027-01-02T05:19:10Z"
   },
   {
    "url": "https://github.com/matthiasmullie/minify/pull/467",
@@ -1270,9 +1270,9 @@
   {
    "url": "https://github.com/forzagreen/n2words/pull/647",
    "title": "fix(lv-LV): do not say the scale word twice in round ordinals: 2000th is \"divtūkstošais\"",
-   "state": "waiting",
+   "state": "merged",
    "opened": "2027-01-01T19:59:00Z",
-   "merged": null
+   "merged": "2027-01-02T01:41:46Z"
   },
   {
    "url": "https://github.com/d99kris/rapidcsv/pull/242",
@@ -1901,7 +1901,7 @@
    "language": "Ruby"
   },
   "t8y2/motty": {
-   "stars": 6000,
+   "stars": 7000,
    "language": "Go"
   },
   "tangency-labs/solidcraft": {
@@ -1998,5 +1998,5 @@
   }
  },
  "stars": 490000,
- "updated": "2027-01-01T22:48:30Z"
+ "updated": "2027-01-02T07:52:48Z"
 }

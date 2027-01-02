@@ -1,12 +1,14 @@
 <!-- card:start -->
-<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="131 pull requests merged in 100 open source projects, 59 in review. Languages: Go 34, Python 32, Rust 23, TypeScript 22, JavaScript 17, Other 3. Best-known projects: AnyPS5 (64k stars), Codewhale (41k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars)."></picture></p>
+<p><picture><source media="(max-width: 767px)" srcset="stats/card-phone.svg"><img src="stats/card.svg" width="100%" alt="133 pull requests merged in 102 open source projects, 57 in review. Languages: Go 34, Python 32, Rust 23, TypeScript 22, JavaScript 18, Other 4. Best-known projects: AnyPS5 (64k stars), Codewhale (41k stars), kitty (36k stars), oh-my-codex (34k stars), planning-with-files (28k stars), go-micro (23k stars)."></picture></p>
 <!-- card:end -->
 
 <!-- lists:start -->
 <details>
-<summary>All 131 merged</summary>
+<summary>All 133 merged</summary>
 <br>
 <ul>
+<li><a href="https://github.com/drewnoakes/metadata-extractor/pull/821">Correct the black and white filter names of Fujifilm&#x27;s saturation tag</a><br><sub><b>drewnoakes/metadata-extractor</b> (2k stars), merged 2 Jan</sub></li>
+<li><a href="https://github.com/forzagreen/n2words/pull/647">fix(lv-LV): do not say the scale word twice in round ordinals: 2000th is &quot;divtūkstošais&quot;</a><br><sub><b>forzagreen/n2words</b>, merged 2 Jan</sub></li>
 <li><a href="https://github.com/textile/python-textile/pull/108">Stop treating exclamation marks in prose as images</a><br><sub><b>textile/python-textile</b>, merged 1 Jan</sub></li>
 <li><a href="https://github.com/wormi4ok/evernote2md/pull/172">Keep the extension of attachments with a query in the source URL</a><br><sub><b>wormi4ok/evernote2md</b> (1k stars), merged 1 Jan</sub></li>
 <li><a href="https://github.com/ilius/pyglossary/pull/798">fix(xdxf, xdxf_lax): keep the text after &lt;k&gt; in an article</a><br><sub><b>ilius/pyglossary</b> (2k stars), merged 1 Jan</sub></li>
@@ -55,7 +57,7 @@
 <li><a href="https://github.com/skyhook-io/radar/pull/3617">fix(architecture): skip commented-out lines in mounted INI files</a><br><sub><b>skyhook-io/radar</b> (4k stars), merged 30 Dec</sub></li>
 <li><a href="https://github.com/go-fuego/fuego/pull/966">fix: accept spaces between the values of the Accept header</a><br><sub><b>go-fuego/fuego</b> (1k stars), merged 30 Dec</sub></li>
 <li><a href="https://github.com/Crokily/pi-durable-bot/pull/408">pots wake --at with only a date wakes the bot at local midnight, not midnight UTC</a><br><sub><b>Crokily/pi-durable-bot</b>, merged 30 Dec</sub></li>
-<li><a href="https://github.com/t8y2/motty/pull/4584">fix(remotetools): read docker stats kB, MB and GB as decimal units</a><br><sub><b>t8y2/motty</b> (6k stars), merged 30 Dec</sub></li>
+<li><a href="https://github.com/t8y2/motty/pull/4584">fix(remotetools): read docker stats kB, MB and GB as decimal units</a><br><sub><b>t8y2/motty</b> (7k stars), merged 30 Dec</sub></li>
 <li><a href="https://github.com/ansvisor/ansvisor/pull/4251">fix(web): keep underscores in a report&#x27;s mention evidence</a><br><sub><b>ansvisor/ansvisor</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/brunnojob/cifuse/pull/129">fix(context): resolve folder imports to index.jsx</a><br><sub><b>brunnojob/cifuse</b>, merged 30 Dec</sub></li>
 <li><a href="https://github.com/inotify-tools/inotify-tools/pull/288">man: fix the inverted loop condition in the inotifywait log example</a><br><sub><b>inotify-tools/inotify-tools</b> (3k stars), merged 30 Dec</sub></li>
@@ -141,7 +143,7 @@
 </ul>
 </details>
 <details>
-<summary>All 59 in review</summary>
+<summary>All 57 in review</summary>
 <br>
 <ul>
 <li><a href="https://github.com/duke-git/lancet/pull/505">fix(package): [maputil] keep bool values in MapTo</a><br><sub><b>duke-git/lancet</b> (5k stars), approved, waiting to be merged</sub></li>
@@ -159,7 +161,6 @@
 <li><a href="https://github.com/phuslu/log/pull/136">log: write IPv4 addresses in NetAddr without the ::ffff: prefix</a><br><sub><b>phuslu/log</b>, opened 1 Jan</sub></li>
 <li><a href="https://github.com/jpmens/jo/pull/232">Keep words that only begin with a coercion flag</a><br><sub><b>jpmens/jo</b> (4k stars), opened 1 Jan</sub></li>
 <li><a href="https://github.com/d99kris/rapidcsv/pull/242">Write numbers so that they can be read back in any C++ locale</a><br><sub><b>d99kris/rapidcsv</b> (1k stars), opened 1 Jan</sub></li>
-<li><a href="https://github.com/forzagreen/n2words/pull/647">fix(lv-LV): do not say the scale word twice in round ordinals: 2000th is &quot;divtūkstošais&quot;</a><br><sub><b>forzagreen/n2words</b>, opened 1 Jan</sub></li>
 <li><a href="https://github.com/EvanHahn/HumanizeDuration.js/pull/268">Fix Welsh forms after numbers such as 2, 3, and 5</a><br><sub><b>EvanHahn/HumanizeDuration.js</b> (1k stars), opened 1 Jan</sub></li>
 <li><a href="https://github.com/pb33f/libopenapi/pull/768">fix(index): avoid panic formatting the size of an empty rolodex</a><br><sub><b>pb33f/libopenapi</b>, opened 1 Jan</sub></li>
 <li><a href="https://github.com/asticode/go-astisub/pull/190">Duration: use the item that ends last when items overlap</a><br><sub><b>asticode/go-astisub</b>, opened 1 Jan</sub></li>
@@ -172,7 +173,6 @@
 <li><a href="https://github.com/datafaker-net/datafaker/pull/2228">Fix Spanish passport numbers</a><br><sub><b>datafaker-net/datafaker</b> (1k stars), opened 1 Jan</sub></li>
 <li><a href="https://github.com/tj/terminal-table/pull/162">Respect border_bottom: false with all_separators</a><br><sub><b>tj/terminal-table</b> (1k stars), opened 1 Jan</sub></li>
 <li><a href="https://github.com/matthiasmullie/minify/pull/467">Keep the media query of an @import when moving it to the top</a><br><sub><b>matthiasmullie/minify</b> (2k stars), opened 1 Jan</sub></li>
-<li><a href="https://github.com/drewnoakes/metadata-extractor/pull/821">Correct the black and white filter names of Fujifilm&#x27;s saturation tag</a><br><sub><b>drewnoakes/metadata-extractor</b> (2k stars), opened 1 Jan</sub></li>
 <li><a href="https://github.com/rust-bio/rust-bio/pull/741">fix: use the match score for a lone k-mer match in sdpkpp</a><br><sub><b>rust-bio/rust-bio</b> (1k stars), opened 1 Jan</sub></li>
 <li><a href="https://github.com/mozilla/grcov/pull/1605">Fix HTML report links to files without an extension</a><br><sub><b>mozilla/grcov</b> (1k stars), opened 1 Jan</sub></li>
 <li><a href="https://github.com/wanasit/chrono/pull/792">fix(ar): read &quot;12 ليلا&quot; and the hours after it as AM</a><br><sub><b>wanasit/chrono</b> (5k stars), opened 1 Jan</sub></li>
@@ -210,5 +210,5 @@
 **[Task Control](https://ahad-hossin.github.io/task-control/)** is my own project: a light Windows 11 task manager with permanent history, written in Rust. [See the code](https://github.com/ahad-hossin/task-control).
 
 <!-- updated:start -->
-<p><sub>Updated 1 Jan 2027, 22:48 UTC. Refreshes by itself every four hours.</sub></p>
+<p><sub>Updated 2 Jan 2027, 07:52 UTC. Refreshes by itself every four hours.</sub></p>
 <!-- updated:end -->
